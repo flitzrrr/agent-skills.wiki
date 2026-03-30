@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-03-23 | **501 skills** across **72 sources**
+> Last updated: 2026-03-30 | **504 skills** across **74 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -551,6 +551,13 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `marketing-ideas` | Marketing Ideas tooling and automation. |
 | `marketing-psychology` | Marketing Psychology tooling and automation. |
 
+### product (2 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `product-description-seo` | End-to-end skill for SEO-optimized product descriptions: inventory analysis, generation, quality assurance, catalog update, and deployment. |
+| `product-marketing-context` | Product Marketing Context tooling and automation. |
+
 ### seo (2 skills)
 
 | Skill | Description |
@@ -681,6 +688,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 |-------|-------------|
 | `copywriting` | Copywriting tooling and automation. |
 
+### dispatch (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `dispatch-parallel-agents` | Dispatch independent tasks to parallel subagents when 2+ problems can be solved without shared state or sequential dependencies. |
+
 ### doc (1 skills)
 
 | Skill | Description |
@@ -795,12 +808,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 |-------|-------------|
 | `pricing-strategy` | Pricing Strategy tooling and automation. |
 
-### product (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `product-marketing-context` | Product Marketing Context tooling and automation. |
-
 ### programmatic (1 skills)
 
 | Skill | Description |
@@ -866,4 +873,10 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `supabase-postgres` | Supabase Postgres tooling and automation. |
+
+### systematic (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `systematic-debugging` | Investigate bugs, test failures, and unexpected behavior through root-cause analysis before proposing fixes. |
 

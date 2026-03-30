@@ -8,7 +8,7 @@ Welcome to the **Agent Skills Hub** wiki -- the comprehensive reference for inst
 |------|-------------|
 | [Installation](Installation) | Install skills for your platform in under a minute |
 | [Supported Platforms](Supported-Platforms) | Claude Code, Antigravity, Codex, OpenCode, Cursor, Lovable |
-| [Skills Catalog](Skills-Catalog) | Browse all 501+ skills by source and category |
+| [Skills Catalog](Skills-Catalog) | Browse all 504+ skills by source and category |
 | [How Skills Work](How-Skills-Work) | Architecture, file format, and runtime behavior |
 | [Quality Gates](Quality-Gates) | How sources are vetted before integration |
 | [Weekly Discovery](Weekly-Discovery) | Automated pipeline for finding new skill repos |
@@ -31,7 +31,7 @@ Agent Skills are structured markdown files (`SKILL.md`) that teach AI coding ass
 npx @flitzrrr/agent-skills install
 ```
 
-This auto-detects your installed platforms and symlinks all 501+ skills to the correct configuration directories.
+This auto-detects your installed platforms and symlinks all 504+ skills to the correct configuration directories.
 
 ## Project Links
 
