@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-03-30 | **504 skills** across **74 sources**
+> Last updated: 2026-04-06 | **524 skills** across **75 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -366,6 +366,31 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `MoizIbnYousaf-webapp-testing` | MoizIbnYousaf Webapp Testing tooling and automation. |
 | `MoizIbnYousaf-xlsx` | MoizIbnYousaf Xlsx tooling and automation. |
 
+### addyosmani (20 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `addyosmani-api-and-interface-design` | Guides stable API and interface design. |
+| `addyosmani-browser-testing-with-devtools` | Tests in real browsers. |
+| `addyosmani-ci-cd-and-automation` | Automates CI/CD pipeline setup. |
+| `addyosmani-code-review-and-quality` | Conducts multi-axis code review. |
+| `addyosmani-code-simplification` | Simplifies code for clarity. |
+| `addyosmani-context-engineering` | Optimizes agent context setup. |
+| `addyosmani-debugging-and-error-recovery` | Guides systematic root-cause debugging. |
+| `addyosmani-deprecation-and-migration` | Manages deprecation and migration. |
+| `addyosmani-documentation-and-adrs` | Records decisions and documentation. |
+| `addyosmani-frontend-ui-engineering` | Builds production-quality UIs. |
+| `addyosmani-git-workflow-and-versioning` | Structures git workflow practices. |
+| `addyosmani-idea-refine` | Refines ideas iteratively. |
+| `addyosmani-incremental-implementation` | Delivers changes incrementally. |
+| `addyosmani-performance-optimization` | Optimizes application performance. |
+| `addyosmani-planning-and-task-breakdown` | Breaks work into ordered tasks. |
+| `addyosmani-security-and-hardening` | Hardens code against vulnerabilities. |
+| `addyosmani-shipping-and-launch` | Prepares production launches. |
+| `addyosmani-spec-driven-development` | Creates specs before coding. |
+| `addyosmani-test-driven-development` | Drives development with tests. |
+| `addyosmani-using-agent-skills` | Discovers and invokes agent skills. |
+
 ### itsmostafa (18 skills)
 
 | Skill | Description |
@@ -710,7 +735,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `execute-work-packet` | Execute Work Packet tooling and automation. |
+| `execute-work-package` | Execute a significant implementation unit (phase or major slice) using a gated subagent loop (blueprint -> gate -> execute -> digest) without creat... |
 
 ### find (1 skills)
 
