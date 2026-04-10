@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-04-06 | **524 skills** across **75 sources**
+> Last updated: 2026-04-10 | **524 skills** across **75 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
