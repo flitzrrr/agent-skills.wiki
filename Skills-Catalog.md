@@ -1,372 +1,318 @@
 # Skills Catalog
 
-> Last updated: 2026-04-10 | **524 skills** across **75 sources**
+> Last updated: 2026-04-10 | **480 skills** across **55 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
 ## Skills by Source
 
-### scientific (175 skills)
+### scientific (135 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `scientific-adaptyv` | Scientific Adaptyv tooling and automation. |
-| `scientific-aeon` | Scientific Aeon tooling and automation. |
-| `scientific-alpha-vantage` | Scientific Alpha Vantage tooling and automation. |
-| `scientific-alphafold-database` | Scientific Alphafold Database tooling and automation. |
-| `scientific-anndata` | Scientific Anndata tooling and automation. |
-| `scientific-arboreto` | Scientific Arboreto tooling and automation. |
-| `scientific-arxiv-database` | Scientific Arxiv Database tooling and automation. |
-| `scientific-astropy` | Scientific Astropy tooling and automation. |
-| `scientific-benchling-integration` | Scientific Benchling Integration tooling and automation. |
-| `scientific-bgpt-paper-search` | Scientific Bgpt Paper Search tooling and automation. |
-| `scientific-bindingdb-database` | Scientific Bindingdb Database tooling and automation. |
-| `scientific-biopython` | Scientific Biopython tooling and automation. |
-| `scientific-biorxiv-database` | Scientific Biorxiv Database tooling and automation. |
-| `scientific-bioservices` | Scientific Bioservices tooling and automation. |
-| `scientific-brenda-database` | Scientific Brenda Database tooling and automation. |
-| `scientific-cbioportal-database` | Scientific Cbioportal Database tooling and automation. |
-| `scientific-cellxgene-census` | Scientific Cellxgene Census tooling and automation. |
-| `scientific-chembl-database` | Scientific Chembl Database tooling and automation. |
-| `scientific-cirq` | Scientific Cirq tooling and automation. |
-| `scientific-citation-management` | Scientific Citation Management tooling and automation. |
-| `scientific-clinical-decision-support` | Scientific Clinical Decision Support tooling and automation. |
-| `scientific-clinical-reports` | Scientific Clinical Reports tooling and automation. |
-| `scientific-clinicaltrials-database` | Scientific Clinicaltrials Database tooling and automation. |
-| `scientific-clinpgx-database` | Scientific Clinpgx Database tooling and automation. |
-| `scientific-clinvar-database` | Scientific Clinvar Database tooling and automation. |
-| `scientific-cobrapy` | Scientific Cobrapy tooling and automation. |
-| `scientific-consciousness-council` | Scientific Consciousness Council tooling and automation. |
-| `scientific-cosmic-database` | Scientific Cosmic Database tooling and automation. |
-| `scientific-dask` | Scientific Dask tooling and automation. |
-| `scientific-datacommons-client` | Scientific Datacommons Client tooling and automation. |
-| `scientific-datamol` | Scientific Datamol tooling and automation. |
-| `scientific-deepchem` | Scientific Deepchem tooling and automation. |
-| `scientific-deeptools` | Scientific Deeptools tooling and automation. |
-| `scientific-denario` | Scientific Denario tooling and automation. |
-| `scientific-depmap` | Scientific Depmap tooling and automation. |
-| `scientific-dhdna-profiler` | Scientific Dhdna Profiler tooling and automation. |
-| `scientific-diffdock` | Scientific Diffdock tooling and automation. |
-| `scientific-dnanexus-integration` | Scientific Dnanexus Integration tooling and automation. |
-| `scientific-docx` | Scientific Docx tooling and automation. |
-| `scientific-drugbank-database` | Scientific Drugbank Database tooling and automation. |
-| `scientific-edgartools` | Scientific Edgartools tooling and automation. |
-| `scientific-ena-database` | Scientific Ena Database tooling and automation. |
-| `scientific-ensembl-database` | Scientific Ensembl Database tooling and automation. |
-| `scientific-esm` | Scientific Esm tooling and automation. |
-| `scientific-etetoolkit` | Scientific Etetoolkit tooling and automation. |
-| `scientific-exploratory-data-analysis` | Scientific Exploratory Data Analysis tooling and automation. |
-| `scientific-fda-database` | Scientific Fda Database tooling and automation. |
-| `scientific-flowio` | Scientific Flowio tooling and automation. |
-| `scientific-fluidsim` | Scientific Fluidsim tooling and automation. |
-| `scientific-fred-economic-data` | Scientific Fred Economic Data tooling and automation. |
-| `scientific-gene-database` | Scientific Gene Database tooling and automation. |
-| `scientific-generate-image` | Scientific Generate Image tooling and automation. |
-| `scientific-geniml` | Scientific Geniml tooling and automation. |
-| `scientific-geo-database` | Scientific Geo Database tooling and automation. |
-| `scientific-geomaster` | Scientific Geomaster tooling and automation. |
-| `scientific-geopandas` | Scientific Geopandas tooling and automation. |
-| `scientific-get-available-resources` | Scientific Get Available Resources tooling and automation. |
-| `scientific-gget` | Scientific Gget tooling and automation. |
-| `scientific-ginkgo-cloud-lab` | Scientific Ginkgo Cloud Lab tooling and automation. |
-| `scientific-glycoengineering` | Scientific Glycoengineering tooling and automation. |
-| `scientific-gnomad-database` | Scientific Gnomad Database tooling and automation. |
-| `scientific-gtars` | Scientific Gtars tooling and automation. |
-| `scientific-gtex-database` | Scientific Gtex Database tooling and automation. |
-| `scientific-gwas-database` | Scientific Gwas Database tooling and automation. |
-| `scientific-hedgefundmonitor` | Scientific Hedgefundmonitor tooling and automation. |
-| `scientific-histolab` | Scientific Histolab tooling and automation. |
-| `scientific-hmdb-database` | Scientific Hmdb Database tooling and automation. |
-| `scientific-hypogenic` | Scientific Hypogenic tooling and automation. |
-| `scientific-hypothesis-generation` | Scientific Hypothesis Generation tooling and automation. |
-| `scientific-imaging-data-commons` | Scientific Imaging Data Commons tooling and automation. |
-| `scientific-infographics` | Scientific Infographics tooling and automation. |
-| `scientific-interpro-database` | Scientific Interpro Database tooling and automation. |
-| `scientific-iso-13485-certification` | Scientific Iso 13485 Certification tooling and automation. |
-| `scientific-jaspar-database` | Scientific Jaspar Database tooling and automation. |
-| `scientific-kegg-database` | Scientific Kegg Database tooling and automation. |
-| `scientific-labarchive-integration` | Scientific Labarchive Integration tooling and automation. |
-| `scientific-lamindb` | Scientific Lamindb tooling and automation. |
-| `scientific-latchbio-integration` | Scientific Latchbio Integration tooling and automation. |
-| `scientific-latex-posters` | Scientific Latex Posters tooling and automation. |
-| `scientific-literature-review` | Scientific Literature Review tooling and automation. |
-| `scientific-markdown-mermaid-writing` | Scientific Markdown Mermaid Writing tooling and automation. |
-| `scientific-market-research-reports` | Scientific Market Research Reports tooling and automation. |
-| `scientific-markitdown` | Scientific Markitdown tooling and automation. |
-| `scientific-matchms` | Scientific Matchms tooling and automation. |
-| `scientific-matlab` | Scientific Matlab tooling and automation. |
-| `scientific-matplotlib` | Scientific Matplotlib tooling and automation. |
-| `scientific-medchem` | Scientific Medchem tooling and automation. |
-| `scientific-metabolomics-workbench-database` | Scientific Metabolomics Workbench Database tooling and automation. |
-| `scientific-modal` | Scientific Modal tooling and automation. |
-| `scientific-molecular-dynamics` | Scientific Molecular Dynamics tooling and automation. |
-| `scientific-molfeat` | Scientific Molfeat tooling and automation. |
-| `scientific-monarch-database` | Scientific Monarch Database tooling and automation. |
-| `scientific-networkx` | Scientific Networkx tooling and automation. |
-| `scientific-neurokit2` | Scientific Neurokit2 tooling and automation. |
-| `scientific-neuropixels-analysis` | Scientific Neuropixels Analysis tooling and automation. |
-| `scientific-offer-k-dense-web` | Scientific Offer K Dense Web tooling and automation. |
-| `scientific-omero-integration` | Scientific Omero Integration tooling and automation. |
-| `scientific-open-notebook` | Scientific Open Notebook tooling and automation. |
-| `scientific-openalex-database` | Scientific Openalex Database tooling and automation. |
-| `scientific-opentargets-database` | Scientific Opentargets Database tooling and automation. |
-| `scientific-opentrons-integration` | Scientific Opentrons Integration tooling and automation. |
-| `scientific-paper-2-web` | Scientific Paper 2 Web tooling and automation. |
-| `scientific-parallel-web` | Scientific Parallel Web tooling and automation. |
-| `scientific-pathml` | Scientific Pathml tooling and automation. |
-| `scientific-pdb-database` | Scientific Pdb Database tooling and automation. |
-| `scientific-pdf` | Scientific Pdf tooling and automation. |
-| `scientific-peer-review` | Scientific Peer Review tooling and automation. |
-| `scientific-pennylane` | Scientific Pennylane tooling and automation. |
-| `scientific-perplexity-search` | Scientific Perplexity Search tooling and automation. |
-| `scientific-phylogenetics` | Scientific Phylogenetics tooling and automation. |
-| `scientific-plotly` | Scientific Plotly tooling and automation. |
-| `scientific-polars` | Scientific Polars tooling and automation. |
-| `scientific-pptx` | Scientific Pptx tooling and automation. |
-| `scientific-pptx-posters` | Scientific Pptx Posters tooling and automation. |
-| `scientific-primekg` | Scientific Primekg tooling and automation. |
-| `scientific-protocolsio-integration` | Scientific Protocolsio Integration tooling and automation. |
-| `scientific-pubchem-database` | Scientific Pubchem Database tooling and automation. |
-| `scientific-pubmed-database` | Scientific Pubmed Database tooling and automation. |
-| `scientific-pufferlib` | Scientific Pufferlib tooling and automation. |
-| `scientific-pydeseq2` | Scientific Pydeseq2 tooling and automation. |
-| `scientific-pydicom` | Scientific Pydicom tooling and automation. |
-| `scientific-pyhealth` | Scientific Pyhealth tooling and automation. |
-| `scientific-pylabrobot` | Scientific Pylabrobot tooling and automation. |
-| `scientific-pymatgen` | Scientific Pymatgen tooling and automation. |
-| `scientific-pymc` | Scientific Pymc tooling and automation. |
-| `scientific-pymoo` | Scientific Pymoo tooling and automation. |
-| `scientific-pyopenms` | Scientific Pyopenms tooling and automation. |
-| `scientific-pysam` | Scientific Pysam tooling and automation. |
-| `scientific-pytdc` | Scientific Pytdc tooling and automation. |
-| `scientific-pytorch-lightning` | Scientific Pytorch Lightning tooling and automation. |
-| `scientific-pyzotero` | Scientific Pyzotero tooling and automation. |
-| `scientific-qiskit` | Scientific Qiskit tooling and automation. |
-| `scientific-qutip` | Scientific Qutip tooling and automation. |
-| `scientific-rdkit` | Scientific Rdkit tooling and automation. |
-| `scientific-reactome-database` | Scientific Reactome Database tooling and automation. |
-| `scientific-research-grants` | Scientific Research Grants tooling and automation. |
-| `scientific-research-lookup` | Scientific Research Lookup tooling and automation. |
-| `scientific-rowan` | Scientific Rowan tooling and automation. |
-| `scientific-scanpy` | Scientific Scanpy tooling and automation. |
-| `scientific-scholar-evaluation` | Scientific Scholar Evaluation tooling and automation. |
-| `scientific-scientific-brainstorming` | Scientific Scientific Brainstorming tooling and automation. |
-| `scientific-scientific-critical-thinking` | Scientific Scientific Critical Thinking tooling and automation. |
-| `scientific-scientific-schematics` | Scientific Scientific Schematics tooling and automation. |
-| `scientific-scientific-slides` | Scientific Scientific Slides tooling and automation. |
-| `scientific-scientific-visualization` | Scientific Scientific Visualization tooling and automation. |
-| `scientific-scientific-writing` | Scientific Scientific Writing tooling and automation. |
-| `scientific-scikit-bio` | Scientific Scikit Bio tooling and automation. |
-| `scientific-scikit-learn` | Scientific Scikit Learn tooling and automation. |
-| `scientific-scikit-survival` | Scientific Scikit Survival tooling and automation. |
-| `scientific-scvelo` | Scientific Scvelo tooling and automation. |
-| `scientific-scvi-tools` | Scientific Scvi Tools tooling and automation. |
-| `scientific-seaborn` | Scientific Seaborn tooling and automation. |
-| `scientific-shap` | Scientific Shap tooling and automation. |
-| `scientific-simpy` | Scientific Simpy tooling and automation. |
-| `scientific-stable-baselines3` | Scientific Stable Baselines3 tooling and automation. |
-| `scientific-statistical-analysis` | Scientific Statistical Analysis tooling and automation. |
-| `scientific-statsmodels` | Scientific Statsmodels tooling and automation. |
-| `scientific-string-database` | Scientific String Database tooling and automation. |
-| `scientific-sympy` | Scientific Sympy tooling and automation. |
-| `scientific-tiledbvcf` | Scientific Tiledbvcf tooling and automation. |
-| `scientific-timesfm-forecasting` | Scientific Timesfm Forecasting tooling and automation. |
-| `scientific-torch-geometric` | Scientific Torch Geometric tooling and automation. |
-| `scientific-torchdrug` | Scientific Torchdrug tooling and automation. |
-| `scientific-transformers` | Scientific Transformers tooling and automation. |
-| `scientific-treatment-plans` | Scientific Treatment Plans tooling and automation. |
-| `scientific-umap-learn` | Scientific Umap Learn tooling and automation. |
-| `scientific-uniprot-database` | Scientific Uniprot Database tooling and automation. |
-| `scientific-usfiscaldata` | Scientific Usfiscaldata tooling and automation. |
-| `scientific-uspto-database` | Scientific Uspto Database tooling and automation. |
-| `scientific-vaex` | Scientific Vaex tooling and automation. |
-| `scientific-venue-templates` | Scientific Venue Templates tooling and automation. |
-| `scientific-what-if-oracle` | Scientific What If Oracle tooling and automation. |
-| `scientific-xlsx` | Scientific Xlsx tooling and automation. |
-| `scientific-zarr-python` | Scientific Zarr Python tooling and automation. |
-| `scientific-zinc-database` | Scientific Zinc Database tooling and automation. |
+| `scientific-adaptyv` | How to use the Adaptyv Bio Foundry API and Python SDK for protein experiment design, submission, and results retrieval. |
+| `scientific-aeon` | This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, ... |
+| `scientific-anndata` | Data structure for annotated matrices in single-cell analysis. |
+| `scientific-arboreto` | Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). |
+| `scientific-astropy` | Comprehensive Python library for astronomy and astrophysics. |
+| `scientific-benchling-integration` | Benchling R&D platform integration. |
+| `scientific-bgpt-paper-search` | Search scientific papers and retrieve structured experimental data extracted from full-text studies via the BGPT MCP server. |
+| `scientific-biopython` | Comprehensive molecular biology toolkit. |
+| `scientific-bioservices` | Unified Python interface to 40+ bioinformatics services. |
+| `scientific-cellxgene-census` | Query the CELLxGENE Census (61M+ cells) programmatically. |
+| `scientific-cirq` | Google quantum computing framework. |
+| `scientific-citation-management` | Comprehensive citation management for academic research. |
+| `scientific-clinical-decision-support` | Generate professional clinical decision support (CDS) documents for pharmaceutical and clinical research settings, including patient cohort analyse... |
+| `scientific-clinical-reports` | Write comprehensive clinical reports including case reports (CARE guidelines), diagnostic reports (radiology/pathology/lab), clinical trial reports... |
+| `scientific-cobrapy` | Constraint-based metabolic modeling (COBRA). |
+| `scientific-consciousness-council` | Run a multi-perspective Mind Council deliberation on any question, decision, or creative challenge. |
+| `scientific-dask` | Distributed computing for larger-than-RAM pandas/NumPy workflows. |
+| `scientific-database-lookup` | Search 78 public scientific, biomedical, materials science, and economic databases via their REST APIs and return structured JSON results. |
+| `scientific-datamol` | Pythonic wrapper around RDKit with simplified interface and sensible defaults. |
+| `scientific-deepchem` | Molecular ML with diverse featurizers and pre-built datasets. |
+| `scientific-deeptools` | NGS analysis toolkit. |
+| `scientific-depmap` | Query the Cancer Dependency Map (DepMap) for cancer cell line gene dependency scores (CRISPR Chronos), drug sensitivity data, and gene effect profi... |
+| `scientific-dhdna-profiler` | Extract cognitive patterns and thinking fingerprints from any text. |
+| `scientific-diffdock` | Diffusion-based molecular docking. |
+| `scientific-dnanexus-integration` | DNAnexus cloud genomics platform. |
+| `scientific-docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). |
+| `scientific-esm` | Comprehensive toolkit for protein language models including ESM3 (generative multimodal protein design across sequence, structure, and function) an... |
+| `scientific-etetoolkit` | Phylogenetic tree toolkit (ETE). |
+| `scientific-exploratory-data-analysis` | Perform comprehensive exploratory data analysis on scientific data files across 200+ file formats. |
+| `scientific-flowio` | Parse FCS (Flow Cytometry Standard) files v2.0-3.1. |
+| `scientific-fluidsim` | Framework for computational fluid dynamics simulations using Python. |
+| `scientific-generate-image` | Generate or edit images using AI models (FLUX, Nano Banana 2). |
+| `scientific-geniml` | This skill should be used when working with genomic interval data (BED files) for machine learning tasks. |
+| `scientific-geomaster` | Comprehensive geospatial science skill covering GIS, remote sensing, spatial analysis, and ML for Earth observation across 70+ topics with 500+ cod... |
+| `scientific-geopandas` | Python library for working with geospatial vector data including shapefiles, GeoJSON, and GeoPackage files. |
+| `scientific-get-available-resources` | This skill should be used at the start of any computationally intensive scientific task to detect and report available system resources (CPU cores,... |
+| `scientific-gget` | Fast CLI/Python queries to 20+ bioinformatics databases. |
+| `scientific-ginkgo-cloud-lab` | Submit and manage protocols on Ginkgo Bioworks Cloud Lab (cloud.ginkgo.bio), a web-based interface for autonomous lab execution on Reconfigurable A... |
+| `scientific-glycoengineering` | Analyze and engineer protein glycosylation. |
+| `scientific-gtars` | High-performance toolkit for genomic interval analysis in Rust with Python bindings. |
+| `scientific-histolab` | Lightweight WSI tile extraction and preprocessing. |
+| `scientific-hypogenic` | Automated LLM-driven hypothesis generation and testing on tabular datasets. |
+| `scientific-hypothesis-generation` | Structured hypothesis formulation from observations. |
+| `scientific-imaging-data-commons` | Query and download public cancer imaging data from NCI Imaging Data Commons using idc-index. |
+| `scientific-infographics` | Create professional infographics using Nano Banana Pro AI with smart iterative refinement. |
+| `scientific-iso-13485-certification` | Comprehensive toolkit for preparing ISO 13485 certification documentation for medical device Quality Management Systems. |
+| `scientific-labarchive-integration` | Electronic lab notebook API integration. |
+| `scientific-lamindb` | This skill should be used when working with LaminDB, an open-source data framework for biology that makes data queryable, traceable, reproducible, ... |
+| `scientific-latchbio-integration` | Latch platform for bioinformatics workflows. |
+| `scientific-latex-posters` | Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. |
+| `scientific-literature-review` | Conduct comprehensive, systematic literature reviews using multiple academic databases (PubMed, arXiv, bioRxiv, Semantic Scholar, etc.). |
+| `scientific-markdown-mermaid-writing` | Comprehensive markdown and Mermaid diagram writing skill. |
+| `scientific-market-research-reports` | Generate comprehensive market research reports (50+ pages) in the style of top consulting firms (McKinsey, BCG, Gartner). |
+| `scientific-markitdown` | Convert files and office documents to Markdown. |
+| `scientific-matchms` | Spectral similarity and compound identification for metabolomics. |
+| `scientific-matlab` | MATLAB and GNU Octave numerical computing for matrix operations, data analysis, visualization, and scientific computing. |
+| `scientific-matplotlib` | Low-level plotting library for full customization. |
+| `scientific-medchem` | Medicinal chemistry filters. |
+| `scientific-modal` | Cloud computing platform for running Python on GPUs and serverless infrastructure. |
+| `scientific-molecular-dynamics` | Run and analyze molecular dynamics simulations with OpenMM and MDAnalysis. |
+| `scientific-molfeat` | Molecular featurization for ML (100+ featurizers). |
+| `scientific-networkx` | Comprehensive toolkit for creating, analyzing, and visualizing complex networks and graphs in Python. |
+| `scientific-neurokit2` | Comprehensive biosignal processing toolkit for analyzing physiological data including ECG, EEG, EDA, RSP, PPG, EMG, and EOG signals. |
+| `scientific-neuropixels-analysis` | Neuropixels neural recording analysis. |
+| `scientific-omero-integration` | Microscopy data management platform. |
+| `scientific-open-notebook` | Self-hosted, open-source alternative to Google NotebookLM for AI-powered research and document analysis. |
+| `scientific-opentrons-integration` | Official Opentrons Protocol API for OT-2 and Flex robots. |
+| `scientific-optimize-for-gpu` | GPU-accelerate Python code using CuPy, Numba CUDA, Warp, cuDF, cuML, cuGraph, KvikIO, cuCIM, cuxfilter, cuVS, cuSpatial, and RAFT. |
+| `scientific-paper-lookup` | Search 10 academic paper databases via their REST APIs to find research papers, preprints, and scholarly articles. |
+| `scientific-paperzilla` | Chat with your agent about projects, recommendations, and canonical papers in Paperzilla. |
+| `scientific-parallel-web` | Search the web, extract URL content, and run deep research using the Parallel Chat API and Extract API. |
+| `scientific-pathml` | Full-featured computational pathology toolkit. |
+| `scientific-pdf` | Use this skill whenever the user wants to do anything with PDF files. |
+| `scientific-peer-review` | Structured manuscript/grant review with checklist-based evaluation. |
+| `scientific-pennylane` | Hardware-agnostic quantum ML framework with automatic differentiation. |
+| `scientific-perplexity-search` | Perform AI-powered web searches with real-time information using Perplexity models via LiteLLM and OpenRouter. |
+| `scientific-phylogenetics` | Build and analyze phylogenetic trees using MAFFT (multiple alignment), IQ-TREE 2 (maximum likelihood), and FastTree (fast NJ/ML). |
+| `scientific-polars` | Fast in-memory DataFrame library for datasets that fit in RAM. |
+| `scientific-polars-bio` | High-performance genomic interval operations and bioinformatics file I/O on Polars DataFrames. |
+| `scientific-pptx` | Use this skill any time a .pptx file is involved in any way — as input, output, or both. |
+| `scientific-pptx-posters` | Create research posters using HTML/CSS that can be exported to PDF or PPTX. |
+| `scientific-primekg` | Query the Precision Medicine Knowledge Graph (PrimeKG) for multiscale biological data including genes, drugs, diseases, phenotypes, and more. |
+| `scientific-protocolsio-integration` | Integration with protocols.io API for managing scientific protocols. |
+| `scientific-pufferlib` | High-performance reinforcement learning framework optimized for speed and scale. |
+| `scientific-pydeseq2` | Differential gene expression analysis (Python DESeq2). |
+| `scientific-pydicom` | Python library for working with DICOM (Digital Imaging and Communications in Medicine) files. |
+| `scientific-pyhealth` | Comprehensive healthcare AI toolkit for developing, testing, and deploying machine learning models with clinical data. |
+| `scientific-pylabrobot` | Vendor-agnostic lab automation framework. |
+| `scientific-pymatgen` | Materials science toolkit. |
+| `scientific-pymc` | Bayesian modeling with PyMC. |
+| `scientific-pymoo` | Multi-objective optimization framework. |
+| `scientific-pyopenms` | Complete mass spectrometry analysis platform. |
+| `scientific-pysam` | Genomic file toolkit. |
+| `scientific-pytdc` | Therapeutics Data Commons. |
+| `scientific-pytorch-lightning` | Deep learning framework (PyTorch Lightning). |
+| `scientific-pyzotero` | Interact with Zotero reference management libraries using the pyzotero Python client. |
+| `scientific-qiskit` | IBM quantum computing framework. |
+| `scientific-qutip` | Quantum physics simulation library for open quantum systems. |
+| `scientific-rdkit` | Cheminformatics toolkit for fine-grained molecular control. |
+| `scientific-research-grants` | Write competitive research proposals for NSF, NIH, DOE, DARPA, and Taiwan NSTC. |
+| `scientific-research-lookup` | Look up current research information using the Parallel Chat API (primary) or Perplexity sonar-pro-search (academic paper searches). |
+| `scientific-rowan` | Rowan is a cloud-native molecular modeling and medicinal-chemistry workflow platform with a Python API. |
+| `scientific-scanpy` | Standard single-cell RNA-seq analysis pipeline. |
+| `scientific-scholar-evaluation` | Systematically evaluate scholarly work using the ScholarEval framework, providing structured assessment across research quality dimensions includin... |
+| `scientific-scientific-brainstorming` | Creative research ideation and exploration. |
+| `scientific-scientific-critical-thinking` | Evaluate scientific claims and evidence quality. |
+| `scientific-scientific-schematics` | Create publication-quality scientific diagrams using Nano Banana 2 AI with smart iterative refinement. |
+| `scientific-scientific-slides` | Build slide decks and presentations for research talks. |
+| `scientific-scientific-visualization` | Meta-skill for publication-ready figures. |
+| `scientific-scientific-writing` | Core skill for the deep research and writing tool. |
+| `scientific-scikit-bio` | Biological data toolkit. |
+| `scientific-scikit-learn` | Machine learning in Python with scikit-learn. |
+| `scientific-scikit-survival` | Comprehensive toolkit for survival analysis and time-to-event modeling in Python using scikit-survival. |
+| `scientific-scvelo` | RNA velocity analysis with scVelo. |
+| `scientific-scvi-tools` | Deep generative models for single-cell omics. |
+| `scientific-seaborn` | Statistical visualization with pandas integration. |
+| `scientific-shap` | Model interpretability and explainability using SHAP (SHapley Additive exPlanations). |
+| `scientific-simpy` | Process-based discrete-event simulation framework in Python. |
+| `scientific-stable-baselines3` | Production-ready reinforcement learning algorithms (PPO, SAC, DQN, TD3, DDPG, A2C) with scikit-learn-like API. |
+| `scientific-statistical-analysis` | Guided statistical analysis with test selection and reporting. |
+| `scientific-statsmodels` | Statistical models library for Python. |
+| `scientific-sympy` | Use this skill when working with symbolic mathematics in Python. |
+| `scientific-tiledbvcf` | Efficient storage and retrieval of genomic variant data using TileDB. |
+| `scientific-timesfm-forecasting` | Zero-shot time series forecasting with Google's TimesFM foundation model. |
+| `scientific-torch-geometric` | Guide for building Graph Neural Networks with PyTorch Geometric (PyG). |
+| `scientific-torchdrug` | PyTorch-native graph neural networks for molecules and proteins. |
+| `scientific-transformers` | This skill should be used when working with pre-trained transformer models for natural language processing, computer vision, audio, or multimodal t... |
+| `scientific-treatment-plans` | Generate concise (3-4 page), focused medical treatment plans in LaTeX/PDF format for all clinical specialties. |
+| `scientific-umap-learn` | UMAP dimensionality reduction. |
+| `scientific-usfiscaldata` | Query the U.S. |
+| `scientific-vaex` | Use this skill for processing and analyzing large tabular datasets (billions of rows) that exceed available RAM. |
+| `scientific-venue-templates` | Access comprehensive LaTeX templates, formatting requirements, and submission guidelines for major scientific publication venues (Nature, Science, ... |
+| `scientific-what-if-oracle` | Run structured What-If scenario analysis with multi-branch possibility exploration. |
+| `scientific-xlsx` | Use this skill any time a spreadsheet file is the primary input or output. |
+| `scientific-zarr-python` | Chunked N-D arrays for cloud storage. |
 
-### tob (61 skills)
+### tob (73 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `tob-address-sanitizer` | Address Sanitizer tooling and automation. |
-| `tob-aflpp` | Aflpp tooling and automation. |
-| `tob-agentic-actions-auditor` | Agentic Actions Auditor tooling and automation. |
-| `tob-algorand-vulnerability-scanner` | Algorand Vulnerability Scanner tooling and automation. |
-| `tob-ask-questions-if-underspecified` | Ask Questions If Underspecified tooling and automation. |
-| `tob-atheris` | Atheris tooling and automation. |
-| `tob-audit-context-building` | Audit Context Building tooling and automation. |
-| `tob-audit-prep-assistant` | Audit Prep Assistant tooling and automation. |
-| `tob-burpsuite-project-parser` | Burpsuite Project Parser tooling and automation. |
-| `tob-cairo-vulnerability-scanner` | Cairo Vulnerability Scanner tooling and automation. |
-| `tob-cargo-fuzz` | Cargo Fuzz tooling and automation. |
-| `tob-claude-in-chrome-troubleshooting` | Claude In Chrome Troubleshooting tooling and automation. |
-| `tob-code-maturity-assessor` | Code Maturity Assessor tooling and automation. |
-| `tob-codeql` | Codeql tooling and automation. |
-| `tob-constant-time-analysis` | Constant Time Analysis tooling and automation. |
-| `tob-constant-time-testing` | Constant Time Testing tooling and automation. |
-| `tob-cosmos-vulnerability-scanner` | Cosmos Vulnerability Scanner tooling and automation. |
-| `tob-coverage-analysis` | Coverage Analysis tooling and automation. |
-| `tob-debug-buttercup` | Debug Buttercup password manager issues and extension failures. |
-| `tob-designing-workflow-skills` | Designing Workflow Skills tooling and automation. |
-| `tob-devcontainer-setup` | Devcontainer Setup tooling and automation. |
-| `tob-differential-review` | Security-focused differential code review for pull requests. |
-| `tob-dwarf-expert` | Dwarf Expert tooling and automation. |
-| `tob-entry-point-analyzer` | Entry Point Analyzer tooling and automation. |
-| `tob-firebase-apk-scanner` | Firebase Apk Scanner tooling and automation. |
-| `tob-fp-check` | Fp Check tooling and automation. |
-| `tob-fuzzing-dictionary` | Fuzzing Dictionary tooling and automation. |
-| `tob-fuzzing-obstacles` | Fuzzing Obstacles tooling and automation. |
+| `tob-address-sanitizer` | AddressSanitizer detects memory errors during fuzzing. |
+| `tob-aflpp` | AFL++ is a fork of AFL with better fuzzing performance and advanced features. |
+| `tob-agentic-actions-auditor` | Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and G... |
+| `tob-algorand-vulnerability-scanner` | Scans Algorand smart contracts for 11 common vulnerabilities including rekeying attacks, unchecked transaction fees, missing field validations, and... |
+| `tob-ask-questions-if-underspecified` | Clarify requirements before implementing. |
+| `tob-atheris` | Atheris is a coverage-guided Python fuzzer based on libFuzzer. |
+| `tob-audit-augmentation` | Augments Trailmark code graphs with external audit findings from SARIF static analysis results and weAudit annotation files. |
+| `tob-audit-context-building` | Enables ultra-granular, line-by-line code analysis to build deep architectural context before vulnerability or bug finding. |
+| `tob-audit-prep-assistant` | Prepares codebases for security review using Trail of Bits' checklist. |
+| `tob-burpsuite-project-parser` | Searches and explores Burp Suite project files (.burp) from the command line. |
+| `tob-cairo-vulnerability-scanner` | Scans Cairo/StarkNet smart contracts for 6 critical vulnerabilities including felt252 arithmetic overflow, L1-L2 messaging issues, address conversi... |
+| `tob-cargo-fuzz` | cargo-fuzz is the de facto fuzzing tool for Rust projects using Cargo. |
+| `tob-claude-in-chrome-troubleshooting` | Diagnose and fix Claude in Chrome MCP extension connectivity issues. |
+| `tob-code-maturity-assessor` | Systematic code maturity assessment using Trail of Bits' 9-category framework. |
+| `tob-codeql` | Scans a codebase for security vulnerabilities using CodeQL's interprocedural data flow and taint tracking analysis. |
+| `tob-constant-time-analysis` | Detects timing side-channel vulnerabilities in cryptographic code. |
+| `tob-constant-time-testing` | Constant-time testing detects timing side channels in cryptographic code. |
+| `tob-cosmos-vulnerability-scanner` | Scans Cosmos SDK blockchain modules and CosmWasm contracts for consensus-critical vulnerabilities — chain halts, fund loss, state divergence. |
+| `tob-coverage-analysis` | Coverage analysis measures code exercised during fuzzing. |
+| `tob-crypto-protocol-diagram` | Extracts protocol message flow from source code, RFCs, academic papers, pseudocode, informal prose, ProVerif (.pv), or Tamarin (.spthy) models and ... |
+| `tob-debug-buttercup` | Debugs the Buttercup CRS (Cyber Reasoning System) running on Kubernetes. |
+| `tob-designing-workflow-skills` | Guides the design and structuring of workflow-based Claude Code skills with multi-step phases, decision trees, subagent delegation, and progressive... |
+| `tob-devcontainer-setup` | Creates devcontainers with Claude Code, language-specific tooling (Python/Node/Rust/Go), and persistent volumes. |
+| `tob-diagramming-code` | Generates Mermaid diagrams from Trailmark code graphs. |
+| `tob-differential-review` | Performs security-focused differential review of code changes (PRs, commits, diffs). |
+| `tob-dimensional-analysis` | Annotates codebases with dimensional analysis comments documenting units, dimensions, and decimal scaling. |
+| `tob-dwarf-expert` | Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard (v3-v5). |
+| `tob-entry-point-analyzer` | Analyzes smart contract codebases to identify state-changing entry points for security auditing. |
+| `tob-firebase-apk-scanner` | Scans Android APKs for Firebase security misconfigurations including open databases, storage buckets, authentication issues, and exposed cloud func... |
+| `tob-fp-check` | Systematically verifies suspected security bugs to eliminate false positives. |
+| `tob-fuzzing-dictionary` | Fuzzing dictionaries guide fuzzers with domain-specific tokens. |
+| `tob-fuzzing-obstacles` | Techniques for patching code to overcome fuzzing obstacles. |
+| `tob-genotoxic` | Graph-informed mutation testing triage. |
 | `tob-gh-cli` | Intercepts GitHub URL fetches and redirects to the authenticated `gh` CLI. |
-| `tob-git-cleanup` | Git Cleanup tooling and automation. |
-| `tob-guidelines-advisor` | Guidelines Advisor tooling and automation. |
-| `tob-harness-writing` | Harness Writing tooling and automation. |
-| `tob-insecure-defaults` | Insecure Defaults tooling and automation. |
-| `tob-interpreting-culture-index` | Interpreting Culture Index tooling and automation. |
-| `tob-let-fate-decide` | Let Fate Decide tooling and automation. |
-| `tob-libafl` | Libafl tooling and automation. |
-| `tob-libfuzzer` | Libfuzzer tooling and automation. |
-| `tob-modern-python` | Modern Python tooling and automation. |
-| `tob-ossfuzz` | Ossfuzz tooling and automation. |
-| `tob-property-based-testing` | Property Based Testing tooling and automation. |
-| `tob-ruzzy` | Ruzzy tooling and automation. |
-| `tob-sarif-parsing` | Sarif Parsing tooling and automation. |
-| `tob-seatbelt-sandboxer` | Seatbelt Sandboxer tooling and automation. |
-| `tob-second-opinion` | Second Opinion tooling and automation. |
-| `tob-secure-workflow-guide` | Secure Workflow Guide tooling and automation. |
-| `tob-semgrep` | Semgrep tooling and automation. |
-| `tob-semgrep-rule-creator` | Semgrep Rule Creator tooling and automation. |
-| `tob-semgrep-rule-variant-creator` | Semgrep Rule Variant Creator tooling and automation. |
-| `tob-sharp-edges` | Sharp Edges tooling and automation. |
-| `tob-skill-improver` | Skill Improver tooling and automation. |
-| `tob-solana-vulnerability-scanner` | Solana Vulnerability Scanner tooling and automation. |
-| `tob-spec-to-code-compliance` | Spec To Code Compliance tooling and automation. |
-| `tob-substrate-vulnerability-scanner` | Substrate Vulnerability Scanner tooling and automation. |
-| `tob-supply-chain-risk-auditor` | Supply Chain Risk Auditor tooling and automation. |
-| `tob-testing-handbook-generator` | Testing Handbook Generator tooling and automation. |
-| `tob-token-integration-analyzer` | Token Integration Analyzer tooling and automation. |
-| `tob-ton-vulnerability-scanner` | Ton Vulnerability Scanner tooling and automation. |
-| `tob-variant-analysis` | Variant Analysis tooling and automation. |
-| `tob-wycheproof` | Wycheproof tooling and automation. |
-| `tob-yara-rule-authoring` | Yara Rule Authoring tooling and automation. |
-| `tob-zeroize-audit` | Zeroize Audit tooling and automation. |
+| `tob-git-cleanup` | Safely analyzes and cleans up local git branches and worktrees by categorizing them as merged, squash-merged, superseded, or active work. |
+| `tob-graph-evolution` | Compares Trailmark code graphs at two source code snapshots (git commits, tags, or directories) to surface security-relevant structural changes. |
+| `tob-guidelines-advisor` | Smart contract development advisor based on Trail of Bits' best practices. |
+| `tob-harness-writing` | Techniques for writing effective fuzzing harnesses across languages. |
+| `tob-insecure-defaults` | Detects fail-open insecure defaults (hardcoded secrets, weak auth, permissive security) that allow apps to run insecurely in production. |
+| `tob-interpreting-culture-index` | Interprets Culture Index (CI) surveys, behavioral profiles, and personality assessment data. |
+| `tob-let-fate-decide` | Draws 4 Tarot cards to inject entropy into planning when prompts are vague, ambiguous, or casually delegated. |
+| `tob-libafl` | LibAFL is a modular fuzzing library for building custom fuzzers. |
+| `tob-libfuzzer` | Coverage-guided fuzzer built into LLVM for C/C++ projects. |
+| `tob-mermaid-to-proverif` | Translates Mermaid sequenceDiagrams describing cryptographic protocols into ProVerif formal verification models (.pv files). |
+| `tob-modern-python` | Configures Python projects with modern tooling (uv, ruff, ty). |
+| `tob-mutation-testing` | Configures mewt or muton mutation testing campaigns — scopes targets, tunes timeouts, and optimizes long-running runs. |
+| `tob-ossfuzz` | OSS-Fuzz provides free continuous fuzzing for open source projects. |
+| `tob-property-based-testing` | Provides guidance for property-based testing across multiple languages and smart contracts. |
+| `tob-ruzzy` | Ruzzy is a coverage-guided Ruby fuzzer by Trail of Bits. |
+| `tob-sarif-parsing` | Parses and processes SARIF files from static analysis tools like CodeQL, Semgrep, or other scanners. |
+| `tob-seatbelt-sandboxer` | Generates minimal macOS Seatbelt sandbox configurations. |
+| `tob-second-opinion` | Runs external LLM code reviews (OpenAI Codex or Google Gemini CLI) on uncommitted changes, branch diffs, or specific commits. |
+| `tob-secure-workflow-guide` | Guides through Trail of Bits' 5-step secure development workflow. |
+| `tob-semgrep` | Run Semgrep static analysis scan on a codebase using parallel subagents. |
+| `tob-semgrep-rule-creator` | Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. |
+| `tob-semgrep-rule-variant-creator` | Creates language variants of existing Semgrep rules. |
+| `tob-sharp-edges` | Identifies error-prone APIs, dangerous configurations, and footgun designs that enable security mistakes. |
+| `tob-skill-improver` | Iteratively reviews and fixes Claude Code skill quality issues until they meet standards. |
+| `tob-solana-vulnerability-scanner` | Scans Solana programs for 6 critical vulnerabilities including arbitrary CPI, improper PDA validation, missing signer/ownership checks, and sysvar ... |
+| `tob-spec-to-code-compliance` | Verifies code implements exactly what documentation specifies for blockchain audits. |
+| `tob-substrate-vulnerability-scanner` | Scans Substrate/Polkadot pallets for 7 critical vulnerabilities including arithmetic overflow, panic DoS, incorrect weights, and bad origin checks. |
+| `tob-supply-chain-risk-auditor` | Identifies dependencies at heightened risk of exploitation or takeover. |
+| `tob-testing-handbook-generator` | Meta-skill that analyzes the Trail of Bits Testing Handbook (appsec.guide) and generates Claude Code skills for security testing tools and techniques. |
+| `tob-token-integration-analyzer` | Token integration and implementation analyzer based on Trail of Bits' token integration checklist. |
+| `tob-ton-vulnerability-scanner` | Scans TON (The Open Network) smart contracts for 3 critical vulnerabilities including integer-as-boolean misuse, fake Jetton contracts, and forward... |
+| `tob-trailmark` | Builds and queries multi-language source code graphs for security analysis. |
+| `tob-trailmark-structural` | Runs full trailmark structural analysis with all pre-analysis passes (blast radius, taint propagation, privilege boundaries, complexity hotspots). |
+| `tob-trailmark-summary` | Runs a trailmark summary analysis on a codebase. |
+| `tob-variant-analysis` | Find similar vulnerabilities and bugs across codebases using pattern-based analysis. |
+| `tob-vector-forge` | Mutation-driven test vector generation. |
+| `tob-wycheproof` | Wycheproof provides test vectors for validating cryptographic implementations. |
+| `tob-yara-rule-authoring` | Guides authoring of high-quality YARA-X detection rules for malware identification. |
+| `tob-zeroize-audit` | Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-level anal... |
 
 ### finance (56 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `finance-equity-research-catalyst-calendar` | Equity Research Catalyst Calendar tooling and automation. |
-| `finance-equity-research-earnings-analysis` | Equity Research Earnings Analysis tooling and automation. |
-| `finance-equity-research-earnings-preview` | Equity Research Earnings Preview tooling and automation. |
-| `finance-equity-research-idea-generation` | Equity Research Idea Generation tooling and automation. |
-| `finance-equity-research-initiating-coverage` | Equity Research Initiating Coverage tooling and automation. |
-| `finance-equity-research-model-update` | Equity Research Model Update tooling and automation. |
-| `finance-equity-research-morning-note` | Equity Research Morning Note tooling and automation. |
-| `finance-equity-research-sector-overview` | Equity Research Sector Overview tooling and automation. |
-| `finance-equity-research-thesis-tracker` | Equity Research Thesis Tracker tooling and automation. |
-| `finance-financial-analysis-3-statement-model` | Financial Analysis 3 Statement Model tooling and automation. |
-| `finance-financial-analysis-audit-xls` | Financial Analysis Audit Xls tooling and automation. |
-| `finance-financial-analysis-clean-data-xls` | Financial Analysis Clean Data Xls tooling and automation. |
-| `finance-financial-analysis-competitive-analysis` | Financial Analysis Competitive Analysis tooling and automation. |
-| `finance-financial-analysis-comps-analysis` | Financial Analysis Comps Analysis tooling and automation. |
-| `finance-financial-analysis-dcf-model` | Financial Analysis Dcf Model tooling and automation. |
-| `finance-financial-analysis-deck-refresh` | Financial Analysis Deck Refresh tooling and automation. |
-| `finance-financial-analysis-ib-check-deck` | Financial Analysis Ib Check Deck tooling and automation. |
-| `finance-financial-analysis-lbo-model` | Financial Analysis Lbo Model tooling and automation. |
-| `finance-financial-analysis-ppt-template-creator` | Financial Analysis Ppt Template Creator tooling and automation. |
-| `finance-financial-analysis-skill-creator` | Financial Analysis Skill Creator tooling and automation. |
-| `finance-investment-banking-buyer-list` | Investment Banking Buyer List tooling and automation. |
-| `finance-investment-banking-cim-builder` | Investment Banking Cim Builder tooling and automation. |
-| `finance-investment-banking-datapack-builder` | Investment Banking Datapack Builder tooling and automation. |
-| `finance-investment-banking-deal-tracker` | Investment Banking Deal Tracker tooling and automation. |
-| `finance-investment-banking-merger-model` | Investment Banking Merger Model tooling and automation. |
-| `finance-investment-banking-pitch-deck` | Investment Banking Pitch Deck tooling and automation. |
-| `finance-investment-banking-process-letter` | Investment Banking Process Letter tooling and automation. |
-| `finance-investment-banking-strip-profile` | Investment Banking Strip Profile tooling and automation. |
-| `finance-investment-banking-teaser` | Investment Banking Teaser tooling and automation. |
-| `finance-lseg-bond-futures-basis` | Lseg Bond Futures Basis tooling and automation. |
-| `finance-lseg-bond-relative-value` | Lseg Bond Relative Value tooling and automation. |
-| `finance-lseg-equity-research` | Lseg Equity Research tooling and automation. |
-| `finance-lseg-fixed-income-portfolio` | Lseg Fixed Income Portfolio tooling and automation. |
-| `finance-lseg-fx-carry-trade` | Lseg Fx Carry Trade tooling and automation. |
-| `finance-lseg-macro-rates-monitor` | Lseg Macro Rates Monitor tooling and automation. |
-| `finance-lseg-option-vol-analysis` | Lseg Option Vol Analysis tooling and automation. |
-| `finance-lseg-swap-curve-strategy` | Lseg Swap Curve Strategy tooling and automation. |
-| `finance-private-equity-ai-readiness` | Private Equity Ai Readiness tooling and automation. |
-| `finance-private-equity-dd-checklist` | Private Equity Dd Checklist tooling and automation. |
-| `finance-private-equity-dd-meeting-prep` | Private Equity Dd Meeting Prep tooling and automation. |
-| `finance-private-equity-deal-screening` | Private Equity Deal Screening tooling and automation. |
-| `finance-private-equity-deal-sourcing` | Private Equity Deal Sourcing tooling and automation. |
-| `finance-private-equity-ic-memo` | Private Equity Ic Memo tooling and automation. |
-| `finance-private-equity-portfolio-monitoring` | Private Equity Portfolio Monitoring tooling and automation. |
-| `finance-private-equity-returns-analysis` | Private Equity Returns Analysis tooling and automation. |
-| `finance-private-equity-unit-economics` | Private Equity Unit Economics tooling and automation. |
-| `finance-private-equity-value-creation-plan` | Private Equity Value Creation Plan tooling and automation. |
-| `finance-spglobal-earnings-preview-beta` | Spglobal Earnings Preview Beta tooling and automation. |
-| `finance-spglobal-funding-digest` | Spglobal Funding Digest tooling and automation. |
-| `finance-spglobal-tear-sheet` | Spglobal Tear Sheet tooling and automation. |
-| `finance-wealth-management-client-report` | Wealth Management Client Report tooling and automation. |
-| `finance-wealth-management-client-review` | Wealth Management Client Review tooling and automation. |
-| `finance-wealth-management-financial-plan` | Wealth Management Financial Plan tooling and automation. |
-| `finance-wealth-management-investment-proposal` | Wealth Management Investment Proposal tooling and automation. |
-| `finance-wealth-management-portfolio-rebalance` | Wealth Management Portfolio Rebalance tooling and automation. |
-| `finance-wealth-management-tax-loss-harvesting` | Wealth Management Tax Loss Harvesting tooling and automation. |
+| `finance-3-statement-model` | Complete, populate and fill out 3-statement financial model templates (Income Statement, Balance Sheet, Cash Flow Statement) . |
+| `finance-ai-readiness` | description: Scan the portfolio for the highest-leverage AI opportunities and rank where to deploy operating-partner time. |
+| `finance-audit-xls` | Audit a spreadsheet for formula accuracy, errors, and common mistakes. |
+| `finance-bond-futures-basis` | Analyze the bond futures basis by pricing futures, identifying the cheapest-to-deliver, and comparing with yield curves to assess delivery option v... |
+| `finance-bond-relative-value` | Perform relative value analysis on bonds by combining pricing, yield curve context, credit spreads, and scenario stress testing. |
+| `finance-buyer-list` | description: Build and organize a universe of potential acquirers for sell-side M&A processes. |
+| `finance-catalyst-calendar` | description: Build and maintain a calendar of upcoming catalysts across a coverage universe — earnings dates, conferences, product launches, regula... |
+| `finance-cim-builder` | description: Structure and draft a Confidential Information Memorandum for sell-side M&A processes. |
+| `finance-clean-data-xls` | Clean up messy spreadsheet data — trim whitespace, fix inconsistent casing, convert numbers-stored-as-text, standardize dates, remove duplicates, a... |
+| `finance-client-report` | description: Generate professional client-facing performance reports with portfolio returns, allocation breakdowns, and market commentary. |
+| `finance-client-review` | description: Prepare for client review meetings with portfolio performance summary, allocation analysis, talking points, and action items. |
+| `finance-competitive-analysis` | Framework for building competitive landscape decks — market positioning, competitor deep-dives, comparative analysis, strategic synthesis. |
+| `finance-comps-analysis` | Build institutional-grade comparable company analyses with operating metrics, valuation multiples, and statistical benchmarking in Excel/spreadshee... |
+| `finance-datapack-builder` | Build professional financial services data packs from various sources including CIMs, offering memorandums, SEC filings, web search, or MCP servers. |
+| `finance-dcf-model` | Real DCF (Discounted Cash Flow) model creation for equity valuation. |
+| `finance-dd-checklist` | description: Generate and track comprehensive due diligence checklists tailored to the target company's sector, deal type, and complexity. |
+| `finance-dd-meeting-prep` | description: Prepare for due diligence meetings — management presentations, expert network calls, customer references, and advisor sessions. |
+| `finance-deal-screening` | description: Quickly screen inbound deal flow — CIMs, teasers, and broker materials — against the fund's investment criteria. |
+| `finance-deal-sourcing` | description: PE deal sourcing workflow — discover target companies, check CRM for existing relationships, and draft personalized founder outreach e... |
+| `finance-deal-tracker` | description: Track multiple live deals with milestones, deadlines, action items, and status updates. |
+| `finance-deck-refresh` | Updates a presentation with new numbers — quarterly refreshes, earnings updates, comp rolls, rebased market data. |
+| `finance-earnings-analysis` | Create professional equity research earnings update reports (8-12 pages, 3,000-5,000 words) analyzing quarterly results for companies already under... |
+| `finance-earnings-preview` | description: Build pre-earnings analysis with estimate models, scenario frameworks, and key metrics to watch. |
+| `finance-earnings-preview-beta` | Generate a concise 4-5 page equity research earnings preview for a single company. |
+| `finance-equity-research` | Generate comprehensive equity research snapshots combining analyst consensus estimates, company fundamentals, historical prices, and macroeconomic ... |
+| `finance-financial-plan` | description: Build or update a comprehensive financial plan covering retirement projections, education funding, estate planning, and cash flow anal... |
+| `finance-fixed-income-portfolio` | Review fixed income portfolios by pricing multiple bonds, retrieving reference data, analyzing cashflows, and running scenario analysis. |
+| `finance-funding-digest` | Generate a polished one-page PowerPoint slide summarizing key takeaways from recent funding rounds and notable capital markets activity across a us... |
+| `finance-fx-carry-trade` | Evaluate FX carry trade opportunities by combining spot rates, forward points, interest rate differentials, volatility surface analysis, and histor... |
+| `finance-ib-check-deck` | Investment banking presentation quality checker. |
+| `finance-ic-memo` | description: Draft a structured investment committee memo for PE deal approval. |
+| `finance-idea-generation` | description: Systematic stock screening and investment idea sourcing. |
+| `finance-initiating-coverage` | Create institutional-quality equity research initiation reports through a 5-task workflow. |
+| `finance-investment-proposal` | description: Create professional investment proposals for prospective clients. |
+| `finance-lbo-model` | This skill should be used when completing LBO (Leveraged Buyout) model templates in Excel for private equity transactions, deal materials, or inves... |
+| `finance-macro-rates-monitor` | Build macroeconomic and rates dashboards combining macro indicators, yield curves, inflation breakevens, and swap rates. |
+| `finance-merger-model` | description: Build accretion/dilution analysis for M&A transactions. |
+| `finance-model-update` | description: Update financial models with new data — quarterly earnings, management guidance, macro changes, or revised assumptions. |
+| `finance-morning-note` | description: Draft concise morning meeting notes summarizing overnight developments, trade ideas, and key events for coverage stocks. |
+| `finance-option-vol-analysis` | Analyze option volatility by combining vol surface data, option pricing with Greeks, and historical price data to assess implied vs realized volati... |
+| `finance-pitch-deck` | Populates investment banking pitch deck templates with data from source files. |
+| `finance-portfolio-monitoring` | description: Track and analyze portfolio company performance against plan. |
+| `finance-portfolio-rebalance` | description: Analyze portfolio allocation drift and generate rebalancing trade recommendations across accounts. |
+| `finance-ppt-template-creator` | Creates self-contained PPT template SKILLS (not presentations) from user-provided PowerPoint templates. |
+| `finance-process-letter` | description: Draft process letters and bid instructions for sell-side M&A processes. |
+| `finance-returns-analysis` | description: Build quick IRR/MOIC sensitivity tables for PE deal evaluation. |
+| `finance-sector-overview` | description: Create comprehensive industry and sector landscape reports covering market dynamics, competitive positioning, key players, and themati... |
+| `finance-skill-creator` | Guide for creating effective skills. |
+| `finance-strip-profile` | Creates professional investment banking strip profiles (company profiles) for pitch books, deal materials, and client presentations. |
+| `finance-swap-curve-strategy` | Analyze the interest rate swap curve by pricing swaps at multiple tenors, overlaying government and inflation curves, and identifying curve trade o... |
+| `finance-tax-loss-harvesting` | description: Identify tax-loss harvesting opportunities across taxable accounts. |
+| `finance-tear-sheet` | Generate professional company tear sheets using S&P Capital IQ data via the Kensho LLM-ready API MCP server. |
+| `finance-teaser` | description: Draft anonymous one-page company teasers for sell-side M&A processes. |
+| `finance-thesis-tracker` | description: Maintain and update investment theses for portfolio positions and watchlist names. |
+| `finance-unit-economics` | description: Analyze unit economics for PE targets — ARR cohorts, LTV/CAC, net retention, payback periods, revenue quality, and margin waterfall. |
+| `finance-value-creation-plan` | description: Structure post-acquisition value creation plans with revenue, cost, and operational levers mapped to an EBITDA bridge. |
 
-### MoizIbnYousaf (48 skills)
+### sentry (22 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `MoizIbnYousaf-algorithmic-art` | MoizIbnYousaf Algorithmic Art tooling and automation. |
-| `MoizIbnYousaf-artifacts-builder` | MoizIbnYousaf Artifacts Builder tooling and automation. |
-| `MoizIbnYousaf-ask-questions-if-underspecified` | MoizIbnYousaf Ask Questions If Underspecified tooling and automation. |
-| `MoizIbnYousaf-backend-development` | MoizIbnYousaf Backend Development tooling and automation. |
-| `MoizIbnYousaf-best-practices` | MoizIbnYousaf Best Practices tooling and automation. |
-| `MoizIbnYousaf-brand-guidelines` | MoizIbnYousaf Brand Guidelines tooling and automation. |
-| `MoizIbnYousaf-canvas-design` | MoizIbnYousaf Canvas Design tooling and automation. |
-| `MoizIbnYousaf-changelog-generator` | MoizIbnYousaf Changelog Generator tooling and automation. |
-| `MoizIbnYousaf-code-documentation` | MoizIbnYousaf Code Documentation tooling and automation. |
-| `MoizIbnYousaf-code-refactoring` | MoizIbnYousaf Code Refactoring tooling and automation. |
-| `MoizIbnYousaf-code-review` | MoizIbnYousaf Code Review tooling and automation. |
-| `MoizIbnYousaf-competitive-ads-extractor` | MoizIbnYousaf Competitive Ads Extractor tooling and automation. |
-| `MoizIbnYousaf-content-research-writer` | MoizIbnYousaf Content Research Writer tooling and automation. |
-| `MoizIbnYousaf-database-design` | MoizIbnYousaf Database Design tooling and automation. |
-| `MoizIbnYousaf-developer-growth-analysis` | MoizIbnYousaf Developer Growth Analysis tooling and automation. |
-| `MoizIbnYousaf-doc-coauthoring` | MoizIbnYousaf Doc Coauthoring tooling and automation. |
-| `MoizIbnYousaf-docx` | MoizIbnYousaf Docx tooling and automation. |
-| `MoizIbnYousaf-domain-name-brainstormer` | MoizIbnYousaf Domain Name Brainstormer tooling and automation. |
-| `MoizIbnYousaf-figma` | MoizIbnYousaf Figma tooling and automation. |
-| `MoizIbnYousaf-figma-implement-design` | MoizIbnYousaf Figma Implement Design tooling and automation. |
-| `MoizIbnYousaf-file-organizer` | MoizIbnYousaf File Organizer tooling and automation. |
-| `MoizIbnYousaf-frontend-design` | MoizIbnYousaf Frontend Design tooling and automation. |
-| `MoizIbnYousaf-gh-fix-ci` | MoizIbnYousaf Gh Fix Ci tooling and automation. |
-| `MoizIbnYousaf-image-enhancer` | MoizIbnYousaf Image Enhancer tooling and automation. |
-| `MoizIbnYousaf-internal-comms` | MoizIbnYousaf Internal Comms tooling and automation. |
-| `MoizIbnYousaf-invoice-organizer` | MoizIbnYousaf Invoice Organizer tooling and automation. |
-| `MoizIbnYousaf-javascript-typescript` | MoizIbnYousaf Javascript Typescript tooling and automation. |
-| `MoizIbnYousaf-jira-issues` | MoizIbnYousaf Jira Issues tooling and automation. |
-| `MoizIbnYousaf-job-application` | MoizIbnYousaf Job Application tooling and automation. |
-| `MoizIbnYousaf-lead-research-assistant` | MoizIbnYousaf Lead Research Assistant tooling and automation. |
-| `MoizIbnYousaf-llm-application-dev` | MoizIbnYousaf Llm Application Dev tooling and automation. |
-| `MoizIbnYousaf-mcp-builder` | MoizIbnYousaf Mcp Builder tooling and automation. |
-| `MoizIbnYousaf-meeting-insights-analyzer` | MoizIbnYousaf Meeting Insights Analyzer tooling and automation. |
-| `MoizIbnYousaf-notion-spec-to-implementation` | MoizIbnYousaf Notion Spec To Implementation tooling and automation. |
-| `MoizIbnYousaf-openai-docs` | MoizIbnYousaf Openai Docs tooling and automation. |
-| `MoizIbnYousaf-pdf` | MoizIbnYousaf Pdf tooling and automation. |
-| `MoizIbnYousaf-playwright` | MoizIbnYousaf Playwright tooling and automation. |
-| `MoizIbnYousaf-pptx` | MoizIbnYousaf Pptx tooling and automation. |
-| `MoizIbnYousaf-python-development` | MoizIbnYousaf Python Development tooling and automation. |
-| `MoizIbnYousaf-qa-regression` | MoizIbnYousaf Qa Regression tooling and automation. |
-| `MoizIbnYousaf-raffle-winner-picker` | MoizIbnYousaf Raffle Winner Picker tooling and automation. |
-| `MoizIbnYousaf-sentry` | MoizIbnYousaf Sentry tooling and automation. |
-| `MoizIbnYousaf-skill-creator` | MoizIbnYousaf Skill Creator tooling and automation. |
-| `MoizIbnYousaf-slack-gif-creator` | MoizIbnYousaf Slack Gif Creator tooling and automation. |
-| `MoizIbnYousaf-theme-factory` | MoizIbnYousaf Theme Factory tooling and automation. |
-| `MoizIbnYousaf-video-downloader` | MoizIbnYousaf Video Downloader tooling and automation. |
-| `MoizIbnYousaf-webapp-testing` | MoizIbnYousaf Webapp Testing tooling and automation. |
-| `MoizIbnYousaf-xlsx` | MoizIbnYousaf Xlsx tooling and automation. |
+| `sentry-agents-md` | This skill should be used when the user asks to "create AGENTS.md", "update AGENTS.md", "maintain agent docs", "set up CLAUDE.md", or needs to keep... |
+| `sentry-blog-writing-guide` | Write, review, and improve blog posts for the Sentry engineering blog following Sentry's specific writing standards, voice, and quality bar. |
+| `sentry-brand-guidelines` | Write copy following Sentry brand guidelines. |
+| `sentry-claude-settings-audit` | Analyze a repository to generate recommended Claude Code settings.json permissions. |
+| `sentry-code-review` | Perform code reviews following Sentry engineering practices. |
+| `sentry-code-simplifier` | Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. |
+| `sentry-commit` | ALWAYS use this skill when committing code changes — never commit directly without it. |
+| `sentry-create-branch` | Create a git branch following Sentry naming conventions. |
+| `sentry-django-access-review` | 'Django access control and IDOR security review. |
+| `sentry-django-perf-review` | Django performance code review. |
+| `sentry-doc-coauthoring` | Guide users through a structured workflow for co-authoring documentation. |
+| `sentry-find-bugs` | Find bugs, security vulnerabilities, and code quality issues in local branch changes. |
+| `sentry-gh-review-requests` | Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a team member. |
+| `sentry-gha-security-review` | 'GitHub Actions security review for workflow exploitation vulnerabilities. |
+| `sentry-iterate-pr` | Iterate on a PR until CI passes. |
+| `sentry-pr-writer` | ALWAYS use this skill when creating or updating pull requests — never create or edit a PR directly without it. |
+| `sentry-presentation-creator` | Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding. |
+| `sentry-security-review` | Security code review for vulnerabilities. |
+| `sentry-skill-scanner` | Scan agent skills for security issues. |
+| `sentry-skill-writer` | Create, synthesize, and iteratively improve agent skills following the Agent Skills specification. |
+| `sentry-sred-project-organizer` | Take a list of projects and their related documentation, and organize them into the SRED format for submission. |
+| `sentry-sred-work-summary` | Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED proj... |
 
-### addyosmani (20 skills)
+### addyosmani (21 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -387,331 +333,301 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-planning-and-task-breakdown` | Breaks work into ordered tasks. |
 | `addyosmani-security-and-hardening` | Hardens code against vulnerabilities. |
 | `addyosmani-shipping-and-launch` | Prepares production launches. |
+| `addyosmani-source-driven-development` | Grounds every implementation decision in official documentation. |
 | `addyosmani-spec-driven-development` | Creates specs before coding. |
 | `addyosmani-test-driven-development` | Drives development with tests. |
 | `addyosmani-using-agent-skills` | Discovers and invokes agent skills. |
 
-### itsmostafa (18 skills)
+### anthropic (18 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `itsmostafa-api-gateway` | Itsmostafa Api Gateway tooling and automation. |
-| `itsmostafa-bedrock` | Itsmostafa Bedrock tooling and automation. |
-| `itsmostafa-cloudformation` | Itsmostafa Cloudformation tooling and automation. |
-| `itsmostafa-cloudwatch` | Itsmostafa Cloudwatch tooling and automation. |
-| `itsmostafa-cognito` | Itsmostafa Cognito tooling and automation. |
-| `itsmostafa-dynamodb` | Itsmostafa Dynamodb tooling and automation. |
-| `itsmostafa-ec2` | Itsmostafa Ec2 tooling and automation. |
-| `itsmostafa-ecs` | Itsmostafa Ecs tooling and automation. |
-| `itsmostafa-eks` | Itsmostafa Eks tooling and automation. |
-| `itsmostafa-eventbridge` | Itsmostafa Eventbridge tooling and automation. |
-| `itsmostafa-iam` | Itsmostafa Iam tooling and automation. |
-| `itsmostafa-lambda` | Itsmostafa Lambda tooling and automation. |
-| `itsmostafa-rds` | Itsmostafa Rds tooling and automation. |
-| `itsmostafa-s3` | Itsmostafa S3 tooling and automation. |
-| `itsmostafa-secrets-manager` | Itsmostafa Secrets Manager tooling and automation. |
-| `itsmostafa-sns` | Itsmostafa Sns tooling and automation. |
-| `itsmostafa-sqs` | Itsmostafa Sqs tooling and automation. |
-| `itsmostafa-step-functions` | Itsmostafa Step Functions tooling and automation. |
+| `anthropic-algorithmic-art` | Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. |
+| `anthropic-brand-guidelines` | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. |
+| `anthropic-canvas-design` | Create beautiful visual art in .png and .pdf documents using design philosophy. |
+| `anthropic-claude-api` | Build, debug, and optimize Claude API / Anthropic SDK apps. |
+| `anthropic-doc-coauthoring` | Guide users through a structured workflow for co-authoring documentation. |
+| `anthropic-docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). |
+| `anthropic-frontend-design` | Create distinctive, production-grade frontend interfaces with high design quality. |
+| `anthropic-internal-comms` | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. |
+| `anthropic-mcp-builder` | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. |
+| `anthropic-pdf` | Use this skill whenever the user wants to do anything with PDF files. |
+| `anthropic-pptx` | Use this skill any time a .pptx file is involved in any way — as input, output, or both. |
+| `anthropic-skill-creator` | Create new skills, modify and improve existing skills, and measure skill performance. |
+| `anthropic-slack-gif-creator` | Knowledge and utilities for creating animated GIFs optimized for Slack. |
+| `anthropic-template` | Replace with description of the skill and when Claude should use it. |
+| `anthropic-theme-factory` | Toolkit for styling artifacts with a theme. |
+| `anthropic-web-artifacts-builder` | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn... |
+| `anthropic-webapp-testing` | Toolkit for interacting with and testing local web applications using Playwright. |
+| `anthropic-xlsx` | Use this skill any time a spreadsheet file is the primary input or output. |
 
-### anthropic (17 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `anthropic-algorithmic-art` | Algorithmic Art tooling and automation. |
-| `anthropic-brand-guidelines` | Brand Guidelines tooling and automation. |
-| `anthropic-canvas-design` | Canvas Design tooling and automation. |
-| `anthropic-claude-api` | Claude Api tooling and automation. |
-| `anthropic-doc-coauthoring` | Doc Coauthoring tooling and automation. |
-| `anthropic-docx` | Docx tooling and automation. |
-| `anthropic-frontend-design` | Frontend Design tooling and automation. |
-| `anthropic-internal-comms` | Internal Comms tooling and automation. |
-| `anthropic-mcp-builder` | Mcp Builder tooling and automation. |
-| `anthropic-pdf` | Pdf tooling and automation. |
-| `anthropic-pptx` | Pptx tooling and automation. |
-| `anthropic-skill-creator` | Skill Creator tooling and automation. |
-| `anthropic-slack-gif-creator` | Slack Gif Creator tooling and automation. |
-| `anthropic-theme-factory` | Theme Factory tooling and automation. |
-| `anthropic-web-artifacts-builder` | Web Artifacts Builder tooling and automation. |
-| `anthropic-webapp-testing` | Webapp Testing tooling and automation. |
-| `anthropic-xlsx` | Xlsx tooling and automation. |
-
-### expo (11 skills)
+### aws (18 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `expo-building-native-ui` | Expo Building Native Ui tooling and automation. |
-| `expo-expo-api-routes` | Expo Expo Api Routes tooling and automation. |
-| `expo-expo-cicd-workflows` | Expo Expo Cicd Workflows tooling and automation. |
-| `expo-expo-deployment` | Expo Expo Deployment tooling and automation. |
-| `expo-expo-dev-client` | Expo Expo Dev Client tooling and automation. |
-| `expo-expo-tailwind-setup` | Expo Expo Tailwind Setup tooling and automation. |
-| `expo-expo-ui-jetpack-compose` | Expo Expo Ui Jetpack Compose tooling and automation. |
-| `expo-expo-ui-swift-ui` | Expo Expo Ui Swift Ui tooling and automation. |
-| `expo-native-data-fetching` | Expo Native Data Fetching tooling and automation. |
-| `expo-upgrading-expo` | Expo Upgrading Expo tooling and automation. |
-| `expo-use-dom` | Expo Use Dom tooling and automation. |
+| `aws-api-gateway` | AWS API Gateway for REST and HTTP API management. |
+| `aws-bedrock` | AWS Bedrock foundation models for generative AI. |
+| `aws-cloudformation` | AWS CloudFormation infrastructure as code for stack management. |
+| `aws-cloudwatch` | AWS CloudWatch monitoring for logs, metrics, alarms, and dashboards. |
+| `aws-cognito` | AWS Cognito user authentication and authorization service. |
+| `aws-dynamodb` | AWS DynamoDB NoSQL database for scalable data storage. |
+| `aws-ec2` | AWS EC2 virtual machine management for instances, AMIs, and networking. |
+| `aws-ecs` | AWS ECS container orchestration for running Docker containers. |
+| `aws-eks` | AWS EKS Kubernetes management for clusters, node groups, and workloads. |
+| `aws-eventbridge` | AWS EventBridge serverless event bus for event-driven architectures. |
+| `aws-iam` | AWS Identity and Access Management for users, roles, policies, and permissions. |
+| `aws-lambda` | AWS Lambda serverless functions for event-driven compute. |
+| `aws-rds` | AWS RDS relational database service for managed databases. |
+| `aws-s3` | AWS S3 object storage for bucket management, object operations, and access control. |
+| `aws-secrets-manager` | AWS Secrets Manager for secure secret storage and rotation. |
+| `aws-sns` | AWS SNS notification service for pub/sub messaging. |
+| `aws-sqs` | AWS SQS message queue service for decoupled architectures. |
+| `aws-step-functions` | AWS Step Functions workflow orchestration with state machines. |
 
-### terraform (10 skills)
+### MoizIbnYousaf (17 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `terraform-azure-verified-modules` | Azure Verified Modules tooling and automation. |
-| `terraform-new-terraform-provider` | New Terraform Provider tooling and automation. |
-| `terraform-provider-actions` | Provider Actions tooling and automation. |
-| `terraform-provider-resources` | Provider Resources tooling and automation. |
-| `terraform-refactor-module` | Refactor Module tooling and automation. |
-| `terraform-run-acceptance-tests` | Run Acceptance Tests tooling and automation. |
-| `terraform-terraform-search-import` | Terraform Search Import tooling and automation. |
-| `terraform-terraform-stacks` | Terraform Stacks tooling and automation. |
-| `terraform-terraform-style-guide` | Terraform Style Guide tooling and automation. |
-| `terraform-terraform-test` | Terraform Test tooling and automation. |
+| `MoizIbnYousaf-ask-questions-if-underspecified` | Clarify requirements before implementing. |
+| `MoizIbnYousaf-audit-library-health` | Use when checking the overall health of a skills library. |
+| `MoizIbnYousaf-backend-development` | Backend API design, database architecture, microservices patterns, and test-driven development. |
+| `MoizIbnYousaf-best-practices` | Transforms vague prompts into optimized Claude Code prompts. |
+| `MoizIbnYousaf-browse-and-evaluate` | Use when exploring the ai-agent-skills catalog to find, compare, and evaluate skills before installing. |
+| `MoizIbnYousaf-build-workspace-docs` | Use when regenerating README.md and WORK_AREAS.md in a managed library workspace. |
+| `MoizIbnYousaf-changelog-generator` | Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits... |
+| `MoizIbnYousaf-code-documentation` | Writing effective code documentation - API docs, README files, inline comments, and technical guides. |
+| `MoizIbnYousaf-content-research-writer` | Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time f... |
+| `MoizIbnYousaf-curate-a-team-library` | Use when building a managed team skills library for a real stack. |
+| `MoizIbnYousaf-database-design` | Database schema design, optimization, and migration patterns for PostgreSQL, MySQL, and NoSQL databases. |
+| `MoizIbnYousaf-install-from-remote-library` | Use when installing skills from a shared ai-agent-skills library repo. |
+| `MoizIbnYousaf-llm-application-dev` | Building applications with Large Language Models - prompt engineering, RAG patterns, and LLM integration. |
+| `MoizIbnYousaf-migrate-skills-between-libraries` | Use when moving skills between library workspaces or upgrading from a personal library to a team library. |
+| `MoizIbnYousaf-review-a-skill` | Use when evaluating whether a skill belongs in a library. |
+| `MoizIbnYousaf-share-a-library` | Use when a managed library is ready to publish to GitHub and hand to teammates as an install command. |
+| `MoizIbnYousaf-update-installed-skills` | Use when syncing or updating previously installed skills to their latest version. |
+
+### hashicorp (16 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `hashicorp-aws-ami-builder` | Build Amazon Machine Images (AMIs) with Packer using the amazon-ebs builder. |
+| `hashicorp-azure-image-builder` | Build Azure managed images and Azure Compute Gallery images with Packer. |
+| `hashicorp-azure-verified-modules` | Azure Verified Modules (AVM) requirements and best practices for developing certified Azure Terraform modules. |
+| `hashicorp-new-terraform-provider` | Use this when scaffolding a new Terraform provider. |
+| `hashicorp-provider-actions` | Implement Terraform Provider actions using the Plugin Framework. |
+| `hashicorp-provider-docs` | Create, update, and review Terraform provider documentation for Terraform Registry using HashiCorp-recommended patterns, tfplugindocs templates, an... |
+| `hashicorp-provider-resources` | Implement Terraform Provider resources and data sources using the Plugin Framework. |
+| `hashicorp-provider-test-patterns` | Terraform provider acceptance test patterns using terraform-plugin-testing with the Plugin Framework. |
+| `hashicorp-push-to-registry` | Push Packer build metadata to HCP Packer registry for tracking and managing image lifecycle. |
+| `hashicorp-refactor-module` | Transform monolithic Terraform configurations into reusable, maintainable modules following HashiCorp's module design principles and community best... |
+| `hashicorp-run-acceptance-tests` | Guide for running acceptance tests for a Terraform provider. |
+| `hashicorp-terraform-search-import` | Discover existing cloud resources using Terraform Search queries and bulk import them into Terraform management. |
+| `hashicorp-terraform-stacks` | Comprehensive guide for working with HashiCorp Terraform Stacks. |
+| `hashicorp-terraform-style-guide` | Generate Terraform HCL code following HashiCorp's official style conventions and best practices. |
+| `hashicorp-terraform-test` | Comprehensive guide for writing and running Terraform tests. |
+| `hashicorp-windows-builder` | Build Windows images with Packer using WinRM communicator and PowerShell provisioners. |
+
+### expo (12 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `expo-building-native-ui` | Complete guide for building beautiful apps with Expo Router. |
+| `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
+| `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
+| `expo-expo-deployment` | Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes |
+| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight |
+| `expo-expo-module` | Guide for writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
+| `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
+| `expo-expo-ui-jetpack-compose` | `@expo/ui/jetpack-compose` package lets you use Jetpack Compose Views and modifiers in your app. |
+| `expo-expo-ui-swift-ui` | `@expo/ui/swift-ui` package lets you use SwiftUI Views and modifiers in your app. |
+| `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
+| `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
+| `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
+
+### opencode (12 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `opencode-archive-legacy-docs` | Normalize legacy repositories by moving scattered documentation into docs-legacy/ (git-aware) and generating a docs-legacy/summary.md before genera... |
+| `opencode-author-and-verify-implementation-plan` | Author and verify per-phase implementation plans by cross-checking the gated phase intent against the current source code and existing docs invento... |
+| `opencode-create-plan` | Create a structured plan (plan.md, phases/, todo.md) for a feature or change. |
+| `opencode-execute-work-package` | Execute a significant implementation unit (phase or major slice) using a gated, stateful subagent loop (steps -> gate -> execute -> digest) without... |
+| `opencode-generate-docs` | Generate project documentation from an existing codebase. |
+| `opencode-generate-handover` | Generate a session handover document that captures progress, decisions, and context for seamless session continuity. |
+| `opencode-resume-plan` | Bootstrap a new session to continue working on an existing plan. |
+| `opencode-review-implementation` | Independent review of a completed implementation against its plan, acceptance criteria, and code quality standards. |
+| `opencode-review-implementation-plan` | Independent review of a phase implementation plan against its scope, codebase reality, and actionability. |
+| `opencode-review-plan` | Independent review of a plan against its requirements, scope, and completeness. |
+| `opencode-update-docs` | Update existing project documentation after code changes. |
+| `opencode-update-plan` | Update an existing plan's status, todo list, and phase progress. |
 
 ### cloudflare (9 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `cloudflare-agents-sdk` | Agents Sdk tooling and automation. |
-| `cloudflare-building-ai-agent-on-cloudflare` | Building Ai Agent On Cloudflare tooling and automation. |
-| `cloudflare-building-mcp-server-on-cloudflare` | Building Mcp Server On Cloudflare tooling and automation. |
-| `cloudflare-cloudflare` | Cloudflare tooling and automation. |
-| `cloudflare-durable-objects` | Durable Objects tooling and automation. |
-| `cloudflare-sandbox-sdk` | Sandbox Sdk tooling and automation. |
-| `cloudflare-web-perf` | Web Perf tooling and automation. |
-| `cloudflare-workers-best-practices` | Workers Best Practices tooling and automation. |
-| `cloudflare-wrangler` | Wrangler tooling and automation. |
+| `cloudflare-agents-sdk` | Build AI agents on Cloudflare Workers using the Agents SDK. |
+| `cloudflare-building-ai-agent-on-cloudflare` | Builds AI agents on Cloudflare using the Agents SDK with state management, real-time WebSockets, scheduled tasks, tool integration, and chat capabi... |
+| `cloudflare-building-mcp-server-on-cloudflare` | Builds remote MCP (Model Context Protocol) servers on Cloudflare Workers with tools, OAuth authentication, and production deployment. |
+| `cloudflare-cloudflare` | Comprehensive Cloudflare platform skill covering Workers, Pages, storage (KV, D1, R2), AI (Workers AI, Vectorize, Agents SDK), networking (Tunnel, ... |
+| `cloudflare-durable-objects` | Create and review Cloudflare Durable Objects. |
+| `cloudflare-sandbox-sdk` | Build sandboxed applications for secure code execution. |
+| `cloudflare-web-perf` | Analyzes web performance using Chrome DevTools MCP. |
+| `cloudflare-workers-best-practices` | Reviews and authors Cloudflare Workers code against production best practices. |
+| `cloudflare-wrangler` | Cloudflare Workers CLI for deploying, developing, and managing Workers, KV, R2, D1, Vectorize, Hyperdrive, Workers AI, Containers, Queues, Workflow... |
 
-### stitch (7 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `stitch-design-md` | Stitch Design Md tooling and automation. |
-| `stitch-enhance-prompt` | Stitch Enhance Prompt tooling and automation. |
-| `stitch-react-components` | Stitch React Components tooling and automation. |
-| `stitch-remotion` | Stitch Remotion tooling and automation. |
-| `stitch-shadcn-ui` | Stitch Shadcn Ui tooling and automation. |
-| `stitch-stitch-design` | Stitch Stitch Design tooling and automation. |
-| `stitch-stitch-loop` | Stitch Stitch Loop tooling and automation. |
-
-### callstack (5 skills)
+### google (8 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `callstack-github` | Callstack Github tooling and automation. |
-| `callstack-github-actions` | Callstack Github Actions tooling and automation. |
-| `callstack-react-native-best-practices` | Callstack React Native Best Practices tooling and automation. |
-| `callstack-react-native-brownfield-migration` | Callstack React Native Brownfield Migration tooling and automation. |
-| `callstack-upgrading-react-native` | Callstack Upgrading React Native tooling and automation. |
+| `google-design-md` | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files |
+| `google-enhance-prompt` | Transforms vague UI ideas into polished, Stitch-optimized prompts. |
+| `google-react-components` | Converts Stitch designs into modular Vite and React components using system-level networking and AST-based validation. |
+| `google-remotion` | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays |
+| `google-shadcn-ui` | Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, an... |
+| `google-stitch-design` | Unified entry point for Stitch design work. |
+| `google-stitch-loop` | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern |
+| `google-taste-design` | Semantic Design System Skill for Google Stitch. |
+
+### vercel (7 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `vercel-composition-patterns` | React composition patterns that scale. |
+| `vercel-deploy-to-vercel` | Deploy applications and websites to Vercel. |
+| `vercel-react-best-practices` | React and Next.js performance optimization guidelines from Vercel Engineering. |
+| `vercel-react-native-skills` | React Native and Expo best practices for building performant mobile apps. |
+| `vercel-react-view-transitions` | Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and ... |
+| `vercel-vercel-cli-with-tokens` | Deploy and manage projects on Vercel using token-based authentication. |
+| `vercel-web-design-guidelines` | Review UI code for Web Interface Guidelines compliance. |
+
+### callstack (6 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `callstack-github` | GitHub patterns using gh CLI for pull requests, stacked PRs, code review, branching strategies, and repository automation. |
+| `callstack-github-actions` | GitHub Actions workflow patterns for React Native iOS simulator and Android emulator cloud builds with downloadable artifacts. |
+| `callstack-react-native-best-practices` | Provides React Native performance optimization guidelines for FPS, TTI, bundle size, memory leaks, re-renders, and animations. |
+| `callstack-react-native-brownfield-migration` | Provides an incremental adoption strategy to migrate native iOS or Android apps to React Native or Expo using @callstack/react-native-brownfield fo... |
+| `callstack-upgrading-react-native` | Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and... |
+| `callstack-validate-skills` | Validates skills in this repo against agentskills.io spec and Claude Code best practices. |
 
 ### JackyST0 (5 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `JackyST0-api-doc-generator` | JackyST0 Api Doc Generator tooling and automation. |
-| `JackyST0-code-review` | JackyST0 Code Review tooling and automation. |
-| `JackyST0-debug-helper` | JackyST0 Debug Helper tooling and automation. |
-| `JackyST0-git-commit` | JackyST0 Git Commit tooling and automation. |
-| `JackyST0-unit-test-generator` | JackyST0 Unit Test Generator tooling and automation. |
+| `JackyST0-api-doc-generator` | Generate API documentation from source code, supporting REST APIs, GraphQL, and various documentation formats. |
+| `JackyST0-code-review` | Smart code review skill that helps review code quality, identify potential issues, and provide improvement suggestions. |
+| `JackyST0-debug-helper` | Help debug code by analyzing error messages, identifying root causes, and providing fix suggestions. |
+| `JackyST0-git-commit` | Git commit message generator that creates conventional commit messages based on code changes. |
+| `JackyST0-unit-test-generator` | Automatically generate unit tests based on source code, supporting multiple languages and testing frameworks. |
 
-### vercel (5 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `vercel-composition-patterns` | Vercel Composition Patterns tooling and automation. |
-| `vercel-deploy-to-vercel` | Vercel Deploy To Vercel tooling and automation. |
-| `vercel-react-best-practices` | Vercel React Best Practices tooling and automation. |
-| `vercel-react-native-skills` | Vercel React Native Skills tooling and automation. |
-| `vercel-web-design-guidelines` | Vercel Web Design Guidelines tooling and automation. |
-
-### packer (4 skills)
+### stripe (3 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `packer-aws-ami-builder` | Packer Aws Ami Builder tooling and automation. |
-| `packer-azure-image-builder` | Packer Azure Image Builder tooling and automation. |
-| `packer-push-to-registry` | Packer Push To Registry tooling and automation. |
-| `packer-windows-builder` | Packer Windows Builder tooling and automation. |
-
-### create (3 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `create-branch` | Create Branch tooling and automation. |
-| `create-plan` | Create Plan tooling and automation. |
-| `create-pr` | Create Pr tooling and automation. |
-
-### skill (3 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `skill-creator` | Skill Creator tooling and automation. |
-| `skill-scanner` | Skill Scanner tooling and automation. |
-| `skill-writer` | Skill Writer tooling and automation. |
-
-### code (2 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `code-review` | Code Review tooling and automation. |
-| `code-simplifier` | Code Simplifier tooling and automation. |
-
-### django (2 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `django-access-review` | Django Access Review tooling and automation. |
-| `django-perf-review` | Django Perf Review tooling and automation. |
-
-### generate (2 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `generate-docs` | Generate Docs tooling and automation. |
-| `generate-handover` | Generate Handover tooling and automation. |
+| `stripe-stripe-best-practices` | Guides Stripe integration decisions — API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properti... |
+| `stripe-stripe-projects` | Use when setting up a new app or local repo with Stripe Projects, provisioning a software stack, or bootstrapping the Projects CLI from a coding ag... |
+| `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions and SDKs |
 
 ### marketing (2 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `marketing-ideas` | Marketing Ideas tooling and automation. |
-| `marketing-psychology` | Marketing Psychology tooling and automation. |
+| `marketing-ideas` | When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. |
+| `marketing-psychology` | When the user wants to apply psychological principles, mental models, or behavioral science to marketing. |
 
 ### product (2 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `product-description-seo` | End-to-end skill for SEO-optimized product descriptions: inventory analysis, generation, quality assurance, catalog update, and deployment. |
-| `product-marketing-context` | Product Marketing Context tooling and automation. |
+| `product-marketing-context` | When the user wants to create or update their product marketing context document. |
 
 ### seo (2 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `seo` | Deterministic LLM-first SEO audits for websites, blogs, and repositories. |
-| `seo-audit` | Seo Audit tooling and automation. |
+| `seo` | Deterministic LLM-first SEO audits for websites, blog posts, and GitHub repositories. |
+| `seo-audit` | When the user wants to audit, review, or diagnose SEO issues on their site. |
 
-### sred (2 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `sred-project-organizer` | Sred Project Organizer tooling and automation. |
-| `sred-work-summary` | Sred Work Summary tooling and automation. |
-
-### stripe (2 skills)
+### supabase (2 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `stripe-stripe-best-practices` | Stripe Stripe Best Practices tooling and automation. |
-| `stripe-upgrade-stripe` | Stripe Upgrade Stripe tooling and automation. |
-
-### update (2 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `update-docs` | Update Docs tooling and automation. |
-| `update-plan` | Update Plan tooling and automation. |
+| `supabase-supabase` | Use when doing ANY task involving Supabase. |
+| `supabase-supabase-postgres-best-practices` | Postgres performance optimization and best practices from Supabase. |
 
 ### ab (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `ab-test-setup` | Ab Test Setup tooling and automation. |
+| `ab-test-setup` | When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. |
 
 ### ad (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `ad-creative` | Ad Creative tooling and automation. |
-
-### agents (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `agents-md` | Md tooling and automation. |
+| `ad-creative` | When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advert... |
 
 ### ai (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `ai-seo` | Ai Seo tooling and automation. |
+| `ai-seo` | When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. |
 
 ### analytics (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `analytics-tracking` | Analytics Tracking tooling and automation. |
-
-### archive (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `archive-legacy-docs` | Archive Legacy Docs tooling and automation. |
-
-### author (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `author-and-verify-implementation-plan` | Author And Verify Implementation Plan tooling and automation. |
-
-### blog (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `blog-writing-guide` | Blog Writing Guide tooling and automation. |
-
-### brand (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `brand-guidelines` | Brand Guidelines tooling and automation. |
+| `analytics-tracking` | When the user wants to set up, improve, or audit analytics tracking and measurement. |
 
 ### churn (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `churn-prevention` | Churn Prevention tooling and automation. |
-
-### claude (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `claude-settings-audit` | Claude Settings Audit tooling and automation. |
+| `churn-prevention` | When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies. |
 
 ### cold (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `cold-email` | Cold Email tooling and automation. |
+| `cold-email` | Write B2B cold emails and follow-up sequences that get replies. |
 
-### commit (1 skills)
+### community (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `commit` | Commit tooling and automation. |
+| `community-marketing` | Build and leverage online communities to drive product growth and brand loyalty. |
 
 ### competitor (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `competitor-alternatives` | Competitor Alternatives tooling and automation. |
+| `competitor-alternatives` | When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. |
 
 ### content (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `content-strategy` | Content Strategy tooling and automation. |
+| `content-strategy` | When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. |
 
 ### copy (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `copy-editing` | Copy Editing tooling and automation. |
+| `copy-editing` | When the user wants to edit, review, or improve existing marketing copy, or refresh outdated content. |
 
 ### copywriting (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `copywriting` | Copywriting tooling and automation. |
+| `copywriting` | When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, ab... |
+
+### customer (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `customer-research` | When the user wants to conduct, analyze, or synthesize customer research. |
 
 ### dispatch (1 skills)
 
@@ -719,17 +635,11 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 |-------|-------------|
 | `dispatch-parallel-agents` | Dispatch independent tasks to parallel subagents when 2+ problems can be solved without shared state or sequential dependencies. |
 
-### doc (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `doc-coauthoring` | Doc Coauthoring tooling and automation. |
-
 ### email (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `email-sequence` | Email Sequence tooling and automation. |
+| `email-sequence` | When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. |
 
 ### execute (1 skills)
 
@@ -737,167 +647,113 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 |-------|-------------|
 | `execute-work-package` | Execute a significant implementation unit (phase or major slice) using a gated subagent loop (blueprint -> gate -> execute -> digest) without creat... |
 
-### find (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `find-bugs` | Find Bugs tooling and automation. |
-
 ### form (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `form-cro` | Form Cro tooling and automation. |
+| `form-cro` | When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms, applica... |
 
 ### free (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `free-tool-strategy` | Free Tool Strategy tooling and automation. |
-
-### gh (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `gh-review-requests` | Gh Review Requests tooling and automation. |
-
-### gha (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `gha-security-review` | Gha Security Review tooling and automation. |
-
-### iterate (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `iterate-pr` | Iterate Pr tooling and automation. |
+| `free-tool-strategy` | When the user wants to plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or brand awareness. |
 
 ### launch (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `launch-strategy` | Launch Strategy tooling and automation. |
+| `launch-strategy` | When the user wants to plan a product launch, feature announcement, or release strategy. |
 
 ### lead (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `lead-magnets` | Lead Magnets tooling and automation. |
+| `lead-magnets` | When the user wants to create, plan, or optimize a lead magnet for email capture or lead generation. |
 
 ### onboarding (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `onboarding-cro` | Onboarding Cro tooling and automation. |
+| `onboarding-cro` | When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. |
 
 ### page (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `page-cro` | Page Cro tooling and automation. |
+| `page-cro` | When the user wants to optimize, improve, or increase conversions on any marketing page — including homepage, landing pages, pricing pages, feature... |
 
 ### paid (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `paid-ads` | Paid Ads tooling and automation. |
+| `paid-ads` | When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. |
 
 ### paywall (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `paywall-upgrade-cro` | Paywall Upgrade Cro tooling and automation. |
+| `paywall-upgrade-cro` | When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. |
 
 ### popup (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `popup-cro` | Popup Cro tooling and automation. |
-
-### pr (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `pr-writer` | Pr Writer tooling and automation. |
-
-### presentation (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `presentation-creator` | Presentation Creator tooling and automation. |
+| `popup-cro` | When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. |
 
 ### pricing (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `pricing-strategy` | Pricing Strategy tooling and automation. |
+| `pricing-strategy` | When the user wants help with pricing decisions, packaging, or monetization strategy. |
 
 ### programmatic (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `programmatic-seo` | Programmatic Seo tooling and automation. |
+| `programmatic-seo` | When the user wants to create SEO-driven pages at scale using templates and data. |
 
 ### referral (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `referral-program` | Referral Program tooling and automation. |
-
-### resume (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `resume-plan` | Resume Plan tooling and automation. |
+| `referral-program` | When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy. |
 
 ### revops (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `revops` | Revops tooling and automation. |
+| `revops` | When the user wants help with revenue operations, lead lifecycle management, or marketing-to-sales handoff processes. |
 
 ### sales (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `sales-enablement` | Sales Enablement tooling and automation. |
+| `sales-enablement` | When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. |
 
 ### schema (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `schema-markup` | Schema Markup tooling and automation. |
-
-### security (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `security-review` | Security Review tooling and automation. |
+| `schema-markup` | When the user wants to add, fix, or optimize schema markup and structured data on their site. |
 
 ### signup (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `signup-flow-cro` | Signup Flow Cro tooling and automation. |
+| `signup-flow-cro` | When the user wants to optimize signup, registration, account creation, or trial activation flows. |
 
 ### site (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `site-architecture` | Site Architecture tooling and automation. |
+| `site-architecture` | When the user wants to plan, map, or restructure their website's page hierarchy, navigation, URL structure, or internal linking. |
 
 ### social (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `social-content` | Social Content tooling and automation. |
-
-### supabase (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `supabase-postgres` | Supabase Postgres tooling and automation. |
+| `social-content` | When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other pl... |
 
 ### systematic (1 skills)
 
