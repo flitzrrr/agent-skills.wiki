@@ -1,12 +1,12 @@
 # Skills Catalog
 
-> Last updated: 2026-04-10 | **480 skills** across **55 sources**
+> Last updated: 2026-04-13 | **480 skills** across **56 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
 ## Skills by Source
 
-### scientific (135 skills)
+### scientific (134 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -27,7 +27,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-cobrapy` | Constraint-based metabolic modeling (COBRA). |
 | `scientific-consciousness-council` | Run a multi-perspective Mind Council deliberation on any question, decision, or creative challenge. |
 | `scientific-dask` | Distributed computing for larger-than-RAM pandas/NumPy workflows. |
-| `scientific-database-lookup` | Search 78 public scientific, biomedical, materials science, and economic databases via their REST APIs and return structured JSON results. |
+| `scientific-database-lookup` | Search 78 public scientific, biomedical, materials science, and economic databases via REST APIs. |
 | `scientific-datamol` | Pythonic wrapper around RDKit with simplified interface and sensible defaults. |
 | `scientific-deepchem` | Molecular ML with diverse featurizers and pre-built datasets. |
 | `scientific-deeptools` | NGS analysis toolkit. |
@@ -78,14 +78,13 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-open-notebook` | Self-hosted, open-source alternative to Google NotebookLM for AI-powered research and document analysis. |
 | `scientific-opentrons-integration` | Official Opentrons Protocol API for OT-2 and Flex robots. |
 | `scientific-optimize-for-gpu` | GPU-accelerate Python code using CuPy, Numba CUDA, Warp, cuDF, cuML, cuGraph, KvikIO, cuCIM, cuxfilter, cuVS, cuSpatial, and RAFT. |
-| `scientific-paper-lookup` | Search 10 academic paper databases via their REST APIs to find research papers, preprints, and scholarly articles. |
+| `scientific-paper-lookup` | Search 10 academic paper databases via REST APIs for research papers, preprints, and scholarly articles. |
 | `scientific-paperzilla` | Chat with your agent about projects, recommendations, and canonical papers in Paperzilla. |
-| `scientific-parallel-web` | Search the web, extract URL content, and run deep research using the Parallel Chat API and Extract API. |
+| `scientific-parallel-web` | All-in-one web toolkit powered by parallel-cli, with a strong emphasis on academic and scientific sources. |
 | `scientific-pathml` | Full-featured computational pathology toolkit. |
 | `scientific-pdf` | Use this skill whenever the user wants to do anything with PDF files. |
 | `scientific-peer-review` | Structured manuscript/grant review with checklist-based evaluation. |
 | `scientific-pennylane` | Hardware-agnostic quantum ML framework with automatic differentiation. |
-| `scientific-perplexity-search` | Perform AI-powered web searches with real-time information using Perplexity models via LiteLLM and OpenRouter. |
 | `scientific-phylogenetics` | Build and analyze phylogenetic trees using MAFFT (multiple alignment), IQ-TREE 2 (maximum likelihood), and FastTree (fast NJ/ML). |
 | `scientific-polars` | Fast in-memory DataFrame library for datasets that fit in RAM. |
 | `scientific-polars-bio` | High-performance genomic interval operations and bioinformatics file I/O on Polars DataFrames. |
@@ -580,6 +579,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `analytics-tracking` | When the user wants to set up, improve, or audit analytics tracking and measurement. |
+
+### aso (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `aso-audit` | When the user wants to audit or optimize an App Store or Google Play listing. |
 
 ### churn (1 skills)
 
