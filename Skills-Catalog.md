@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-04-13 | **480 skills** across **56 sources**
+> Last updated: 2026-04-20 | **481 skills** across **56 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -109,7 +109,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-qutip` | Quantum physics simulation library for open quantum systems. |
 | `scientific-rdkit` | Cheminformatics toolkit for fine-grained molecular control. |
 | `scientific-research-grants` | Write competitive research proposals for NSF, NIH, DOE, DARPA, and Taiwan NSTC. |
-| `scientific-research-lookup` | Look up current research information using the Parallel Chat API (primary) or Perplexity sonar-pro-search (academic paper searches). |
+| `scientific-research-lookup` | Look up current research information using parallel-cli search (primary, fast web search), the Parallel Chat API (deep research), or Perplexity son... |
 | `scientific-rowan` | Rowan is a cloud-native molecular modeling and medicinal-chemistry workflow platform with a Python API. |
 | `scientific-scanpy` | Standard single-cell RNA-seq analysis pipeline. |
 | `scientific-scholar-evaluation` | Systematically evaluate scholarly work using the ScholarEval framework, providing structured assessment across research quality dimensions includin... |
@@ -284,7 +284,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `finance-unit-economics` | description: Analyze unit economics for PE targets — ARR cohorts, LTV/CAC, net retention, payback periods, revenue quality, and margin waterfall. |
 | `finance-value-creation-plan` | description: Structure post-acquisition value creation plans with revenue, cost, and operational levers mapped to an EBITDA bridge. |
 
-### sentry (22 skills)
+### sentry (24 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -305,11 +305,13 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-iterate-pr` | Iterate on a PR until CI passes. |
 | `sentry-pr-writer` | ALWAYS use this skill when creating or updating pull requests — never create or edit a PR directly without it. |
 | `sentry-presentation-creator` | Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding. |
+| `sentry-prompt-optimizer` | Create, optimize, and iteratively refine agent prompts and system prompts. |
 | `sentry-security-review` | Security code review for vulnerabilities. |
 | `sentry-skill-scanner` | Scan agent skills for security issues. |
 | `sentry-skill-writer` | Create, synthesize, and iteratively improve agent skills following the Agent Skills specification. |
 | `sentry-sred-project-organizer` | Take a list of projects and their related documentation, and organize them into the SRED format for submission. |
 | `sentry-sred-work-summary` | Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED proj... |
+| `sentry-typing-exclusion-worker` | Python typing exclusion worker: remove assigned mypy exclusion modules in small scoped batches, fix typing issues, run validation, and produce a st... |
 
 ### addyosmani (21 skills)
 
@@ -460,14 +462,13 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `opencode-update-docs` | Update existing project documentation after code changes. |
 | `opencode-update-plan` | Update an existing plan's status, todo list, and phase progress. |
 
-### cloudflare (9 skills)
+### cloudflare (8 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `cloudflare-agents-sdk` | Build AI agents on Cloudflare Workers using the Agents SDK. |
-| `cloudflare-building-ai-agent-on-cloudflare` | Builds AI agents on Cloudflare using the Agents SDK with state management, real-time WebSockets, scheduled tasks, tool integration, and chat capabi... |
-| `cloudflare-building-mcp-server-on-cloudflare` | Builds remote MCP (Model Context Protocol) servers on Cloudflare Workers with tools, OAuth authentication, and production deployment. |
 | `cloudflare-cloudflare` | Comprehensive Cloudflare platform skill covering Workers, Pages, storage (KV, D1, R2), AI (Workers AI, Vectorize, Agents SDK), networking (Tunnel, ... |
+| `cloudflare-cloudflare-email-service` | Send and receive transactional emails with Cloudflare Email Service (Email Sending + Email Routing). |
 | `cloudflare-durable-objects` | Create and review Cloudflare Durable Objects. |
 | `cloudflare-sandbox-sdk` | Build sandboxed applications for secure code execution. |
 | `cloudflare-web-perf` | Analyzes web performance using Chrome DevTools MCP. |
