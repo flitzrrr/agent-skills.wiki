@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-04-20 | **481 skills** across **56 sources**
+> Last updated: 2026-04-27 | **487 skills** across **59 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -284,7 +284,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `finance-unit-economics` | description: Analyze unit economics for PE targets — ARR cohorts, LTV/CAC, net retention, payback periods, revenue quality, and margin waterfall. |
 | `finance-value-creation-plan` | description: Structure post-acquisition value creation plans with revenue, cost, and operational levers mapped to an EBITDA bridge. |
 
-### sentry (24 skills)
+### sentry (25 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -306,6 +306,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-pr-writer` | ALWAYS use this skill when creating or updating pull requests — never create or edit a PR directly without it. |
 | `sentry-presentation-creator` | Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding. |
 | `sentry-prompt-optimizer` | Create, optimize, and iteratively refine agent prompts and system prompts. |
+| `sentry-replay-ux-research` | Analyze Sentry session replays to surface UX patterns, pain points, and user journeys for a given product area. |
 | `sentry-security-review` | Security code review for vulnerabilities. |
 | `sentry-skill-scanner` | Scan agent skills for security issues. |
 | `sentry-skill-writer` | Create, synthesize, and iteratively improve agent skills following the Agent Skills specification. |
@@ -428,11 +429,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `hashicorp-terraform-test` | Comprehensive guide for writing and running Terraform tests. |
 | `hashicorp-windows-builder` | Build Windows images with Packer using WinRM communicator and PowerShell provisioners. |
 
-### expo (12 skills)
+### expo (13 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `expo-building-native-ui` | Complete guide for building beautiful apps with Expo Router. |
+| `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
 | `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
 | `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
 | `expo-expo-deployment` | Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes |
@@ -529,6 +531,13 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `stripe-stripe-projects` | Use when setting up a new app or local repo with Stripe Projects, provisioning a software stack, or bootstrapping the Projects CLI from a coding ag... |
 | `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions and SDKs |
 
+### competitor (2 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `competitor-alternatives` | When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. |
+| `competitor-profiling` | When the user wants to research, profile, or analyze competitors from their URLs. |
+
 ### marketing (2 skills)
 
 | Skill | Description |
@@ -605,12 +614,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 |-------|-------------|
 | `community-marketing` | Build and leverage online communities to drive product growth and brand loyalty. |
 
-### competitor (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `competitor-alternatives` | When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. |
-
 ### content (1 skills)
 
 | Skill | Description |
@@ -634,6 +637,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `customer-research` | When the user wants to conduct, analyze, or synthesize customer research. |
+
+### directory (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `directory-submissions` | When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no-code, or review directories for backlinks, domain rating, and disc... |
 
 ### dispatch (1 skills)
 
@@ -664,6 +673,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `free-tool-strategy` | When the user wants to plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or brand awareness. |
+
+### image (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `image` | When the user wants to create, generate, edit, or optimize images for marketing — blog heroes, social graphics, product mockups, profile banners, l... |
 
 ### launch (1 skills)
 
@@ -766,4 +781,10 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `systematic-debugging` | Investigate bugs, test failures, and unexpected behavior through root-cause analysis before proposing fixes. |
+
+### video (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `video` | When the user wants to create, generate, or produce video content using AI tools or programmatic frameworks. |
 
