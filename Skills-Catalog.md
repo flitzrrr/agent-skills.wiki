@@ -1,12 +1,12 @@
 # Skills Catalog
 
-> Last updated: 2026-04-27 | **487 skills** across **59 sources**
+> Last updated: 2026-05-04 | **490 skills** across **59 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
 ## Skills by Source
 
-### scientific (134 skills)
+### scientific (136 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -15,6 +15,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-anndata` | Data structure for annotated matrices in single-cell analysis. |
 | `scientific-arboreto` | Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). |
 | `scientific-astropy` | Comprehensive Python library for astronomy and astrophysics. |
+| `scientific-autoskill` | Observe the user's screen via screenpipe, detect repeated research workflows, match them against existing scientific-agent-skills, and draft new sk... |
 | `scientific-benchling-integration` | Benchling R&D platform integration. |
 | `scientific-bgpt-paper-search` | Search scientific papers and retrieve structured experimental data extracted from full-text studies via the BGPT MCP server. |
 | `scientific-biopython` | Comprehensive molecular biology toolkit. |
@@ -51,6 +52,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-glycoengineering` | Analyze and engineer protein glycosylation. |
 | `scientific-gtars` | High-performance toolkit for genomic interval analysis in Rust with Python bindings. |
 | `scientific-histolab` | Lightweight WSI tile extraction and preprocessing. |
+| `scientific-hugging-science` | Use when the user is doing AI/ML work in a scientific domain — biology, chemistry, physics, astronomy, climate, genomics, materials science, medici... |
 | `scientific-hypogenic` | Automated LLM-driven hypothesis generation and testing on tabular datasets. |
 | `scientific-hypothesis-generation` | Structured hypothesis formulation from observations. |
 | `scientific-imaging-data-commons` | Query and download public cancer imaging data from NCI Imaging Data Commons using idc-index. |
@@ -95,7 +97,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-pufferlib` | High-performance reinforcement learning framework optimized for speed and scale. |
 | `scientific-pydeseq2` | Differential gene expression analysis (Python DESeq2). |
 | `scientific-pydicom` | Python library for working with DICOM (Digital Imaging and Communications in Medicine) files. |
-| `scientific-pyhealth` | Comprehensive healthcare AI toolkit for developing, testing, and deploying machine learning models with clinical data. |
+| `scientific-pyhealth` | Build clinical/healthcare deep-learning pipelines with PyHealth — loading EHR/signal/imaging datasets (MIMIC-III/IV, eICU, OMOP, SleepEDF, ChestXra... |
 | `scientific-pylabrobot` | Vendor-agnostic lab automation framework. |
 | `scientific-pymatgen` | Materials science toolkit. |
 | `scientific-pymc` | Bayesian modeling with PyMC. |
@@ -145,7 +147,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-xlsx` | Use this skill any time a spreadsheet file is the primary input or output. |
 | `scientific-zarr-python` | Chunked N-D arrays for cloud storage. |
 
-### tob (73 skills)
+### tob (74 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -159,6 +161,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-audit-context-building` | Enables ultra-granular, line-by-line code analysis to build deep architectural context before vulnerability or bug finding. |
 | `tob-audit-prep-assistant` | Prepares codebases for security review using Trail of Bits' checklist. |
 | `tob-burpsuite-project-parser` | Searches and explores Burp Suite project files (.burp) from the command line. |
+| `tob-c-review` | Performs comprehensive C/C++ security review for memory corruption, integer overflows, race conditions, and platform-specific vulnerabilities. |
 | `tob-cairo-vulnerability-scanner` | Scans Cairo/StarkNet smart contracts for 6 critical vulnerabilities including felt252 arithmetic overflow, L1-L2 messaging issues, address conversi... |
 | `tob-cargo-fuzz` | cargo-fuzz is the de facto fuzzing tool for Rust projects using Cargo. |
 | `tob-claude-in-chrome-troubleshooting` | Diagnose and fix Claude in Chrome MCP extension connectivity issues. |
@@ -215,8 +218,8 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-token-integration-analyzer` | Token integration and implementation analyzer based on Trail of Bits' token integration checklist. |
 | `tob-ton-vulnerability-scanner` | Scans TON (The Open Network) smart contracts for 3 critical vulnerabilities including integer-as-boolean misuse, fake Jetton contracts, and forward... |
 | `tob-trailmark` | Builds and queries multi-language source code graphs for security analysis. |
-| `tob-trailmark-structural` | Runs full trailmark structural analysis with all pre-analysis passes (blast radius, taint propagation, privilege boundaries, complexity hotspots). |
-| `tob-trailmark-summary` | Runs a trailmark summary analysis on a codebase. |
+| `tob-trailmark-structural` | Runs full Trailmark structural analysis on Trailmark 0.2.x by building a graph, running `preanalysis()`, and reporting hotspots, taint, blast radiu... |
+| `tob-trailmark-summary` | Runs a Trailmark summary analysis on a codebase. |
 | `tob-variant-analysis` | Find similar vulnerabilities and bugs across codebases using pattern-based analysis. |
 | `tob-vector-forge` | Mutation-driven test vector generation. |
 | `tob-wycheproof` | Wycheproof provides test vectors for validating cryptographic implementations. |
@@ -303,7 +306,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-gh-review-requests` | Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a team member. |
 | `sentry-gha-security-review` | 'GitHub Actions security review for workflow exploitation vulnerabilities. |
 | `sentry-iterate-pr` | Iterate on a PR until CI passes. |
-| `sentry-pr-writer` | ALWAYS use this skill when creating or updating pull requests — never create or edit a PR directly without it. |
+| `sentry-pr-writer` | Create and update pull requests following Sentry conventions. |
 | `sentry-presentation-creator` | Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding. |
 | `sentry-prompt-optimizer` | Create, optimize, and iteratively refine agent prompts and system prompts. |
 | `sentry-replay-ux-research` | Analyze Sentry session replays to surface UX patterns, pain points, and user journeys for a given product area. |
@@ -469,7 +472,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `cloudflare-agents-sdk` | Build AI agents on Cloudflare Workers using the Agents SDK. |
-| `cloudflare-cloudflare` | Comprehensive Cloudflare platform skill covering Workers, Pages, storage (KV, D1, R2), AI (Workers AI, Vectorize, Agents SDK), networking (Tunnel, ... |
+| `cloudflare-cloudflare` | Comprehensive Cloudflare platform skill covering Workers, Pages, storage (KV, D1, R2), AI (Workers AI, Vectorize, Agents SDK), feature flags (Flags... |
 | `cloudflare-cloudflare-email-service` | Send and receive transactional emails with Cloudflare Email Service (Email Sending + Email Routing). |
 | `cloudflare-durable-objects` | Create and review Cloudflare Durable Objects. |
 | `cloudflare-sandbox-sdk` | Build sandboxed applications for secure code execution. |
