@@ -1,12 +1,12 @@
 # Skills Catalog
 
-> Last updated: 2026-05-04 | **490 skills** across **59 sources**
+> Last updated: 2026-05-11 | **437 skills** across **59 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
 ## Skills by Source
 
-### scientific (136 skills)
+### scientific (137 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -39,6 +39,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). |
 | `scientific-esm` | Comprehensive toolkit for protein language models including ESM3 (generative multimodal protein design across sequence, structure, and function) an... |
 | `scientific-etetoolkit` | Phylogenetic tree toolkit (ETE). |
+| `scientific-exa-search` | Web toolkit powered by Exa, tuned for scientific and technical content. |
 | `scientific-exploratory-data-analysis` | Perform comprehensive exploratory data analysis on scientific data files across 200+ file formats. |
 | `scientific-flowio` | Parse FCS (Flow Cytometry Standard) files v2.0-3.1. |
 | `scientific-fluidsim` | Framework for computational fluid dynamics simulations using Python. |
@@ -226,72 +227,11 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-yara-rule-authoring` | Guides authoring of high-quality YARA-X detection rules for malware identification. |
 | `tob-zeroize-audit` | Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-level anal... |
 
-### finance (56 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `finance-3-statement-model` | Complete, populate and fill out 3-statement financial model templates (Income Statement, Balance Sheet, Cash Flow Statement) . |
-| `finance-ai-readiness` | description: Scan the portfolio for the highest-leverage AI opportunities and rank where to deploy operating-partner time. |
-| `finance-audit-xls` | Audit a spreadsheet for formula accuracy, errors, and common mistakes. |
-| `finance-bond-futures-basis` | Analyze the bond futures basis by pricing futures, identifying the cheapest-to-deliver, and comparing with yield curves to assess delivery option v... |
-| `finance-bond-relative-value` | Perform relative value analysis on bonds by combining pricing, yield curve context, credit spreads, and scenario stress testing. |
-| `finance-buyer-list` | description: Build and organize a universe of potential acquirers for sell-side M&A processes. |
-| `finance-catalyst-calendar` | description: Build and maintain a calendar of upcoming catalysts across a coverage universe — earnings dates, conferences, product launches, regula... |
-| `finance-cim-builder` | description: Structure and draft a Confidential Information Memorandum for sell-side M&A processes. |
-| `finance-clean-data-xls` | Clean up messy spreadsheet data — trim whitespace, fix inconsistent casing, convert numbers-stored-as-text, standardize dates, remove duplicates, a... |
-| `finance-client-report` | description: Generate professional client-facing performance reports with portfolio returns, allocation breakdowns, and market commentary. |
-| `finance-client-review` | description: Prepare for client review meetings with portfolio performance summary, allocation analysis, talking points, and action items. |
-| `finance-competitive-analysis` | Framework for building competitive landscape decks — market positioning, competitor deep-dives, comparative analysis, strategic synthesis. |
-| `finance-comps-analysis` | Build institutional-grade comparable company analyses with operating metrics, valuation multiples, and statistical benchmarking in Excel/spreadshee... |
-| `finance-datapack-builder` | Build professional financial services data packs from various sources including CIMs, offering memorandums, SEC filings, web search, or MCP servers. |
-| `finance-dcf-model` | Real DCF (Discounted Cash Flow) model creation for equity valuation. |
-| `finance-dd-checklist` | description: Generate and track comprehensive due diligence checklists tailored to the target company's sector, deal type, and complexity. |
-| `finance-dd-meeting-prep` | description: Prepare for due diligence meetings — management presentations, expert network calls, customer references, and advisor sessions. |
-| `finance-deal-screening` | description: Quickly screen inbound deal flow — CIMs, teasers, and broker materials — against the fund's investment criteria. |
-| `finance-deal-sourcing` | description: PE deal sourcing workflow — discover target companies, check CRM for existing relationships, and draft personalized founder outreach e... |
-| `finance-deal-tracker` | description: Track multiple live deals with milestones, deadlines, action items, and status updates. |
-| `finance-deck-refresh` | Updates a presentation with new numbers — quarterly refreshes, earnings updates, comp rolls, rebased market data. |
-| `finance-earnings-analysis` | Create professional equity research earnings update reports (8-12 pages, 3,000-5,000 words) analyzing quarterly results for companies already under... |
-| `finance-earnings-preview` | description: Build pre-earnings analysis with estimate models, scenario frameworks, and key metrics to watch. |
-| `finance-earnings-preview-beta` | Generate a concise 4-5 page equity research earnings preview for a single company. |
-| `finance-equity-research` | Generate comprehensive equity research snapshots combining analyst consensus estimates, company fundamentals, historical prices, and macroeconomic ... |
-| `finance-financial-plan` | description: Build or update a comprehensive financial plan covering retirement projections, education funding, estate planning, and cash flow anal... |
-| `finance-fixed-income-portfolio` | Review fixed income portfolios by pricing multiple bonds, retrieving reference data, analyzing cashflows, and running scenario analysis. |
-| `finance-funding-digest` | Generate a polished one-page PowerPoint slide summarizing key takeaways from recent funding rounds and notable capital markets activity across a us... |
-| `finance-fx-carry-trade` | Evaluate FX carry trade opportunities by combining spot rates, forward points, interest rate differentials, volatility surface analysis, and histor... |
-| `finance-ib-check-deck` | Investment banking presentation quality checker. |
-| `finance-ic-memo` | description: Draft a structured investment committee memo for PE deal approval. |
-| `finance-idea-generation` | description: Systematic stock screening and investment idea sourcing. |
-| `finance-initiating-coverage` | Create institutional-quality equity research initiation reports through a 5-task workflow. |
-| `finance-investment-proposal` | description: Create professional investment proposals for prospective clients. |
-| `finance-lbo-model` | This skill should be used when completing LBO (Leveraged Buyout) model templates in Excel for private equity transactions, deal materials, or inves... |
-| `finance-macro-rates-monitor` | Build macroeconomic and rates dashboards combining macro indicators, yield curves, inflation breakevens, and swap rates. |
-| `finance-merger-model` | description: Build accretion/dilution analysis for M&A transactions. |
-| `finance-model-update` | description: Update financial models with new data — quarterly earnings, management guidance, macro changes, or revised assumptions. |
-| `finance-morning-note` | description: Draft concise morning meeting notes summarizing overnight developments, trade ideas, and key events for coverage stocks. |
-| `finance-option-vol-analysis` | Analyze option volatility by combining vol surface data, option pricing with Greeks, and historical price data to assess implied vs realized volati... |
-| `finance-pitch-deck` | Populates investment banking pitch deck templates with data from source files. |
-| `finance-portfolio-monitoring` | description: Track and analyze portfolio company performance against plan. |
-| `finance-portfolio-rebalance` | description: Analyze portfolio allocation drift and generate rebalancing trade recommendations across accounts. |
-| `finance-ppt-template-creator` | Creates self-contained PPT template SKILLS (not presentations) from user-provided PowerPoint templates. |
-| `finance-process-letter` | description: Draft process letters and bid instructions for sell-side M&A processes. |
-| `finance-returns-analysis` | description: Build quick IRR/MOIC sensitivity tables for PE deal evaluation. |
-| `finance-sector-overview` | description: Create comprehensive industry and sector landscape reports covering market dynamics, competitive positioning, key players, and themati... |
-| `finance-skill-creator` | Guide for creating effective skills. |
-| `finance-strip-profile` | Creates professional investment banking strip profiles (company profiles) for pitch books, deal materials, and client presentations. |
-| `finance-swap-curve-strategy` | Analyze the interest rate swap curve by pricing swaps at multiple tenors, overlaying government and inflation curves, and identifying curve trade o... |
-| `finance-tax-loss-harvesting` | description: Identify tax-loss harvesting opportunities across taxable accounts. |
-| `finance-tear-sheet` | Generate professional company tear sheets using S&P Capital IQ data via the Kensho LLM-ready API MCP server. |
-| `finance-teaser` | description: Draft anonymous one-page company teasers for sell-side M&A processes. |
-| `finance-thesis-tracker` | description: Maintain and update investment theses for portfolio positions and watchlist names. |
-| `finance-unit-economics` | description: Analyze unit economics for PE targets — ARR cohorts, LTV/CAC, net retention, payback periods, revenue quality, and margin waterfall. |
-| `finance-value-creation-plan` | description: Structure post-acquisition value creation plans with revenue, cost, and operational levers mapped to an EBITDA bridge. |
-
 ### sentry (25 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `sentry-agents-md` | This skill should be used when the user asks to "create AGENTS.md", "update AGENTS.md", "maintain agent docs", "set up CLAUDE.md", or needs to keep... |
+| `sentry-agents-md` | Creates and maintains concise AGENTS.md and CLAUDE.md project instruction files. |
 | `sentry-blog-writing-guide` | Write, review, and improve blog posts for the Sentry engineering blog following Sentry's specific writing standards, voice, and quality bar. |
 | `sentry-brand-guidelines` | Write copy following Sentry brand guidelines. |
 | `sentry-claude-settings-audit` | Analyze a repository to generate recommended Claude Code settings.json permissions. |
@@ -308,7 +248,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-iterate-pr` | Iterate on a PR until CI passes. |
 | `sentry-pr-writer` | Create and update pull requests following Sentry conventions. |
 | `sentry-presentation-creator` | Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding. |
-| `sentry-prompt-optimizer` | Create, optimize, and iteratively refine agent prompts and system prompts. |
+| `sentry-prompt-optimizer` | Creates, optimizes, and iteratively refines agent prompts, system prompts, developer prompts, and reusable prompt templates. |
 | `sentry-replay-ux-research` | Analyze Sentry session replays to surface UX patterns, pain points, and user journeys for a given product area. |
 | `sentry-security-review` | Security code review for vulnerabilities. |
 | `sentry-skill-scanner` | Scan agent skills for security issues. |
@@ -317,7 +257,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-sred-work-summary` | Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED proj... |
 | `sentry-typing-exclusion-worker` | Python typing exclusion worker: remove assigned mypy exclusion modules in small scoped batches, fix typing issues, run validation, and produce a st... |
 
-### addyosmani (21 skills)
+### addyosmani (22 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -330,6 +270,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-debugging-and-error-recovery` | Guides systematic root-cause debugging. |
 | `addyosmani-deprecation-and-migration` | Manages deprecation and migration. |
 | `addyosmani-documentation-and-adrs` | Records decisions and documentation. |
+| `addyosmani-doubt-driven-development` | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. |
 | `addyosmani-frontend-ui-engineering` | Builds production-quality UIs. |
 | `addyosmani-git-workflow-and-versioning` | Structures git workflow practices. |
 | `addyosmani-idea-refine` | Refines ideas iteratively. |
@@ -442,7 +383,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
 | `expo-expo-deployment` | Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes |
 | `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight |
-| `expo-expo-module` | Guide for writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
+| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
 | `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
 | `expo-expo-ui-jetpack-compose` | `@expo/ui/jetpack-compose` package lets you use Jetpack Compose Views and modifiers in your app. |
 | `expo-expo-ui-swift-ui` | `@expo/ui/swift-ui` package lets you use SwiftUI Views and modifiers in your app. |
@@ -531,7 +472,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `stripe-stripe-best-practices` | Guides Stripe integration decisions — API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properti... |
-| `stripe-stripe-projects` | Use when setting up a new app or local repo with Stripe Projects, provisioning a software stack, or bootstrapping the Projects CLI from a coding ag... |
+| `stripe-stripe-projects` | Use when the user needs to provision a third-party service available on https://projects.dev/providers; create or retrieve a provider/service API, ... |
 | `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions and SDKs |
 
 ### competitor (2 skills)
@@ -604,6 +545,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `churn-prevention` | When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies. |
+
+### co (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `co-marketing` | When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities. |
 
 ### cold (1 skills)
 
