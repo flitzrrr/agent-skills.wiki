@@ -1,12 +1,12 @@
 # Skills Catalog
 
-> Last updated: 2026-05-11 | **437 skills** across **59 sources**
+> Last updated: 2026-05-18 | **438 skills** across **59 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
 ## Skills by Source
 
-### scientific (137 skills)
+### scientific (138 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -18,6 +18,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-autoskill` | Observe the user's screen via screenpipe, detect repeated research workflows, match them against existing scientific-agent-skills, and draft new sk... |
 | `scientific-benchling-integration` | Benchling R&D platform integration. |
 | `scientific-bgpt-paper-search` | Search scientific papers and retrieve structured experimental data extracted from full-text studies via the BGPT MCP server. |
+| `scientific-bids` | Use this skill when working with Brain Imaging Data Structure (BIDS) datasets: organizing neuroscience and biomedical data (MRI, EEG, MEG, iEEG, PE... |
 | `scientific-biopython` | Comprehensive molecular biology toolkit. |
 | `scientific-bioservices` | Unified Python interface to 40+ bioinformatics services. |
 | `scientific-cellxgene-census` | Query the CELLxGENE Census (61M+ cells) programmatically. |
@@ -112,7 +113,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-qutip` | Quantum physics simulation library for open quantum systems. |
 | `scientific-rdkit` | Cheminformatics toolkit for fine-grained molecular control. |
 | `scientific-research-grants` | Write competitive research proposals for NSF, NIH, DOE, DARPA, and Taiwan NSTC. |
-| `scientific-research-lookup` | Look up current research information using parallel-cli search (primary, fast web search), the Parallel Chat API (deep research), or Perplexity son... |
+| `scientific-research-lookup` | 'Look up current research information using parallel-cli search (primary, fast web search), the Parallel Chat API (deep research), or Perplexity so... |
 | `scientific-rowan` | Rowan is a cloud-native molecular modeling and medicinal-chemistry workflow platform with a Python API. |
 | `scientific-scanpy` | Standard single-cell RNA-seq analysis pipeline. |
 | `scientific-scholar-evaluation` | Systematically evaluate scholarly work using the ScholarEval framework, providing structured assessment across research quality dimensions includin... |
@@ -257,12 +258,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-sred-work-summary` | Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED proj... |
 | `sentry-typing-exclusion-worker` | Python typing exclusion worker: remove assigned mypy exclusion modules in small scoped batches, fix typing issues, run validation, and produce a st... |
 
-### addyosmani (22 skills)
+### addyosmani (23 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `addyosmani-api-and-interface-design` | Guides stable API and interface design. |
-| `addyosmani-browser-testing-with-devtools` | Tests in real browsers. |
+| `addyosmani-browser-testing-with-devtools` | Tests in real browsers via Chrome DevTools MCP. |
 | `addyosmani-ci-cd-and-automation` | Automates CI/CD pipeline setup. |
 | `addyosmani-code-review-and-quality` | Conducts multi-axis code review. |
 | `addyosmani-code-simplification` | Simplifies code for clarity. |
@@ -273,8 +274,9 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-doubt-driven-development` | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. |
 | `addyosmani-frontend-ui-engineering` | Builds production-quality UIs. |
 | `addyosmani-git-workflow-and-versioning` | Structures git workflow practices. |
-| `addyosmani-idea-refine` | Refines ideas iteratively. |
+| `addyosmani-idea-refine` | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. |
 | `addyosmani-incremental-implementation` | Delivers changes incrementally. |
+| `addyosmani-interview-me` | Extracts what the user actually wants instead of what they think they should want. |
 | `addyosmani-performance-optimization` | Optimizes application performance. |
 | `addyosmani-planning-and-task-breakdown` | Breaks work into ordered tasks. |
 | `addyosmani-security-and-hardening` | Hardens code against vulnerabilities. |
@@ -317,7 +319,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `aws-cloudwatch` | AWS CloudWatch monitoring for logs, metrics, alarms, and dashboards. |
 | `aws-cognito` | AWS Cognito user authentication and authorization service. |
 | `aws-dynamodb` | AWS DynamoDB NoSQL database for scalable data storage. |
-| `aws-ec2` | AWS EC2 virtual machine management for instances, AMIs, and networking. |
+| `aws-ec2` | AWS EC2 virtual machine management — instances, security groups, key pairs, AMIs, EBS volumes, Auto Scaling Groups, Spot Instances, Session Manager... |
 | `aws-ecs` | AWS ECS container orchestration for running Docker containers. |
 | `aws-eks` | AWS EKS Kubernetes management for clusters, node groups, and workloads. |
 | `aws-eventbridge` | AWS EventBridge serverless event bus for event-driven architectures. |
@@ -475,13 +477,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `stripe-stripe-projects` | Use when the user needs to provision a third-party service available on https://projects.dev/providers; create or retrieve a provider/service API, ... |
 | `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions and SDKs |
 
-### competitor (2 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `competitor-alternatives` | When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. |
-| `competitor-profiling` | When the user wants to research, profile, or analyze competitors from their URLs. |
-
 ### marketing (2 skills)
 
 | Skill | Description |
@@ -494,7 +489,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `product-description-seo` | End-to-end skill for SEO-optimized product descriptions: inventory analysis, generation, quality assurance, catalog update, and deployment. |
-| `product-marketing-context` | When the user wants to create or update their product marketing context document. |
+| `product-marketing` | When the user wants to create or update their product marketing context document. |
 
 ### seo (2 skills)
 
@@ -514,13 +509,19 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `ab-test-setup` | When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. |
+| `ab-testing` | When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. |
 
 ### ad (1 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `ad-creative` | When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advert... |
+
+### ads (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `ads` | When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. |
 
 ### ai (1 skills)
 
@@ -532,13 +533,13 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `analytics-tracking` | When the user wants to set up, improve, or audit analytics tracking and measurement. |
+| `analytics` | When the user wants to set up, improve, or audit analytics tracking and measurement. |
 
 ### aso (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `aso-audit` | When the user wants to audit or optimize an App Store or Google Play listing. |
+| `aso` | When the user wants to audit or optimize an App Store or Google Play listing. |
 
 ### churn (1 skills)
 
@@ -564,6 +565,18 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 |-------|-------------|
 | `community-marketing` | Build and leverage online communities to drive product growth and brand loyalty. |
 
+### competitor (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `competitor-profiling` | When the user wants to research, profile, or analyze competitors from their URLs. |
+
+### competitors (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `competitors` | When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. |
+
 ### content (1 skills)
 
 | Skill | Description |
@@ -581,6 +594,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `copywriting` | When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, ab... |
+
+### cro (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `cro` | When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing pages,... |
 
 ### customer (1 skills)
 
@@ -600,11 +619,11 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 |-------|-------------|
 | `dispatch-parallel-agents` | Dispatch independent tasks to parallel subagents when 2+ problems can be solved without shared state or sequential dependencies. |
 
-### email (1 skills)
+### emails (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `email-sequence` | When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. |
+| `emails` | When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. |
 
 ### execute (1 skills)
 
@@ -612,17 +631,11 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 |-------|-------------|
 | `execute-work-package` | Execute a significant implementation unit (phase or major slice) using a gated subagent loop (blueprint -> gate -> execute -> digest) without creat... |
 
-### form (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `form-cro` | When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms, applica... |
-
 ### free (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `free-tool-strategy` | When the user wants to plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or brand awareness. |
+| `free-tools` | When the user wants to plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or brand awareness. |
 
 ### image (1 skills)
 
@@ -634,7 +647,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `launch-strategy` | When the user wants to plan a product launch, feature announcement, or release strategy. |
+| `launch` | When the user wants to plan a product launch, feature announcement, or release strategy. |
 
 ### lead (1 skills)
 
@@ -646,37 +659,25 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `onboarding-cro` | When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. |
+| `onboarding` | When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. |
 
-### page (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `page-cro` | When the user wants to optimize, improve, or increase conversions on any marketing page — including homepage, landing pages, pricing pages, feature... |
-
-### paid (1 skills)
+### paywalls (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `paid-ads` | When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. |
+| `paywalls` | When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. |
 
-### paywall (1 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `paywall-upgrade-cro` | When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. |
-
-### popup (1 skills)
+### popups (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `popup-cro` | When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. |
+| `popups` | When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. |
 
 ### pricing (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `pricing-strategy` | When the user wants help with pricing decisions, packaging, or monetization strategy. |
+| `pricing` | When the user wants help with pricing decisions, packaging, or monetization strategy. |
 
 ### programmatic (1 skills)
 
@@ -684,11 +685,11 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 |-------|-------------|
 | `programmatic-seo` | When the user wants to create SEO-driven pages at scale using templates and data. |
 
-### referral (1 skills)
+### referrals (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `referral-program` | When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy. |
+| `referrals` | When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy. |
 
 ### revops (1 skills)
 
@@ -706,13 +707,13 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `schema-markup` | When the user wants to add, fix, or optimize schema markup and structured data on their site. |
+| `schema` | When the user wants to add, fix, or optimize schema markup and structured data on their site. |
 
 ### signup (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `signup-flow-cro` | When the user wants to optimize signup, registration, account creation, or trial activation flows. |
+| `signup` | When the user wants to optimize signup, registration, account creation, or trial activation flows. |
 
 ### site (1 skills)
 
@@ -724,7 +725,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `social-content` | When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other pl... |
+| `social` | When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other pl... |
 
 ### systematic (1 skills)
 
