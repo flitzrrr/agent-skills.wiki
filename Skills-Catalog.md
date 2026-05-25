@@ -1,12 +1,12 @@
 # Skills Catalog
 
-> Last updated: 2026-05-18 | **438 skills** across **59 sources**
+> Last updated: 2026-05-25 | **450 skills** across **60 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
 ## Skills by Source
 
-### scientific (138 skills)
+### scientific (139 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -82,6 +82,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-open-notebook` | Self-hosted, open-source alternative to Google NotebookLM for AI-powered research and document analysis. |
 | `scientific-opentrons-integration` | Official Opentrons Protocol API for OT-2 and Flex robots. |
 | `scientific-optimize-for-gpu` | GPU-accelerate Python code using CuPy, Numba CUDA, Warp, cuDF, cuML, cuGraph, KvikIO, cuCIM, cuxfilter, cuVS, cuSpatial, and RAFT. |
+| `scientific-pacsomatic` | Operator toolkit for nf-core/pacsomatic matched tumor-normal workflows from BAM inputs. |
 | `scientific-paper-lookup` | Search 10 academic paper databases via REST APIs for research papers, preprints, and scholarly articles. |
 | `scientific-paperzilla` | Chat with your agent about projects, recommendations, and canonical papers in Paperzilla. |
 | `scientific-parallel-web` | All-in-one web toolkit powered by parallel-cli, with a strong emphasis on academic and scientific sources. |
@@ -228,7 +229,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-yara-rule-authoring` | Guides authoring of high-quality YARA-X detection rules for malware identification. |
 | `tob-zeroize-audit` | Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-level anal... |
 
-### sentry (25 skills)
+### sentry (27 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -246,7 +247,8 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-find-bugs` | Find bugs, security vulnerabilities, and code quality issues in local branch changes. |
 | `sentry-gh-review-requests` | Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a team member. |
 | `sentry-gha-security-review` | 'GitHub Actions security review for workflow exploitation vulnerabilities. |
-| `sentry-iterate-pr` | Iterate on a PR until CI passes. |
+| `sentry-iterate-pr` | Iterate on a PR until actionable CI passes and high/medium review feedback is addressed. |
+| `sentry-pr-link-issue` | Append a GitHub issue link and its Linear ticket to the current PR's description. |
 | `sentry-pr-writer` | Create and update pull requests following Sentry conventions. |
 | `sentry-presentation-creator` | Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding. |
 | `sentry-prompt-optimizer` | Creates, optimizes, and iteratively refines agent prompts, system prompts, developer prompts, and reusable prompt templates. |
@@ -256,6 +258,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-skill-writer` | Create, synthesize, and iteratively improve agent skills following the Agent Skills specification. |
 | `sentry-sred-project-organizer` | Take a list of projects and their related documentation, and organize them into the SRED format for submission. |
 | `sentry-sred-work-summary` | Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED proj... |
+| `sentry-triage-frontend-issues` | Triage new issues in the Sentry `javascript` project by archiving non-actionable noise. |
 | `sentry-typing-exclusion-worker` | Python typing exclusion worker: remove assigned mypy exclusion modules in small scoped batches, fix typing issues, run validation, and produce a st... |
 
 ### addyosmani (23 skills)
@@ -375,13 +378,15 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `hashicorp-terraform-test` | Comprehensive guide for writing and running Terraform tests. |
 | `hashicorp-windows-builder` | Build Windows images with Packer using WinRM communicator and PowerShell provisioners. |
 
-### expo (13 skills)
+### expo (15 skills)
 
 | Skill | Description |
 |-------|-------------|
+| `expo-add-app-clip` | Add an iOS App Clip target to an Expo app. |
 | `expo-building-native-ui` | Complete guide for building beautiful apps with Expo Router. |
 | `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
 | `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
+| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
 | `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
 | `expo-expo-deployment` | Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes |
 | `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight |
@@ -392,6 +397,24 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
 | `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
 | `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
+
+### google (13 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `google-code-to-design` | Convert frontend code (Vite, React, etc.) to a Stitch Design by chaining static HTML extraction, design system extraction, and file upload. |
+| `google-design-md` | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files |
+| `google-enhance-prompt` | Transforms vague UI ideas into polished, Stitch-optimized prompts. |
+| `google-extract-design-md` | Extract a comprehensive design system (DESIGN.md) directly from frontend source code — React, Vue, Svelte, Angular, plain HTML/CSS, or any web fram... |
+| `google-extract-static-html` | Extract self-contained static HTML from a built web application or React components by inlining CSS and images. |
+| `google-generate-design` | Generate new screens from text prompts or images, edit existing screens with prompts and design system tokens, and generate design variants using S... |
+| `google-manage-design-system` | Manage design systems in Stitch using MCP tools. |
+| `google-react-components` | Converts Stitch designs into modular Vite and React components using system-level networking and AST-based validation. |
+| `google-remotion` | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays |
+| `google-shadcn-ui` | Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, an... |
+| `google-stitch-loop` | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern |
+| `google-taste-design` | Semantic Design System Skill for Google Stitch. |
+| `google-upload-to-stitch` | Upload local assets (images, mockups, extracted HTML) to a Stitch project. |
 
 ### opencode (12 skills)
 
@@ -423,20 +446,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `cloudflare-workers-best-practices` | Reviews and authors Cloudflare Workers code against production best practices. |
 | `cloudflare-wrangler` | Cloudflare Workers CLI for deploying, developing, and managing Workers, KV, R2, D1, Vectorize, Hyperdrive, Workers AI, Containers, Queues, Workflow... |
 
-### google (8 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `google-design-md` | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files |
-| `google-enhance-prompt` | Transforms vague UI ideas into polished, Stitch-optimized prompts. |
-| `google-react-components` | Converts Stitch designs into modular Vite and React components using system-level networking and AST-based validation. |
-| `google-remotion` | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays |
-| `google-shadcn-ui` | Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, an... |
-| `google-stitch-design` | Unified entry point for Stitch design work. |
-| `google-stitch-loop` | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern |
-| `google-taste-design` | Semantic Design System Skill for Google Stitch. |
-
-### vercel (7 skills)
+### vercel (8 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -446,6 +456,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `vercel-react-native-skills` | React Native and Expo best practices for building performant mobile apps. |
 | `vercel-react-view-transitions` | Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and ... |
 | `vercel-vercel-cli-with-tokens` | Deploy and manage projects on Vercel using token-based authentication. |
+| `vercel-vercel-optimize` | Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. |
 | `vercel-web-design-guidelines` | Review UI code for Web Interface Guidelines compliance. |
 
 ### callstack (6 skills)
@@ -720,6 +731,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `site-architecture` | When the user wants to plan, map, or restructure their website's page hierarchy, navigation, URL structure, or internal linking. |
+
+### sms (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `sms` | When the user wants to plan, build, or optimize SMS or MMS marketing — including welcome flows, abandoned cart texts, post-purchase, win-back, prom... |
 
 ### social (1 skills)
 
