@@ -1,12 +1,12 @@
 # Skills Catalog
 
-> Last updated: 2026-05-25 | **450 skills** across **60 sources**
+> Last updated: 2026-06-01 | **457 skills** across **61 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
 ## Skills by Source
 
-### scientific (139 skills)
+### scientific (143 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -14,13 +14,14 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-aeon` | This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, ... |
 | `scientific-anndata` | Data structure for annotated matrices in single-cell analysis. |
 | `scientific-arboreto` | Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). |
-| `scientific-astropy` | Comprehensive Python library for astronomy and astrophysics. |
+| `scientific-astropy` | Core Python library for astronomy and astrophysics workflows that need Astropy APIs, including units/quantities, coordinates, FITS I/O, tables, tim... |
 | `scientific-autoskill` | Observe the user's screen via screenpipe, detect repeated research workflows, match them against existing scientific-agent-skills, and draft new sk... |
-| `scientific-benchling-integration` | Benchling R&D platform integration. |
+| `scientific-benchling-integration` | Benchling Python SDK and REST API integration for registry entities, inventory, ELN entries, workflows, Benchling Apps, and Data Warehouse queries. |
 | `scientific-bgpt-paper-search` | Search scientific papers and retrieve structured experimental data extracted from full-text studies via the BGPT MCP server. |
 | `scientific-bids` | Use this skill when working with Brain Imaging Data Structure (BIDS) datasets: organizing neuroscience and biomedical data (MRI, EEG, MEG, iEEG, PE... |
 | `scientific-biopython` | Comprehensive molecular biology toolkit. |
 | `scientific-bioservices` | Unified Python interface to 40+ bioinformatics services. |
+| `scientific-bulk-rnaseq` | End-to-end bulk RNA-seq orchestrator — takes raw FASTQ reads through QC and trimming (FastQC, fastp/Trim Galore), alignment and quantification (STA... |
 | `scientific-cellxgene-census` | Query the CELLxGENE Census (61M+ cells) programmatically. |
 | `scientific-cirq` | Google quantum computing framework. |
 | `scientific-citation-management` | Comprehensive citation management for academic research. |
@@ -38,7 +39,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-diffdock` | Diffusion-based molecular docking. |
 | `scientific-dnanexus-integration` | DNAnexus cloud genomics platform. |
 | `scientific-docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). |
-| `scientific-esm` | Comprehensive toolkit for protein language models including ESM3 (generative multimodal protein design across sequence, structure, and function) an... |
+| `scientific-esm` | Comprehensive toolkit for EvolutionaryScale protein language models including ESM3 (generative multimodal design across sequence, structure, and fu... |
 | `scientific-etetoolkit` | Phylogenetic tree toolkit (ETE). |
 | `scientific-exa-search` | Web toolkit powered by Exa, tuned for scientific and technical content. |
 | `scientific-exploratory-data-analysis` | Perform comprehensive exploratory data analysis on scientific data files across 200+ file formats. |
@@ -46,7 +47,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-fluidsim` | Framework for computational fluid dynamics simulations using Python. |
 | `scientific-generate-image` | Generate or edit images using AI models (FLUX, Nano Banana 2). |
 | `scientific-geniml` | This skill should be used when working with genomic interval data (BED files) for machine learning tasks. |
-| `scientific-geomaster` | Comprehensive geospatial science skill covering GIS, remote sensing, spatial analysis, and ML for Earth observation across 70+ topics with 500+ cod... |
+| `scientific-geomaster` | Comprehensive geospatial science skill covering remote sensing, GIS, spatial analysis, machine learning for earth observation, and 30+ scientific d... |
 | `scientific-geopandas` | Python library for working with geospatial vector data including shapefiles, GeoJSON, and GeoPackage files. |
 | `scientific-get-available-resources` | This skill should be used at the start of any computationally intensive scientific task to detect and report available system resources (CPU cores,... |
 | `scientific-gget` | Fast CLI/Python queries to 20+ bioinformatics databases. |
@@ -54,7 +55,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-glycoengineering` | Analyze and engineer protein glycosylation. |
 | `scientific-gtars` | High-performance toolkit for genomic interval analysis in Rust with Python bindings. |
 | `scientific-histolab` | Lightweight WSI tile extraction and preprocessing. |
-| `scientific-hugging-science` | Use when the user is doing AI/ML work in a scientific domain — biology, chemistry, physics, astronomy, climate, genomics, materials science, medici... |
+| `scientific-hugging-science` | Use when the user is doing AI/ML work in a scientific domain such as biology, chemistry, physics, astronomy, climate, genomics, materials, medicine... |
 | `scientific-hypogenic` | Automated LLM-driven hypothesis generation and testing on tabular datasets. |
 | `scientific-hypothesis-generation` | Structured hypothesis formulation from observations. |
 | `scientific-imaging-data-commons` | Query and download public cancer imaging data from NCI Imaging Data Commons using idc-index. |
@@ -64,6 +65,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-lamindb` | This skill should be used when working with LaminDB, an open-source data framework for biology that makes data queryable, traceable, reproducible, ... |
 | `scientific-latchbio-integration` | Latch platform for bioinformatics workflows. |
 | `scientific-latex-posters` | Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. |
+| `scientific-liteparse` | Local document and PDF parsing with spatial text and bounding boxes. |
 | `scientific-literature-review` | Conduct comprehensive, systematic literature reviews using multiple academic databases (PubMed, arXiv, bioRxiv, Semantic Scholar, etc.). |
 | `scientific-markdown-mermaid-writing` | Comprehensive markdown and Mermaid diagram writing skill. |
 | `scientific-market-research-reports` | Generate comprehensive market research reports (50+ pages) in the style of top consulting firms (McKinsey, BCG, Gartner). |
@@ -71,13 +73,14 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-matchms` | Spectral similarity and compound identification for metabolomics. |
 | `scientific-matlab` | MATLAB and GNU Octave numerical computing for matrix operations, data analysis, visualization, and scientific computing. |
 | `scientific-matplotlib` | Low-level plotting library for full customization. |
-| `scientific-medchem` | Medicinal chemistry filters. |
-| `scientific-modal` | Cloud computing platform for running Python on GPUs and serverless infrastructure. |
+| `scientific-medchem` | Medicinal chemistry filters for compound triage. |
+| `scientific-modal` | Modal is a serverless cloud platform for running Python on demand, including on-demand GPUs. |
 | `scientific-molecular-dynamics` | Run and analyze molecular dynamics simulations with OpenMM and MDAnalysis. |
 | `scientific-molfeat` | Molecular featurization for ML (100+ featurizers). |
 | `scientific-networkx` | Comprehensive toolkit for creating, analyzing, and visualizing complex networks and graphs in Python. |
 | `scientific-neurokit2` | Comprehensive biosignal processing toolkit for analyzing physiological data including ECG, EEG, EDA, RSP, PPG, EMG, and EOG signals. |
 | `scientific-neuropixels-analysis` | Neuropixels neural recording analysis. |
+| `scientific-nextflow` | Build, run, and debug Nextflow data pipelines and nf-core workflows end to end. |
 | `scientific-omero-integration` | Microscopy data management platform. |
 | `scientific-open-notebook` | Self-hosted, open-source alternative to Google NotebookLM for AI-powered research and document analysis. |
 | `scientific-opentrons-integration` | Official Opentrons Protocol API for OT-2 and Flex robots. |
@@ -87,6 +90,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-paperzilla` | Chat with your agent about projects, recommendations, and canonical papers in Paperzilla. |
 | `scientific-parallel-web` | All-in-one web toolkit powered by parallel-cli, with a strong emphasis on academic and scientific sources. |
 | `scientific-pathml` | Full-featured computational pathology toolkit. |
+| `scientific-pathway-enrichment` | Run pathway and gene-set enrichment analysis on gene lists or ranked gene data, then interpret the results. |
 | `scientific-pdf` | Use this skill whenever the user wants to do anything with PDF files. |
 | `scientific-peer-review` | Structured manuscript/grant review with checklist-based evaluation. |
 | `scientific-pennylane` | Hardware-agnostic quantum ML framework with automatic differentiation. |
@@ -108,7 +112,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-pyopenms` | Complete mass spectrometry analysis platform. |
 | `scientific-pysam` | Genomic file toolkit. |
 | `scientific-pytdc` | Therapeutics Data Commons. |
-| `scientific-pytorch-lightning` | Deep learning framework (PyTorch Lightning). |
+| `scientific-pytorch-lightning` | Deep learning framework (PyTorch Lightning / lightning package). |
 | `scientific-pyzotero` | Interact with Zotero reference management libraries using the pyzotero Python client. |
 | `scientific-qiskit` | IBM quantum computing framework. |
 | `scientific-qutip` | Quantum physics simulation library for open quantum systems. |
@@ -135,20 +139,20 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-stable-baselines3` | Production-ready reinforcement learning algorithms (PPO, SAC, DQN, TD3, DDPG, A2C) with scikit-learn-like API. |
 | `scientific-statistical-analysis` | Guided statistical analysis with test selection and reporting. |
 | `scientific-statsmodels` | Statistical models library for Python. |
-| `scientific-sympy` | Use this skill when working with symbolic mathematics in Python. |
+| `scientific-sympy` | Use when you need exact symbolic math in Python — algebra, calculus, equation solving, symbolic linear algebra, or code generation via lambdify/LaTeX. |
 | `scientific-tiledbvcf` | Efficient storage and retrieval of genomic variant data using TileDB. |
 | `scientific-timesfm-forecasting` | Zero-shot time series forecasting with Google's TimesFM foundation model. |
-| `scientific-torch-geometric` | Guide for building Graph Neural Networks with PyTorch Geometric (PyG). |
+| `scientific-torch-geometric` | PyTorch Geometric (PyG) for graph neural networks — node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous graph... |
 | `scientific-torchdrug` | PyTorch-native graph neural networks for molecules and proteins. |
-| `scientific-transformers` | This skill should be used when working with pre-trained transformer models for natural language processing, computer vision, audio, or multimodal t... |
+| `scientific-transformers` | Hugging Face Transformers for loading Hub models, running pipeline inference, text generation, and Trainer fine-tuning on NLP, vision, audio, and m... |
 | `scientific-treatment-plans` | Generate concise (3-4 page), focused medical treatment plans in LaTeX/PDF format for all clinical specialties. |
 | `scientific-umap-learn` | UMAP dimensionality reduction. |
 | `scientific-usfiscaldata` | Query the U.S. |
 | `scientific-vaex` | Use this skill for processing and analyzing large tabular datasets (billions of rows) that exceed available RAM. |
 | `scientific-venue-templates` | Access comprehensive LaTeX templates, formatting requirements, and submission guidelines for major scientific publication venues (Nature, Science, ... |
-| `scientific-what-if-oracle` | Run structured What-If scenario analysis with multi-branch possibility exploration. |
-| `scientific-xlsx` | Use this skill any time a spreadsheet file is the primary input or output. |
-| `scientific-zarr-python` | Chunked N-D arrays for cloud storage. |
+| `scientific-what-if-oracle` | Run structured What-If scenario analysis with 4–6 branch possibility exploration (best, likely, worst, wild card, contrarian, second-order). |
+| `scientific-xlsx` | Create, edit, analyze, or convert Excel spreadsheets (.xlsx, .xlsm) where the workbook file is the primary deliverable. |
+| `scientific-zarr-python` | Chunked N-D arrays for cloud storage (Zarr-Python 3). |
 
 ### tob (74 skills)
 
@@ -195,7 +199,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-harness-writing` | Techniques for writing effective fuzzing harnesses across languages. |
 | `tob-insecure-defaults` | Detects fail-open insecure defaults (hardcoded secrets, weak auth, permissive security) that allow apps to run insecurely in production. |
 | `tob-interpreting-culture-index` | Interprets Culture Index (CI) surveys, behavioral profiles, and personality assessment data. |
-| `tob-let-fate-decide` | Draws 4 Tarot cards to inject entropy into planning when prompts are vague, ambiguous, or casually delegated. |
+| `tob-let-fate-decide` | Draws the 12 Houses of the Zodiac Tarot spread to inject entropy into planning when prompts are vague, ambiguous, or casually delegated. |
 | `tob-libafl` | LibAFL is a modular fuzzing library for building custom fuzzers. |
 | `tob-libfuzzer` | Coverage-guided fuzzer built into LLVM for C/C++ projects. |
 | `tob-mermaid-to-proverif` | Translates Mermaid sequenceDiagrams describing cryptographic protocols into ProVerif formal verification models (.pv files). |
@@ -357,6 +361,27 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `MoizIbnYousaf-share-a-library` | Use when a managed library is ready to publish to GitHub and hand to teammates as an install command. |
 | `MoizIbnYousaf-update-installed-skills` | Use when syncing or updating previously installed skills to their latest version. |
 
+### expo (16 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `expo-add-app-clip` | Add an iOS App Clip target to an Expo app. |
+| `expo-building-native-ui` | Complete guide for building beautiful apps with Expo Router. |
+| `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
+| `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
+| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
+| `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
+| `expo-expo-deployment` | Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes |
+| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight |
+| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
+| `expo-expo-observe` | Use for anything related to EAS Observe — adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve... |
+| `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
+| `expo-expo-ui-jetpack-compose` | `@expo/ui/jetpack-compose` package lets you use Jetpack Compose Views and modifiers in your app. |
+| `expo-expo-ui-swift-ui` | `@expo/ui/swift-ui` package lets you use SwiftUI Views and modifiers in your app. |
+| `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
+| `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
+| `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
+
 ### hashicorp (16 skills)
 
 | Skill | Description |
@@ -377,26 +402,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `hashicorp-terraform-style-guide` | Generate Terraform HCL code following HashiCorp's official style conventions and best practices. |
 | `hashicorp-terraform-test` | Comprehensive guide for writing and running Terraform tests. |
 | `hashicorp-windows-builder` | Build Windows images with Packer using WinRM communicator and PowerShell provisioners. |
-
-### expo (15 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `expo-add-app-clip` | Add an iOS App Clip target to an Expo app. |
-| `expo-building-native-ui` | Complete guide for building beautiful apps with Expo Router. |
-| `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
-| `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
-| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
-| `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
-| `expo-expo-deployment` | Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes |
-| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight |
-| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
-| `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
-| `expo-expo-ui-jetpack-compose` | `@expo/ui/jetpack-compose` package lets you use Jetpack Compose Views and modifiers in your app. |
-| `expo-expo-ui-swift-ui` | `@expo/ui/swift-ui` package lets you use SwiftUI Views and modifiers in your app. |
-| `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
-| `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
-| `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
 
 ### google (13 skills)
 
@@ -480,6 +485,14 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `JackyST0-git-commit` | Git commit message generator that creates conventional commit messages based on code changes. |
 | `JackyST0-unit-test-generator` | Automatically generate unit tests based on source code, supporting multiple languages and testing frameworks. |
 
+### marketing (3 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `marketing-ideas` | When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. |
+| `marketing-plan` | When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. |
+| `marketing-psychology` | When the user wants to apply psychological principles, mental models, or behavioral science to marketing. |
+
 ### stripe (3 skills)
 
 | Skill | Description |
@@ -487,13 +500,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `stripe-stripe-best-practices` | Guides Stripe integration decisions — API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properti... |
 | `stripe-stripe-projects` | Use when the user needs to provision a third-party service available on https://projects.dev/providers; create or retrieve a provider/service API, ... |
 | `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions and SDKs |
-
-### marketing (2 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `marketing-ideas` | When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. |
-| `marketing-psychology` | When the user wants to apply psychological principles, mental models, or behavioral science to marketing. |
 
 ### product (2 skills)
 
@@ -695,6 +701,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `programmatic-seo` | When the user wants to create SEO-driven pages at scale using templates and data. |
+
+### prospecting (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `prospecting` | When the user wants to find, qualify, and build a list of prospects to reach out to — across B2B SaaS, general B2B, or local small businesses. |
 
 ### referrals (1 skills)
 
