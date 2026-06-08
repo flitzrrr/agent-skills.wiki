@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-06-01 | **457 skills** across **61 sources**
+> Last updated: 2026-06-08 | **461 skills** across **61 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -22,7 +22,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-biopython` | Comprehensive molecular biology toolkit. |
 | `scientific-bioservices` | Unified Python interface to 40+ bioinformatics services. |
 | `scientific-bulk-rnaseq` | End-to-end bulk RNA-seq orchestrator — takes raw FASTQ reads through QC and trimming (FastQC, fastp/Trim Galore), alignment and quantification (STA... |
-| `scientific-cellxgene-census` | Query the CELLxGENE Census (61M+ cells) programmatically. |
+| `scientific-cellxgene-census` | Query the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data. |
 | `scientific-cirq` | Google quantum computing framework. |
 | `scientific-citation-management` | Comprehensive citation management for academic research. |
 | `scientific-clinical-decision-support` | Generate professional clinical decision support (CDS) documents for pharmaceutical and clinical research settings, including patient cohort analyse... |
@@ -36,10 +36,10 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-deeptools` | NGS analysis toolkit. |
 | `scientific-depmap` | Query the Cancer Dependency Map (DepMap) for cancer cell line gene dependency scores (CRISPR Chronos), drug sensitivity data, and gene effect profi... |
 | `scientific-dhdna-profiler` | Extract cognitive patterns and thinking fingerprints from any text. |
-| `scientific-diffdock` | Diffusion-based molecular docking. |
+| `scientific-diffdock` | DiffDock and DiffDock-L molecular docking. |
 | `scientific-dnanexus-integration` | DNAnexus cloud genomics platform. |
 | `scientific-docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). |
-| `scientific-esm` | Comprehensive toolkit for EvolutionaryScale protein language models including ESM3 (generative multimodal design across sequence, structure, and fu... |
+| `scientific-esm` | Use when working directly with the `esm` Python SDK, ESM3 or ESMC model IDs, Forge/Biohub inference clients, or ESMFold2 folding workflows. |
 | `scientific-etetoolkit` | Phylogenetic tree toolkit (ETE). |
 | `scientific-exa-search` | Web toolkit powered by Exa, tuned for scientific and technical content. |
 | `scientific-exploratory-data-analysis` | Perform comprehensive exploratory data analysis on scientific data files across 200+ file formats. |
@@ -62,7 +62,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-infographics` | Create professional infographics using Nano Banana Pro AI with smart iterative refinement. |
 | `scientific-iso-13485-certification` | Comprehensive toolkit for preparing ISO 13485 certification documentation for medical device Quality Management Systems. |
 | `scientific-labarchive-integration` | Electronic lab notebook API integration. |
-| `scientific-lamindb` | This skill should be used when working with LaminDB, an open-source data framework for biology that makes data queryable, traceable, reproducible, ... |
+| `scientific-lamindb` | Use when working with LaminDB, the open-source lineage-native lakehouse for biological datasets and models. |
 | `scientific-latchbio-integration` | Latch platform for bioinformatics workflows. |
 | `scientific-latex-posters` | Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. |
 | `scientific-liteparse` | Local document and PDF parsing with spatial text and bounding boxes. |
@@ -79,7 +79,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-molfeat` | Molecular featurization for ML (100+ featurizers). |
 | `scientific-networkx` | Comprehensive toolkit for creating, analyzing, and visualizing complex networks and graphs in Python. |
 | `scientific-neurokit2` | Comprehensive biosignal processing toolkit for analyzing physiological data including ECG, EEG, EDA, RSP, PPG, EMG, and EOG signals. |
-| `scientific-neuropixels-analysis` | Neuropixels neural recording analysis. |
+| `scientific-neuropixels-analysis` | Analyze Neuropixels extracellular recordings end-to-end with SpikeInterface. |
 | `scientific-nextflow` | Build, run, and debug Nextflow data pipelines and nf-core workflows end to end. |
 | `scientific-omero-integration` | Microscopy data management platform. |
 | `scientific-open-notebook` | Self-hosted, open-source alternative to Google NotebookLM for AI-powered research and document analysis. |
@@ -95,14 +95,14 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-peer-review` | Structured manuscript/grant review with checklist-based evaluation. |
 | `scientific-pennylane` | Hardware-agnostic quantum ML framework with automatic differentiation. |
 | `scientific-phylogenetics` | Build and analyze phylogenetic trees using MAFFT (multiple alignment), IQ-TREE 2 (maximum likelihood), and FastTree (fast NJ/ML). |
-| `scientific-polars` | Fast in-memory DataFrame library for datasets that fit in RAM. |
+| `scientific-polars` | High-performance DataFrame library for Python ETL, analytics, and pandas migration. |
 | `scientific-polars-bio` | High-performance genomic interval operations and bioinformatics file I/O on Polars DataFrames. |
 | `scientific-pptx` | Use this skill any time a .pptx file is involved in any way — as input, output, or both. |
 | `scientific-pptx-posters` | Create research posters using HTML/CSS that can be exported to PDF or PPTX. |
 | `scientific-primekg` | Query the Precision Medicine Knowledge Graph (PrimeKG) for multiscale biological data including genes, drugs, diseases, phenotypes, and more. |
 | `scientific-protocolsio-integration` | Integration with protocols.io API for managing scientific protocols. |
 | `scientific-pufferlib` | High-performance reinforcement learning framework optimized for speed and scale. |
-| `scientific-pydeseq2` | Differential gene expression analysis (Python DESeq2). |
+| `scientific-pydeseq2` | Differential gene expression analysis for bulk RNA-seq with PyDESeq2, including formulaic designs, Wald tests, FDR correction, LFC shrinkage, and r... |
 | `scientific-pydicom` | Python library for working with DICOM (Digital Imaging and Communications in Medicine) files. |
 | `scientific-pyhealth` | Build clinical/healthcare deep-learning pipelines with PyHealth — loading EHR/signal/imaging datasets (MIMIC-III/IV, eICU, OMOP, SleepEDF, ChestXra... |
 | `scientific-pylabrobot` | Vendor-agnostic lab automation framework. |
@@ -146,7 +146,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-torchdrug` | PyTorch-native graph neural networks for molecules and proteins. |
 | `scientific-transformers` | Hugging Face Transformers for loading Hub models, running pipeline inference, text generation, and Trainer fine-tuning on NLP, vision, audio, and m... |
 | `scientific-treatment-plans` | Generate concise (3-4 page), focused medical treatment plans in LaTeX/PDF format for all clinical specialties. |
-| `scientific-umap-learn` | UMAP dimensionality reduction. |
+| `scientific-umap-learn` | Use UMAP-learn for nonlinear dimensionality reduction, 2D/3D embeddings, clustering preprocessing, supervised or semi-supervised UMAP, DensMAP, Ali... |
 | `scientific-usfiscaldata` | Query the U.S. |
 | `scientific-vaex` | Use this skill for processing and analyzing large tabular datasets (billions of rows) that exceed available RAM. |
 | `scientific-venue-templates` | Access comprehensive LaTeX templates, formatting requirements, and submission guidelines for major scientific publication venues (Nature, Science, ... |
@@ -171,7 +171,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-c-review` | Performs comprehensive C/C++ security review for memory corruption, integer overflows, race conditions, and platform-specific vulnerabilities. |
 | `tob-cairo-vulnerability-scanner` | Scans Cairo/StarkNet smart contracts for 6 critical vulnerabilities including felt252 arithmetic overflow, L1-L2 messaging issues, address conversi... |
 | `tob-cargo-fuzz` | cargo-fuzz is the de facto fuzzing tool for Rust projects using Cargo. |
-| `tob-claude-in-chrome-troubleshooting` | Diagnose and fix Claude in Chrome MCP extension connectivity issues. |
+| `tob-chrome-mcp-troubleshooting` | Diagnose and fix Claude in Chrome MCP extension connectivity issues. |
 | `tob-code-maturity-assessor` | Systematic code maturity assessment using Trail of Bits' 9-category framework. |
 | `tob-codeql` | Scans a codebase for security vulnerabilities using CodeQL's interprocedural data flow and taint tracking analysis. |
 | `tob-constant-time-analysis` | Detects timing side-channel vulnerabilities in cryptographic code. |
@@ -233,7 +233,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-yara-rule-authoring` | Guides authoring of high-quality YARA-X detection rules for malware identification. |
 | `tob-zeroize-audit` | Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-level anal... |
 
-### sentry (27 skills)
+### sentry (28 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -248,6 +248,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-django-access-review` | 'Django access control and IDOR security review. |
 | `sentry-django-perf-review` | Django performance code review. |
 | `sentry-doc-coauthoring` | Guide users through a structured workflow for co-authoring documentation. |
+| `sentry-document-api-endpoint` | Document and type a Sentry API endpoint. |
 | `sentry-find-bugs` | Find bugs, security vulnerabilities, and code quality issues in local branch changes. |
 | `sentry-gh-review-requests` | Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a team member. |
 | `sentry-gha-security-review` | 'GitHub Actions security review for workflow exploitation vulnerabilities. |
@@ -300,7 +301,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `anthropic-algorithmic-art` | Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. |
 | `anthropic-brand-guidelines` | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. |
 | `anthropic-canvas-design` | Create beautiful visual art in .png and .pdf documents using design philosophy. |
-| `anthropic-claude-api` | Build, debug, and optimize Claude API / Anthropic SDK apps. |
+| `anthropic-claude-api` | Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. |
 | `anthropic-doc-coauthoring` | Guide users through a structured workflow for co-authoring documentation. |
 | `anthropic-docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). |
 | `anthropic-frontend-design` | Create distinctive, production-grade frontend interfaces with high design quality. |
@@ -403,7 +404,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `hashicorp-terraform-test` | Comprehensive guide for writing and running Terraform tests. |
 | `hashicorp-windows-builder` | Build Windows images with Packer using WinRM communicator and PowerShell provisioners. |
 
-### google (13 skills)
+### google (14 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -415,6 +416,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `google-generate-design` | Generate new screens from text prompts or images, edit existing screens with prompts and design system tokens, and generate design variants using S... |
 | `google-manage-design-system` | Manage design systems in Stitch using MCP tools. |
 | `google-react-components` | Converts Stitch designs into modular Vite and React components using system-level networking and AST-based validation. |
+| `google-react-native` | Convert Stitch HTML designs to React Native components with StyleSheet |
 | `google-remotion` | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays |
 | `google-shadcn-ui` | Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, an... |
 | `google-stitch-loop` | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern |
@@ -438,7 +440,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `opencode-update-docs` | Update existing project documentation after code changes. |
 | `opencode-update-plan` | Update an existing plan's status, todo list, and phase progress. |
 
-### cloudflare (8 skills)
+### cloudflare (9 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -447,11 +449,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `cloudflare-cloudflare-email-service` | Send and receive transactional emails with Cloudflare Email Service (Email Sending + Email Routing). |
 | `cloudflare-durable-objects` | Create and review Cloudflare Durable Objects. |
 | `cloudflare-sandbox-sdk` | Build sandboxed applications for secure code execution. |
+| `cloudflare-turnstile-spin` | Set up Cloudflare Turnstile end-to-end in a project — scan the codebase, create the widget via the Cloudflare API, deploy the managed siteverify Wo... |
 | `cloudflare-web-perf` | Analyzes web performance using Chrome DevTools MCP. |
 | `cloudflare-workers-best-practices` | Reviews and authors Cloudflare Workers code against production best practices. |
 | `cloudflare-wrangler` | Cloudflare Workers CLI for deploying, developing, and managing Workers, KV, R2, D1, Vectorize, Hyperdrive, Workers AI, Containers, Queues, Workflow... |
 
-### vercel (8 skills)
+### vercel (9 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -463,6 +466,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `vercel-vercel-cli-with-tokens` | Deploy and manage projects on Vercel using token-based authentication. |
 | `vercel-vercel-optimize` | Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. |
 | `vercel-web-design-guidelines` | Review UI code for Web Interface Guidelines compliance. |
+| `vercel-writing-guidelines` | Review docs/prose for Writing Guidelines compliance. |
 
 ### callstack (6 skills)
 
@@ -498,7 +502,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `stripe-stripe-best-practices` | Guides Stripe integration decisions — API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properti... |
-| `stripe-stripe-projects` | Use when the user needs to provision a third-party service available on https://projects.dev/providers; create or retrieve a provider/service API, ... |
+| `stripe-stripe-projects` | Use when the user wants to provision infrastructure or third-party services using Stripe Projects. |
 | `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions and SDKs |
 
 ### product (2 skills)
