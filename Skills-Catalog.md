@@ -1,18 +1,19 @@
 # Skills Catalog
 
-> Last updated: 2026-06-08 | **461 skills** across **61 sources**
+> Last updated: 2026-06-15 | **471 skills** across **62 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
 ## Skills by Source
 
-### scientific (143 skills)
+### scientific (147 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `scientific-adaptyv` | How to use the Adaptyv Bio Foundry API and Python SDK for protein experiment design, submission, and results retrieval. |
 | `scientific-aeon` | This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, ... |
 | `scientific-anndata` | Data structure for annotated matrices in single-cell analysis. |
+| `scientific-arbor` | Autonomously improve a real artifact (code, training recipe, agent harness, data pipeline, prompt) against an objective and an evaluator, using Hyp... |
 | `scientific-arboreto` | Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). |
 | `scientific-astropy` | Core Python library for astronomy and astrophysics workflows that need Astropy APIs, including units/quantities, coordinates, FITS I/O, tables, tim... |
 | `scientific-autoskill` | Observe the user's screen via screenpipe, detect repeated research workflows, match them against existing scientific-agent-skills, and draft new sk... |
@@ -42,6 +43,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-esm` | Use when working directly with the `esm` Python SDK, ESM3 or ESMC model IDs, Forge/Biohub inference clients, or ESMFold2 folding workflows. |
 | `scientific-etetoolkit` | Phylogenetic tree toolkit (ETE). |
 | `scientific-exa-search` | Web toolkit powered by Exa, tuned for scientific and technical content. |
+| `scientific-experimental-design` | Design experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so the re... |
 | `scientific-exploratory-data-analysis` | Perform comprehensive exploratory data analysis on scientific data files across 200+ file formats. |
 | `scientific-flowio` | Parse FCS (Flow Cytometry Standard) files v2.0-3.1. |
 | `scientific-fluidsim` | Framework for computational fluid dynamics simulations using Python. |
@@ -77,7 +79,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-modal` | Modal is a serverless cloud platform for running Python on demand, including on-demand GPUs. |
 | `scientific-molecular-dynamics` | Run and analyze molecular dynamics simulations with OpenMM and MDAnalysis. |
 | `scientific-molfeat` | Molecular featurization for ML (100+ featurizers). |
-| `scientific-networkx` | Comprehensive toolkit for creating, analyzing, and visualizing complex networks and graphs in Python. |
+| `scientific-networkx` | Create, analyze, and visualize complex networks and graphs in Python with NetworkX. |
 | `scientific-neurokit2` | Comprehensive biosignal processing toolkit for analyzing physiological data including ECG, EEG, EDA, RSP, PPG, EMG, and EOG signals. |
 | `scientific-neuropixels-analysis` | Analyze Neuropixels extracellular recordings end-to-end with SpikeInterface. |
 | `scientific-nextflow` | Build, run, and debug Nextflow data pipelines and nf-core workflows end to end. |
@@ -95,6 +97,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-peer-review` | Structured manuscript/grant review with checklist-based evaluation. |
 | `scientific-pennylane` | Hardware-agnostic quantum ML framework with automatic differentiation. |
 | `scientific-phylogenetics` | Build and analyze phylogenetic trees using MAFFT (multiple alignment), IQ-TREE 2 (maximum likelihood), and FastTree (fast NJ/ML). |
+| `scientific-pi-agent` | Build with and use Pi, the minimal terminal coding harness. |
 | `scientific-polars` | High-performance DataFrame library for Python ETL, analytics, and pandas migration. |
 | `scientific-polars-bio` | High-performance genomic interval operations and bioinformatics file I/O on Polars DataFrames. |
 | `scientific-pptx` | Use this skill any time a .pptx file is involved in any way — as input, output, or both. |
@@ -138,6 +141,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-simpy` | Process-based discrete-event simulation framework in Python. |
 | `scientific-stable-baselines3` | Production-ready reinforcement learning algorithms (PPO, SAC, DQN, TD3, DDPG, A2C) with scikit-learn-like API. |
 | `scientific-statistical-analysis` | Guided statistical analysis with test selection and reporting. |
+| `scientific-statistical-power` | Sample-size and statistical power calculations for planning studies. |
 | `scientific-statsmodels` | Statistical models library for Python. |
 | `scientific-sympy` | Use when you need exact symbolic math in Python — algebra, calculus, equation solving, symbolic linear algebra, or code generation via lambdify/LaTeX. |
 | `scientific-tiledbvcf` | Efficient storage and retrieval of genomic variant data using TileDB. |
@@ -254,7 +258,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-gha-security-review` | 'GitHub Actions security review for workflow exploitation vulnerabilities. |
 | `sentry-iterate-pr` | Iterate on a PR until actionable CI passes and high/medium review feedback is addressed. |
 | `sentry-pr-link-issue` | Append a GitHub issue link and its Linear ticket to the current PR's description. |
-| `sentry-pr-writer` | Create and update pull requests following Sentry conventions. |
+| `sentry-pr-writer` | Create, refresh, and rewrite PR titles and descriptions following Sentry conventions. |
 | `sentry-presentation-creator` | Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding. |
 | `sentry-prompt-optimizer` | Creates, optimizes, and iteratively refines agent prompts, system prompts, developer prompts, and reusable prompt templates. |
 | `sentry-replay-ux-research` | Analyze Sentry session replays to surface UX patterns, pain points, and user journeys for a given product area. |
@@ -266,7 +270,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-triage-frontend-issues` | Triage new issues in the Sentry `javascript` project by archiving non-actionable noise. |
 | `sentry-typing-exclusion-worker` | Python typing exclusion worker: remove assigned mypy exclusion modules in small scoped batches, fix typing issues, run validation, and produce a st... |
 
-### addyosmani (23 skills)
+### addyosmani (24 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -285,6 +289,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-idea-refine` | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. |
 | `addyosmani-incremental-implementation` | Delivers changes incrementally. |
 | `addyosmani-interview-me` | Extracts what the user actually wants instead of what they think they should want. |
+| `addyosmani-observability-and-instrumentation` | Instruments code so production behavior is visible and diagnosable. |
 | `addyosmani-performance-optimization` | Optimizes application performance. |
 | `addyosmani-planning-and-task-breakdown` | Breaks work into ordered tasks. |
 | `addyosmani-security-and-hardening` | Hardens code against vulnerabilities. |
@@ -304,7 +309,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `anthropic-claude-api` | Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. |
 | `anthropic-doc-coauthoring` | Guide users through a structured workflow for co-authoring documentation. |
 | `anthropic-docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). |
-| `anthropic-frontend-design` | Create distinctive, production-grade frontend interfaces with high design quality. |
+| `anthropic-frontend-design` | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. |
 | `anthropic-internal-comms` | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. |
 | `anthropic-mcp-builder` | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. |
 | `anthropic-pdf` | Use this skill whenever the user wants to do anything with PDF files. |
@@ -362,27 +367,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `MoizIbnYousaf-share-a-library` | Use when a managed library is ready to publish to GitHub and hand to teammates as an install command. |
 | `MoizIbnYousaf-update-installed-skills` | Use when syncing or updating previously installed skills to their latest version. |
 
-### expo (16 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `expo-add-app-clip` | Add an iOS App Clip target to an Expo app. |
-| `expo-building-native-ui` | Complete guide for building beautiful apps with Expo Router. |
-| `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
-| `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
-| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
-| `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
-| `expo-expo-deployment` | Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes |
-| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight |
-| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
-| `expo-expo-observe` | Use for anything related to EAS Observe — adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve... |
-| `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
-| `expo-expo-ui-jetpack-compose` | `@expo/ui/jetpack-compose` package lets you use Jetpack Compose Views and modifiers in your app. |
-| `expo-expo-ui-swift-ui` | `@expo/ui/swift-ui` package lets you use SwiftUI Views and modifiers in your app. |
-| `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
-| `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
-| `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
-
 ### hashicorp (16 skills)
 
 | Skill | Description |
@@ -404,6 +388,26 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `hashicorp-terraform-test` | Comprehensive guide for writing and running Terraform tests. |
 | `hashicorp-windows-builder` | Build Windows images with Packer using WinRM communicator and PowerShell provisioners. |
 
+### expo (15 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `expo-add-app-clip` | Add an iOS App Clip target to an Expo app. |
+| `expo-building-native-ui` | Complete guide for building beautiful apps with Expo Router. |
+| `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
+| `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
+| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
+| `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
+| `expo-expo-deployment` | Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes |
+| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight |
+| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
+| `expo-expo-observe` | Use for anything related to EAS Observe — adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve... |
+| `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
+| `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Native app. |
+| `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
+| `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
+| `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
+
 ### google (14 skills)
 
 | Skill | Description |
@@ -423,7 +427,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `google-taste-design` | Semantic Design System Skill for Google Stitch. |
 | `google-upload-to-stitch` | Upload local assets (images, mockups, extracted HTML) to a Stitch project. |
 
-### opencode (12 skills)
+### opencode (14 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -433,6 +437,8 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `opencode-execute-work-package` | Execute a significant implementation unit (phase or major slice) using a gated, stateful subagent loop (steps -> gate -> execute -> digest) without... |
 | `opencode-generate-docs` | Generate project documentation from an existing codebase. |
 | `opencode-generate-handover` | Generate a session handover document that captures progress, decisions, and context for seamless session continuity. |
+| `opencode-ops-orchestrator` | Interactive orchestrator for structured planning, documentation, and gated implementation using docs/ and plans/. |
+| `opencode-ops-orchestrator-direct` | Non-interactive orchestrator for structured planning and gated implementation. |
 | `opencode-resume-plan` | Bootstrap a new session to continue working on an existing plan. |
 | `opencode-review-implementation` | Independent review of a completed implementation against its plan, acceptance criteria, and code quality standards. |
 | `opencode-review-implementation-plan` | Independent review of a phase implementation plan against its scope, codebase reality, and actionability. |
@@ -440,13 +446,15 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `opencode-update-docs` | Update existing project documentation after code changes. |
 | `opencode-update-plan` | Update an existing plan's status, todo list, and phase progress. |
 
-### cloudflare (9 skills)
+### cloudflare (11 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `cloudflare-agents-sdk` | Build AI agents on Cloudflare Workers using the Agents SDK. |
 | `cloudflare-cloudflare` | Comprehensive Cloudflare platform skill covering Workers, Pages, storage (KV, D1, R2), AI (Workers AI, Vectorize, Agents SDK), feature flags (Flags... |
 | `cloudflare-cloudflare-email-service` | Send and receive transactional emails with Cloudflare Email Service (Email Sending + Email Routing). |
+| `cloudflare-cloudflare-one` | Guides Cloudflare One Zero Trust and SASE work across Access, Gateway, WARP, Tunnel, Cloudflare WAN, DLP, CASB, device posture, and identity. |
+| `cloudflare-cloudflare-one-migrations` | Plans migrations from Zscaler ZIA/ZPA, Palo Alto, legacy VPN, SWG, or SASE stacks to Cloudflare One. |
 | `cloudflare-durable-objects` | Create and review Cloudflare Durable Objects. |
 | `cloudflare-sandbox-sdk` | Build sandboxed applications for secure code execution. |
 | `cloudflare-turnstile-spin` | Set up Cloudflare Turnstile end-to-end in a project — scan the codebase, create the widget via the Cloudflare API, deploy the managed siteverify Wo... |
@@ -489,6 +497,15 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `JackyST0-git-commit` | Git commit message generator that creates conventional commit messages based on code changes. |
 | `JackyST0-unit-test-generator` | Automatically generate unit tests based on source code, supporting multiple languages and testing frameworks. |
 
+### stripe (4 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `stripe-stripe-best-practices` | Guides Stripe integration decisions — API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properti... |
+| `stripe-stripe-directory` | Use when the user wants to find businesses, software, service providers, or partners for a specific industry, workflow, pain point, capability, or ... |
+| `stripe-stripe-projects` | Use when the user wants to provision infrastructure or third-party services using Stripe Projects. |
+| `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions and SDKs |
+
 ### marketing (3 skills)
 
 | Skill | Description |
@@ -496,14 +513,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `marketing-ideas` | When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. |
 | `marketing-plan` | When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. |
 | `marketing-psychology` | When the user wants to apply psychological principles, mental models, or behavioral science to marketing. |
-
-### stripe (3 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `stripe-stripe-best-practices` | Guides Stripe integration decisions — API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properti... |
-| `stripe-stripe-projects` | Use when the user wants to provision infrastructure or third-party services using Stripe Projects. |
-| `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions and SDKs |
 
 ### product (2 skills)
 
@@ -711,6 +720,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `prospecting` | When the user wants to find, qualify, and build a list of prospects to reach out to — across B2B SaaS, general B2B, or local small businesses. |
+
+### public (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `public-relations` | When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy (not pull requests). |
 
 ### referrals (1 skills)
 
