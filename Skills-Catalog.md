@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-06-15 | **471 skills** across **62 sources**
+> Last updated: 2026-06-22 | **473 skills** across **63 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -31,7 +31,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-cobrapy` | Constraint-based metabolic modeling (COBRA). |
 | `scientific-consciousness-council` | Run a multi-perspective Mind Council deliberation on any question, decision, or creative challenge. |
 | `scientific-dask` | Distributed computing for larger-than-RAM pandas/NumPy workflows. |
-| `scientific-database-lookup` | Search 78 public scientific, biomedical, materials science, and economic databases via REST APIs. |
+| `scientific-database-lookup` | Deterministically query 78 public scientific, biomedical, materials science, regulatory, finance, and demographics databases through documented RES... |
 | `scientific-datamol` | Pythonic wrapper around RDKit with simplified interface and sensible defaults. |
 | `scientific-deepchem` | Molecular ML with diverse featurizers and pre-built datasets. |
 | `scientific-deeptools` | NGS analysis toolkit. |
@@ -192,7 +192,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-dwarf-expert` | Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard (v3-v5). |
 | `tob-entry-point-analyzer` | Analyzes smart contract codebases to identify state-changing entry points for security auditing. |
 | `tob-firebase-apk-scanner` | Scans Android APKs for Firebase security misconfigurations including open databases, storage buckets, authentication issues, and exposed cloud func... |
-| `tob-fp-check` | Systematically verifies suspected security bugs to eliminate false positives. |
+| `tob-fp-check` | Systematically verifies suspected security bugs to eliminate false positives, producing a TRUE POSITIVE or FALSE POSITIVE verdict with documented e... |
 | `tob-fuzzing-dictionary` | Fuzzing dictionaries guide fuzzers with domain-specific tokens. |
 | `tob-fuzzing-obstacles` | Techniques for patching code to overcome fuzzing obstacles. |
 | `tob-genotoxic` | Graph-informed mutation testing triage. |
@@ -367,6 +367,27 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `MoizIbnYousaf-share-a-library` | Use when a managed library is ready to publish to GitHub and hand to teammates as an install command. |
 | `MoizIbnYousaf-update-installed-skills` | Use when syncing or updating previously installed skills to their latest version. |
 
+### expo (16 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `expo-add-app-clip` | Add an iOS App Clip target to an Expo app. |
+| `expo-building-native-ui` | Complete guide for building beautiful apps with Expo Router. |
+| `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
+| `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
+| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
+| `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
+| `expo-expo-deployment` | Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes |
+| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight |
+| `expo-expo-examples` | Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ... |
+| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
+| `expo-expo-observe` | Use for anything related to EAS Observe — adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve... |
+| `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
+| `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Native app. |
+| `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
+| `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
+| `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
+
 ### hashicorp (16 skills)
 
 | Skill | Description |
@@ -388,26 +409,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `hashicorp-terraform-test` | Comprehensive guide for writing and running Terraform tests. |
 | `hashicorp-windows-builder` | Build Windows images with Packer using WinRM communicator and PowerShell provisioners. |
 
-### expo (15 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `expo-add-app-clip` | Add an iOS App Clip target to an Expo app. |
-| `expo-building-native-ui` | Complete guide for building beautiful apps with Expo Router. |
-| `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
-| `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
-| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
-| `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
-| `expo-expo-deployment` | Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes |
-| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight |
-| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
-| `expo-expo-observe` | Use for anything related to EAS Observe — adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve... |
-| `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
-| `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Native app. |
-| `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
-| `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
-| `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
-
 ### google (14 skills)
 
 | Skill | Description |
@@ -425,7 +426,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `google-shadcn-ui` | Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, an... |
 | `google-stitch-loop` | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern |
 | `google-taste-design` | Semantic Design System Skill for Google Stitch. |
-| `google-upload-to-stitch` | Upload local assets (images, mockups, extracted HTML) to a Stitch project. |
+| `google-upload-to-stitch` | Upload local assets (images, mockups, extracted HTML, design markdown) to a Stitch project. |
 
 ### opencode (14 skills)
 
@@ -684,6 +685,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `lead-magnets` | When the user wants to create, plan, or optimize a lead magnet for email capture or lead generation. |
+
+### offers (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `offers` | When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framing, bonus stacking, guarantee d... |
 
 ### onboarding (1 skills)
 
