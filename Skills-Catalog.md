@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-06-22 | **473 skills** across **63 sources**
+> Last updated: 2026-06-29 | **477 skills** across **63 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -345,6 +345,28 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `aws-sqs` | AWS SQS message queue service for decoupled architectures. |
 | `aws-step-functions` | AWS Step Functions workflow orchestration with state machines. |
 
+### expo (17 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `expo-add-app-clip` | Add an iOS App Clip target to an Expo app. |
+| `expo-building-native-ui` | Complete guide for building beautiful apps with Expo Router. |
+| `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
+| `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
+| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
+| `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
+| `expo-expo-deployment` | Deploy Expo apps to production with EAS — build and submit to the iOS App Store, Google Play Store, and TestFlight, configure eas.json build and su... |
+| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight |
+| `expo-expo-examples` | Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ... |
+| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
+| `expo-expo-observe` | Use for anything related to EAS Observe — adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve... |
+| `expo-expo-skill-eval` | Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula... |
+| `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
+| `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Native app. |
+| `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
+| `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
+| `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
+
 ### MoizIbnYousaf (17 skills)
 
 | Skill | Description |
@@ -366,27 +388,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `MoizIbnYousaf-review-a-skill` | Use when evaluating whether a skill belongs in a library. |
 | `MoizIbnYousaf-share-a-library` | Use when a managed library is ready to publish to GitHub and hand to teammates as an install command. |
 | `MoizIbnYousaf-update-installed-skills` | Use when syncing or updating previously installed skills to their latest version. |
-
-### expo (16 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `expo-add-app-clip` | Add an iOS App Clip target to an Expo app. |
-| `expo-building-native-ui` | Complete guide for building beautiful apps with Expo Router. |
-| `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
-| `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
-| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
-| `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
-| `expo-expo-deployment` | Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes |
-| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight |
-| `expo-expo-examples` | Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ... |
-| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
-| `expo-expo-observe` | Use for anything related to EAS Observe — adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve... |
-| `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
-| `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Native app. |
-| `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
-| `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
-| `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
 
 ### hashicorp (16 skills)
 
@@ -463,6 +464,20 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `cloudflare-workers-best-practices` | Reviews and authors Cloudflare Workers code against production best practices. |
 | `cloudflare-wrangler` | Cloudflare Workers CLI for deploying, developing, and managing Workers, KV, R2, D1, Vectorize, Hyperdrive, Workers AI, Containers, Queues, Workflow... |
 
+### callstack (9 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `callstack-create-react-native-library` | Scaffolds React Native libraries with create-react-native-library for standalone libraries or local native modules and views. |
+| `callstack-github` | GitHub patterns using gh CLI for pull requests, stacked PRs, code review, branching strategies, and repository automation. |
+| `callstack-github-actions` | GitHub Actions workflow patterns for React Native iOS simulator and Android emulator cloud builds with downloadable artifacts. |
+| `callstack-react-native-best-practices` | Provides React Native performance optimization guidelines for FPS, TTI, bundle size, memory leaks, re-renders, and animations. |
+| `callstack-react-native-brownfield-migration` | Provides an incremental adoption strategy to migrate native iOS or Android apps to React Native or Expo using @callstack/react-native-brownfield fo... |
+| `callstack-react-native-tv-best-practices` | Reviews React Native TV apps for focus/D-pad navigation, 10-foot UI layout, TV playback/DRM integration, low-memory TV performance, and TV accessib... |
+| `callstack-react-navigation` | Provides React Navigation UI patterns for stacks, tabs, drawers etc. |
+| `callstack-upgrading-react-native` | Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and... |
+| `callstack-validate-skills` | Validates skills in this repo against agentskills.io spec and Claude Code best practices. |
+
 ### vercel (9 skills)
 
 | Skill | Description |
@@ -476,17 +491,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `vercel-vercel-optimize` | Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. |
 | `vercel-web-design-guidelines` | Review UI code for Web Interface Guidelines compliance. |
 | `vercel-writing-guidelines` | Review docs/prose for Writing Guidelines compliance. |
-
-### callstack (6 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `callstack-github` | GitHub patterns using gh CLI for pull requests, stacked PRs, code review, branching strategies, and repository automation. |
-| `callstack-github-actions` | GitHub Actions workflow patterns for React Native iOS simulator and Android emulator cloud builds with downloadable artifacts. |
-| `callstack-react-native-best-practices` | Provides React Native performance optimization guidelines for FPS, TTI, bundle size, memory leaks, re-renders, and animations. |
-| `callstack-react-native-brownfield-migration` | Provides an incremental adoption strategy to migrate native iOS or Android apps to React Native or Expo using @callstack/react-native-brownfield fo... |
-| `callstack-upgrading-react-native` | Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and... |
-| `callstack-validate-skills` | Validates skills in this repo against agentskills.io spec and Claude Code best practices. |
 
 ### JackyST0 (5 skills)
 
