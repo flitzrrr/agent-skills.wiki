@@ -1,12 +1,12 @@
 # Skills Catalog
 
-> Last updated: 2026-06-29 | **477 skills** across **63 sources**
+> Last updated: 2026-07-06 | **484 skills** across **63 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
 ## Skills by Source
 
-### scientific (147 skills)
+### scientific (149 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -31,7 +31,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-cobrapy` | Constraint-based metabolic modeling (COBRA). |
 | `scientific-consciousness-council` | Run a multi-perspective Mind Council deliberation on any question, decision, or creative challenge. |
 | `scientific-dask` | Distributed computing for larger-than-RAM pandas/NumPy workflows. |
-| `scientific-database-lookup` | Deterministically query 78 public scientific, biomedical, materials science, regulatory, finance, and demographics databases through documented RES... |
+| `scientific-database-lookup` | Query documented public database APIs with explicit endpoints, filters, pagination, and provenance. |
 | `scientific-datamol` | Pythonic wrapper around RDKit with simplified interface and sensible defaults. |
 | `scientific-deepchem` | Molecular ML with diverse featurizers and pre-built datasets. |
 | `scientific-deeptools` | NGS analysis toolkit. |
@@ -84,11 +84,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-neuropixels-analysis` | Analyze Neuropixels extracellular recordings end-to-end with SpikeInterface. |
 | `scientific-nextflow` | Build, run, and debug Nextflow data pipelines and nf-core workflows end to end. |
 | `scientific-omero-integration` | Microscopy data management platform. |
+| `scientific-onekgpd` | Query the 1000 Genomes Project dataset (3,202 whole-genome-sequenced individuals, GRCh38) at the level of individual participants. |
 | `scientific-open-notebook` | Self-hosted, open-source alternative to Google NotebookLM for AI-powered research and document analysis. |
 | `scientific-opentrons-integration` | Official Opentrons Protocol API for OT-2 and Flex robots. |
 | `scientific-optimize-for-gpu` | GPU-accelerate Python code using CuPy, Numba CUDA, Warp, cuDF, cuML, cuGraph, KvikIO, cuCIM, cuxfilter, cuVS, cuSpatial, and RAFT. |
 | `scientific-pacsomatic` | Operator toolkit for nf-core/pacsomatic matched tumor-normal workflows from BAM inputs. |
-| `scientific-paper-lookup` | Search 10 academic paper databases via REST APIs for research papers, preprints, and scholarly articles. |
+| `scientific-paper-lookup` | Search 10 academic literature APIs for papers, preprints, citations, and open-access full text, and return results with reproducible provenance. |
 | `scientific-paperzilla` | Chat with your agent about projects, recommendations, and canonical papers in Paperzilla. |
 | `scientific-parallel-web` | All-in-one web toolkit powered by parallel-cli, with a strong emphasis on academic and scientific sources. |
 | `scientific-pathml` | Full-featured computational pathology toolkit. |
@@ -121,7 +122,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-qutip` | Quantum physics simulation library for open quantum systems. |
 | `scientific-rdkit` | Cheminformatics toolkit for fine-grained molecular control. |
 | `scientific-research-grants` | Write competitive research proposals for NSF, NIH, DOE, DARPA, and Taiwan NSTC. |
-| `scientific-research-lookup` | 'Look up current research information using parallel-cli search (primary, fast web search), the Parallel Chat API (deep research), or Perplexity so... |
+| `scientific-research-lookup` | 'Look up current research and scientific information across three backends: fast web search via parallel-cli (default), the Parallel Chat API for d... |
 | `scientific-rowan` | Rowan is a cloud-native molecular modeling and medicinal-chemistry workflow platform with a Python API. |
 | `scientific-scanpy` | Standard single-cell RNA-seq analysis pipeline. |
 | `scientific-scholar-evaluation` | Systematically evaluate scholarly work using the ScholarEval framework, providing structured assessment across research quality dimensions includin... |
@@ -140,10 +141,11 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-shap` | Model interpretability and explainability using SHAP (SHapley Additive exPlanations). |
 | `scientific-simpy` | Process-based discrete-event simulation framework in Python. |
 | `scientific-stable-baselines3` | Production-ready reinforcement learning algorithms (PPO, SAC, DQN, TD3, DDPG, A2C) with scikit-learn-like API. |
-| `scientific-statistical-analysis` | Guided statistical analysis with test selection and reporting. |
+| `scientific-statistical-analysis` | Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-f... |
 | `scientific-statistical-power` | Sample-size and statistical power calculations for planning studies. |
 | `scientific-statsmodels` | Statistical models library for Python. |
 | `scientific-sympy` | Use when you need exact symbolic math in Python — algebra, calculus, equation solving, symbolic linear algebra, or code generation via lambdify/LaTeX. |
+| `scientific-tamarind` | Access a collection of open-source molecular design and structural biology tools on the Tamarind Bio platform, via its REST API or MCP server — no ... |
 | `scientific-tiledbvcf` | Efficient storage and retrieval of genomic variant data using TileDB. |
 | `scientific-timesfm-forecasting` | Zero-shot time series forecasting with Google's TimesFM foundation model. |
 | `scientific-torch-geometric` | PyTorch Geometric (PyG) for graph neural networks — node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous graph... |
@@ -158,7 +160,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-xlsx` | Create, edit, analyze, or convert Excel spreadsheets (.xlsx, .xlsm) where the workbook file is the primary deliverable. |
 | `scientific-zarr-python` | Chunked N-D arrays for cloud storage (Zarr-Python 3). |
 
-### tob (74 skills)
+### tob (75 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -211,6 +213,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-mutation-testing` | Configures mewt or muton mutation testing campaigns — scopes targets, tunes timeouts, and optimizes long-running runs. |
 | `tob-ossfuzz` | OSS-Fuzz provides free continuous fuzzing for open source projects. |
 | `tob-property-based-testing` | Provides guidance for property-based testing across multiple languages and smart contracts. |
+| `tob-rust-review` | Performs comprehensive Rust security review for safe/unsafe boundary issues, memory safety in unsafe blocks, concurrency hazards, panic-induced DoS... |
 | `tob-ruzzy` | Ruzzy is a coverage-guided Ruby fuzzer by Trail of Bits. |
 | `tob-sarif-parsing` | Parses and processes SARIF files from static analysis tools like CodeQL, Semgrep, or other scanners. |
 | `tob-seatbelt-sandboxer` | Generates minimal macOS Seatbelt sandbox configurations. |
@@ -299,6 +302,31 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-test-driven-development` | Drives development with tests. |
 | `addyosmani-using-agent-skills` | Discovers and invokes agent skills. |
 
+### expo (20 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `expo-add-app-clip` | Add an iOS App Clip target to an Expo app. |
+| `expo-building-native-ui` | Build beautiful, native-feeling Expo screens. |
+| `expo-eas-simulator` | Run and control a user's app on a remote iOS/Android simulator hosted on EAS cloud. |
+| `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
+| `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
+| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
+| `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
+| `expo-expo-deployment` | Deploy Expo apps to production with EAS — build and submit to the iOS App Store, Google Play Store, and TestFlight, configure eas.json build and su... |
+| `expo-expo-dev-client` | Build Expo app for development |
+| `expo-expo-examples` | Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ... |
+| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
+| `expo-expo-observe` | Use for anything related to EAS Observe — adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve... |
+| `expo-expo-router` | Navigation and routing for Expo Router. |
+| `expo-expo-skill-eval` | Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula... |
+| `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
+| `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Native app. |
+| `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
+| `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
+| `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
+| `expo-web-to-native` | Migrate an existing web React app to a native iOS/Android app with Expo. |
+
 ### anthropic (18 skills)
 
 | Skill | Description |
@@ -344,28 +372,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `aws-sns` | AWS SNS notification service for pub/sub messaging. |
 | `aws-sqs` | AWS SQS message queue service for decoupled architectures. |
 | `aws-step-functions` | AWS Step Functions workflow orchestration with state machines. |
-
-### expo (17 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `expo-add-app-clip` | Add an iOS App Clip target to an Expo app. |
-| `expo-building-native-ui` | Complete guide for building beautiful apps with Expo Router. |
-| `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
-| `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
-| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
-| `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
-| `expo-expo-deployment` | Deploy Expo apps to production with EAS — build and submit to the iOS App Store, Google Play Store, and TestFlight, configure eas.json build and su... |
-| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight |
-| `expo-expo-examples` | Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ... |
-| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
-| `expo-expo-observe` | Use for anything related to EAS Observe — adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve... |
-| `expo-expo-skill-eval` | Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula... |
-| `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
-| `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Native app. |
-| `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
-| `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
-| `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
 
 ### MoizIbnYousaf (17 skills)
 
@@ -421,8 +427,8 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `google-extract-static-html` | Extract self-contained static HTML from a built web application or React components by inlining CSS and images. |
 | `google-generate-design` | Generate new screens from text prompts or images, edit existing screens with prompts and design system tokens, and generate design variants using S... |
 | `google-manage-design-system` | Manage design systems in Stitch using MCP tools. |
-| `google-react-components` | Converts Stitch designs into modular Vite and React components using system-level networking and AST-based validation. |
-| `google-react-native` | Convert Stitch HTML designs to React Native components with StyleSheet |
+| `google-react-components` | Converts Stitch designs into modular Vite and React components, or syncs/updates existing React components to align with the latest Stitch designs,... |
+| `google-react-native` | Convert Stitch HTML designs to React Native components, or syncs/updates existing native components to align with the latest Stitch designs, using ... |
 | `google-remotion` | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays |
 | `google-shadcn-ui` | Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, an... |
 | `google-stitch-loop` | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern |
@@ -502,6 +508,15 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `JackyST0-git-commit` | Git commit message generator that creates conventional commit messages based on code changes. |
 | `JackyST0-unit-test-generator` | Automatically generate unit tests based on source code, supporting multiple languages and testing frameworks. |
 
+### marketing (4 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `marketing-ideas` | When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. |
+| `marketing-loops` | When the user wants to set up a recurring, self-running marketing workflow — a repeatable loop an AI agent runs on a cadence (weekly, daily, on a t... |
+| `marketing-plan` | When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. |
+| `marketing-psychology` | When the user wants to apply psychological principles, mental models, or behavioral science to marketing. |
+
 ### stripe (4 skills)
 
 | Skill | Description |
@@ -510,14 +525,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `stripe-stripe-directory` | Use when the user wants to find businesses, software, service providers, or partners for a specific industry, workflow, pain point, capability, or ... |
 | `stripe-stripe-projects` | Use when the user wants to provision infrastructure or third-party services using Stripe Projects. |
 | `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions and SDKs |
-
-### marketing (3 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `marketing-ideas` | When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. |
-| `marketing-plan` | When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. |
-| `marketing-psychology` | When the user wants to apply psychological principles, mental models, or behavioral science to marketing. |
 
 ### product (2 skills)
 
