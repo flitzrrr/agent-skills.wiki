@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-07-06 | **484 skills** across **63 sources**
+> Last updated: 2026-07-13 | **488 skills** across **63 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -287,13 +287,13 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-deprecation-and-migration` | Manages deprecation and migration. |
 | `addyosmani-documentation-and-adrs` | Records decisions and documentation. |
 | `addyosmani-doubt-driven-development` | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. |
-| `addyosmani-frontend-ui-engineering` | Builds production-quality UIs. |
+| `addyosmani-frontend-ui-engineering` | Builds production-quality, accessible, responsive user-facing UIs. |
 | `addyosmani-git-workflow-and-versioning` | Structures git workflow practices. |
 | `addyosmani-idea-refine` | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. |
 | `addyosmani-incremental-implementation` | Delivers changes incrementally. |
 | `addyosmani-interview-me` | Extracts what the user actually wants instead of what they think they should want. |
 | `addyosmani-observability-and-instrumentation` | Instruments code so production behavior is visible and diagnosable. |
-| `addyosmani-performance-optimization` | Optimizes application performance. |
+| `addyosmani-performance-optimization` | Optimizes application performance across frontend, backend, queries, and databases. |
 | `addyosmani-planning-and-task-breakdown` | Breaks work into ordered tasks. |
 | `addyosmani-security-and-hardening` | Hardens code against vulnerabilities. |
 | `addyosmani-shipping-and-launch` | Prepares production launches. |
@@ -306,26 +306,26 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `expo-add-app-clip` | Add an iOS App Clip target to an Expo app. |
-| `expo-building-native-ui` | Build beautiful, native-feeling Expo screens. |
-| `expo-eas-simulator` | Run and control a user's app on a remote iOS/Android simulator hosted on EAS cloud. |
-| `expo-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA u... |
-| `expo-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
-| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
-| `expo-expo-cicd-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
-| `expo-expo-deployment` | Deploy Expo apps to production with EAS — build and submit to the iOS App Store, Google Play Store, and TestFlight, configure eas.json build and su... |
-| `expo-expo-dev-client` | Build Expo app for development |
-| `expo-expo-examples` | Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ... |
-| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
-| `expo-expo-observe` | Use for anything related to EAS Observe — adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve... |
-| `expo-expo-router` | Navigation and routing for Expo Router. |
+| `expo-eas-app-stores` | EAS service (paid). |
+| `expo-eas-hosting` | EAS service (paid). |
+| `expo-eas-observe` | EAS service (paid). |
+| `expo-eas-simulator` | EAS service (paid). |
+| `expo-eas-update-insights` | EAS service (paid). |
+| `expo-eas-workflows` | EAS service (paid). |
+| `expo-expo-app-clip` | Framework (OSS). |
+| `expo-expo-brownfield` | Framework (OSS). |
+| `expo-expo-data-fetching` | Framework (OSS). |
+| `expo-expo-dev-client` | Framework (OSS). |
+| `expo-expo-dom` | Framework (OSS). |
+| `expo-expo-examples` | Framework (OSS). |
+| `expo-expo-module` | Framework (OSS). |
+| `expo-expo-native-ui` | Framework (OSS). |
+| `expo-expo-router` | Framework (OSS). |
 | `expo-expo-skill-eval` | Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula... |
-| `expo-expo-tailwind-setup` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
-| `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Native app. |
-| `expo-native-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
-| `expo-upgrading-expo` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
-| `expo-use-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
-| `expo-web-to-native` | Migrate an existing web React app to a native iOS/Android app with Expo. |
+| `expo-expo-tailwind-setup` | Framework (OSS). |
+| `expo-expo-ui` | Framework (OSS). |
+| `expo-expo-upgrade` | Framework (OSS). |
+| `expo-expo-web-to-native` | Framework (OSS). |
 
 ### anthropic (18 skills)
 
@@ -416,6 +416,27 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `hashicorp-terraform-test` | Comprehensive guide for writing and running Terraform tests. |
 | `hashicorp-windows-builder` | Build Windows images with Packer using WinRM communicator and PowerShell provisioners. |
 
+### opencode (16 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `opencode-archive-legacy-docs` | Normalize legacy repositories by moving scattered documentation into docs-legacy/ (git-aware) and generating a docs-legacy/summary.md before genera... |
+| `opencode-author-and-verify-implementation-plan` | Author and verify per-phase implementation plans by cross-checking the gated phase intent against the current source code and existing docs invento... |
+| `opencode-create-plan` | Create a structured plan (plan.md, phases/, todo.md) for a feature or change. |
+| `opencode-delegate-analysis` | Skill-driven exploration, targeted reading, web research, and deep-dive analysis for delegate agents. |
+| `opencode-execute-work-package` | Execute a significant implementation unit (phase or major slice) using a gated, stateful subagent loop (steps -> gate -> execute -> digest) without... |
+| `opencode-generate-docs` | Generate project documentation from an existing codebase. |
+| `opencode-generate-handover` | Generate a session handover document that captures progress, decisions, and context for seamless session continuity. |
+| `opencode-ops-orchestrator` | Interactive orchestrator for structured planning, documentation, and gated implementation using docs/ and plans/. |
+| `opencode-ops-orchestrator-direct` | Non-interactive orchestrator for structured planning and gated implementation. |
+| `opencode-resume-plan` | Bootstrap a new session to continue working on an existing plan. |
+| `opencode-review-fix` | Apply accepted related findings from an implementation or implementation-plan review by resuming the same reviewer task_id. |
+| `opencode-review-implementation` | Independent review of a completed implementation against its plan, acceptance criteria, and code quality standards. |
+| `opencode-review-implementation-plan` | Independent review of a phase implementation plan against its scope, codebase reality, and actionability. |
+| `opencode-review-plan` | Independent review of a plan against its requirements, scope, and completeness. |
+| `opencode-update-docs` | Update existing project documentation after code changes. |
+| `opencode-update-plan` | Update an existing plan's status, todo list, and phase progress. |
+
 ### google (14 skills)
 
 | Skill | Description |
@@ -435,25 +456,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `google-taste-design` | Semantic Design System Skill for Google Stitch. |
 | `google-upload-to-stitch` | Upload local assets (images, mockups, extracted HTML, design markdown) to a Stitch project. |
 
-### opencode (14 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `opencode-archive-legacy-docs` | Normalize legacy repositories by moving scattered documentation into docs-legacy/ (git-aware) and generating a docs-legacy/summary.md before genera... |
-| `opencode-author-and-verify-implementation-plan` | Author and verify per-phase implementation plans by cross-checking the gated phase intent against the current source code and existing docs invento... |
-| `opencode-create-plan` | Create a structured plan (plan.md, phases/, todo.md) for a feature or change. |
-| `opencode-execute-work-package` | Execute a significant implementation unit (phase or major slice) using a gated, stateful subagent loop (steps -> gate -> execute -> digest) without... |
-| `opencode-generate-docs` | Generate project documentation from an existing codebase. |
-| `opencode-generate-handover` | Generate a session handover document that captures progress, decisions, and context for seamless session continuity. |
-| `opencode-ops-orchestrator` | Interactive orchestrator for structured planning, documentation, and gated implementation using docs/ and plans/. |
-| `opencode-ops-orchestrator-direct` | Non-interactive orchestrator for structured planning and gated implementation. |
-| `opencode-resume-plan` | Bootstrap a new session to continue working on an existing plan. |
-| `opencode-review-implementation` | Independent review of a completed implementation against its plan, acceptance criteria, and code quality standards. |
-| `opencode-review-implementation-plan` | Independent review of a phase implementation plan against its scope, codebase reality, and actionability. |
-| `opencode-review-plan` | Independent review of a plan against its requirements, scope, and completeness. |
-| `opencode-update-docs` | Update existing project documentation after code changes. |
-| `opencode-update-plan` | Update an existing plan's status, todo list, and phase progress. |
-
 ### cloudflare (11 skills)
 
 | Skill | Description |
@@ -470,15 +472,16 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `cloudflare-workers-best-practices` | Reviews and authors Cloudflare Workers code against production best practices. |
 | `cloudflare-wrangler` | Cloudflare Workers CLI for deploying, developing, and managing Workers, KV, R2, D1, Vectorize, Hyperdrive, Workers AI, Containers, Queues, Workflow... |
 
-### callstack (9 skills)
+### callstack (10 skills)
 
 | Skill | Description |
 |-------|-------------|
+| `callstack-assess-react-native-migration` | Assesses whether and how an existing mobile product should migrate to React Native. |
 | `callstack-create-react-native-library` | Scaffolds React Native libraries with create-react-native-library for standalone libraries or local native modules and views. |
 | `callstack-github` | GitHub patterns using gh CLI for pull requests, stacked PRs, code review, branching strategies, and repository automation. |
 | `callstack-github-actions` | GitHub Actions workflow patterns for React Native iOS simulator and Android emulator cloud builds with downloadable artifacts. |
 | `callstack-react-native-best-practices` | Provides React Native performance optimization guidelines for FPS, TTI, bundle size, memory leaks, re-renders, and animations. |
-| `callstack-react-native-brownfield-migration` | Provides an incremental adoption strategy to migrate native iOS or Android apps to React Native or Expo using @callstack/react-native-brownfield fo... |
+| `callstack-react-native-brownfield-migration` | Implements an accepted incremental brownfield migration from native iOS or Android to React Native or Expo using @callstack/react-native-brownfield. |
 | `callstack-react-native-tv-best-practices` | Reviews React Native TV apps for focus/D-pad navigation, 10-foot UI layout, TV playback/DRM integration, low-memory TV performance, and TV accessib... |
 | `callstack-react-navigation` | Provides React Navigation UI patterns for stacks, tabs, drawers etc. |
 | `callstack-upgrading-react-native` | Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and... |
@@ -508,10 +511,11 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `JackyST0-git-commit` | Git commit message generator that creates conventional commit messages based on code changes. |
 | `JackyST0-unit-test-generator` | Automatically generate unit tests based on source code, supporting multiple languages and testing frameworks. |
 
-### marketing (4 skills)
+### marketing (5 skills)
 
 | Skill | Description |
 |-------|-------------|
+| `marketing-council` | When the user wants multiple expert perspectives on a marketing question — a simulated board of advisors staffed by legendary marketers (Seth Godin... |
 | `marketing-ideas` | When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. |
 | `marketing-loops` | When the user wants to set up a recurring, self-running marketing workflow — a repeatable loop an AI agent runs on a cadence (weekly, daily, on a t... |
 | `marketing-plan` | When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. |
