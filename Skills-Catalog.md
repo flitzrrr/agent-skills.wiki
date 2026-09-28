@@ -1,17 +1,19 @@
 # Skills Catalog
 
-> Last updated: 2026-07-13 | **488 skills** across **63 sources**
+> Last updated: 2026-09-28 | **542 skills** across **67 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
 ## Skills by Source
 
-### scientific (149 skills)
+### scientific (166 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `scientific-adaptyv` | How to use the Adaptyv Bio Foundry API and Python SDK for protein experiment design, submission, and results retrieval. |
 | `scientific-aeon` | This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, ... |
+| `scientific-alphagenome` | Look up precomputed AlphaGenome Atlas effects for any GRCh38 single-nucleotide variant (AVI score with Phred and 18 SHAP feature attributions, plus... |
+| `scientific-analytical-method-validation` | Plan, execute, and document validation, verification, and transfer of analytical procedures under the governing framework - ICH Q2(R2) and Q14, USP... |
 | `scientific-anndata` | Data structure for annotated matrices in single-cell analysis. |
 | `scientific-arbor` | Autonomously improve a real artifact (code, training recipe, agent harness, data pipeline, prompt) against an objective and an evaluator, using Hyp... |
 | `scientific-arboreto` | Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). |
@@ -26,120 +28,133 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-cellxgene-census` | Query the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data. |
 | `scientific-cirq` | Google quantum computing framework. |
 | `scientific-citation-management` | Comprehensive citation management for academic research. |
-| `scientific-clinical-decision-support` | Generate professional clinical decision support (CDS) documents for pharmaceutical and clinical research settings, including patient cohort analyse... |
-| `scientific-clinical-reports` | Write comprehensive clinical reports including case reports (CARE guidelines), diagnostic reports (radiology/pathology/lab), clinical trial reports... |
+| `scientific-clinical-decision-support` | Prepare and validate research-only clinical decision-support evaluation, evidence-profile, cohort, survival, biomarker/model, privacy, and governan... |
+| `scientific-clinical-reports` | Create safety-bounded draft structures and run local deterministic checks for clinical case, diagnostic, trial, safety, and aggregate research repo... |
 | `scientific-cobrapy` | Constraint-based metabolic modeling (COBRA). |
 | `scientific-consciousness-council` | Run a multi-perspective Mind Council deliberation on any question, decision, or creative challenge. |
 | `scientific-dask` | Distributed computing for larger-than-RAM pandas/NumPy workflows. |
 | `scientific-database-lookup` | Query documented public database APIs with explicit endpoints, filters, pagination, and provenance. |
+| `scientific-datalad` | Retrieve, version, and publish scientific datasets with DataLad and git-annex, and capture computational provenance with datalad run, rerun, and co... |
 | `scientific-datamol` | Pythonic wrapper around RDKit with simplified interface and sensible defaults. |
 | `scientific-deepchem` | Molecular ML with diverse featurizers and pre-built datasets. |
+| `scientific-deepspot-m` | Generate transcriptome-wide virtual spatial transcriptomics from H&E histology with DeepSpot-M. |
 | `scientific-deeptools` | NGS analysis toolkit. |
 | `scientific-depmap` | Query the Cancer Dependency Map (DepMap) for cancer cell line gene dependency scores (CRISPR Chronos), drug sensitivity data, and gene effect profi... |
 | `scientific-dhdna-profiler` | Extract cognitive patterns and thinking fingerprints from any text. |
 | `scientific-diffdock` | DiffDock and DiffDock-L molecular docking. |
-| `scientific-dnanexus-integration` | DNAnexus cloud genomics platform. |
-| `scientific-docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). |
+| `scientific-dnanexus-integration` | Build and operate reproducible genomics workloads on DNAnexus with the dx CLI, dxpy, apps/applets, native workflows, dxCompiler, and Nextflow. |
+| `scientific-docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). |
 | `scientific-esm` | Use when working directly with the `esm` Python SDK, ESM3 or ESMC model IDs, Forge/Biohub inference clients, or ESMFold2 folding workflows. |
-| `scientific-etetoolkit` | Phylogenetic tree toolkit (ETE). |
+| `scientific-etetoolkit` | Analyze, manipulate, compare, annotate, and visualize phylogenetic or other hierarchical trees with ETE 4. |
 | `scientific-exa-search` | Web toolkit powered by Exa, tuned for scientific and technical content. |
-| `scientific-experimental-design` | Design experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so the re... |
-| `scientific-exploratory-data-analysis` | Perform comprehensive exploratory data analysis on scientific data files across 200+ file formats. |
-| `scientific-flowio` | Parse FCS (Flow Cytometry Standard) files v2.0-3.1. |
-| `scientific-fluidsim` | Framework for computational fluid dynamics simulations using Python. |
-| `scientific-generate-image` | Generate or edit images using AI models (FLUX, Nano Banana 2). |
-| `scientific-geniml` | This skill should be used when working with genomic interval data (BED files) for machine learning tasks. |
+| `scientific-experimental-design` | Design experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so result... |
+| `scientific-exploratory-data-analysis` | Perform bounded, local exploratory analysis of explicitly supported scientific files. |
+| `scientific-flowio` | Read, inspect, and write Flow Cytometry Standard (FCS) 2.0, 3.0, and 3.1 files with FlowIO. |
+| `scientific-fluidsim` | Plan, configure, inspect, restart, and analyze bounded FluidSim computational-fluid-dynamics simulations with explicit numerical-validity and HPC s... |
+| `scientific-folklore-variant-evidence` | Retrieve ClinGen gene-disease validity assertions for a public gene or disease, and review source-linked public evidence and literature for one sup... |
+| `scientific-generate-image` | Generate or edit images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow). |
+| `scientific-geniml` | Use Geniml for audited local genomic-interval workflows: validate BED and universe contracts, plan Region2Vec or scEmbed runs, inspect model/tokeni... |
+| `scientific-genomic-coordinates` | Convert genomic intervals between coordinate conventions, normalise and compare variant representations, and detect assembly or contig-naming misma... |
+| `scientific-genomic-intelligence` | Predict regulatory features, gene structure, and expression directly from DNA sequence using Genomic Intelligence's hosted transformer DNA language... |
 | `scientific-geomaster` | Comprehensive geospatial science skill covering remote sensing, GIS, spatial analysis, machine learning for earth observation, and 30+ scientific d... |
-| `scientific-geopandas` | Python library for working with geospatial vector data including shapefiles, GeoJSON, and GeoPackage files. |
-| `scientific-get-available-resources` | This skill should be used at the start of any computationally intensive scientific task to detect and report available system resources (CPU cores,... |
+| `scientific-geopandas` | Guidance and local audit tools for Python workflows that directly use GeoPandas GeoSeries, GeoDataFrame, spatial operations, or vector-data I/O. |
+| `scientific-get-available-resources` | Detect host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning or... |
 | `scientific-gget` | Fast CLI/Python queries to 20+ bioinformatics databases. |
 | `scientific-ginkgo-cloud-lab` | Submit and manage protocols on Ginkgo Bioworks Cloud Lab (cloud.ginkgo.bio), a web-based interface for autonomous lab execution on Reconfigurable A... |
 | `scientific-glycoengineering` | Analyze and engineer protein glycosylation. |
-| `scientific-gtars` | High-performance toolkit for genomic interval analysis in Rust with Python bindings. |
+| `scientific-gtars` | Use Gtars for local genomic interval models and set algebra, overlaps and counts, consensus and coverage, tokenization, fragment processing, and re... |
 | `scientific-histolab` | Lightweight WSI tile extraction and preprocessing. |
 | `scientific-hugging-science` | Use when the user is doing AI/ML work in a scientific domain such as biology, chemistry, physics, astronomy, climate, genomics, materials, medicine... |
-| `scientific-hypogenic` | Automated LLM-driven hypothesis generation and testing on tabular datasets. |
-| `scientific-hypothesis-generation` | Structured hypothesis formulation from observations. |
-| `scientific-imaging-data-commons` | Query and download public cancer imaging data from NCI Imaging Data Commons using idc-index. |
+| `scientific-hypogenic` | Plans and audits use of ChicagoHAI HypoGeniC/HypoRefine for LLM-assisted hypothesis generation from labeled text datasets. |
+| `scientific-hypothesis-generation` | Formulate evidence-bounded scientific questions, candidate hypotheses, rival explanations, causal or associational claims, discriminating predictio... |
+| `scientific-imaging-data-commons` | Query and download public cancer imaging data from NCI Imaging Data Commons. |
 | `scientific-infographics` | Create professional infographics using Nano Banana Pro AI with smart iterative refinement. |
-| `scientific-iso-13485-certification` | Comprehensive toolkit for preparing ISO 13485 certification documentation for medical device Quality Management Systems. |
-| `scientific-labarchive-integration` | Electronic lab notebook API integration. |
+| `scientific-iso-standards-readiness` | Prepares and structurally reviews readiness evidence for ISO management-system and laboratory-competence standards - ISO 13485 medical device QMS, ... |
+| `scientific-lab-hardware-cad` | Design custom laboratory hardware as parametric build123d models and export fabrication-ready STEP, STL, and DXF files - microfluidic chips and mol... |
+| `scientific-labarchive-integration` | Securely integrate with the official LabArchives ELN REST-like API and Inventory API v1. |
 | `scientific-lamindb` | Use when working with LaminDB, the open-source lineage-native lakehouse for biological datasets and models. |
-| `scientific-latchbio-integration` | Latch platform for bioinformatics workflows. |
+| `scientific-latchbio-integration` | Build, register, debug, and operate bioinformatics workflows on Latch using the Python SDK, CLI, Latch Data and Registry, Nextflow, Snakemake, prog... |
 | `scientific-latex-posters` | Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. |
-| `scientific-liteparse` | Local document and PDF parsing with spatial text and bounding boxes. |
+| `scientific-liteparse` | Local document and PDF parsing that returns spatial text with bounding boxes. |
 | `scientific-literature-review` | Conduct comprehensive, systematic literature reviews using multiple academic databases (PubMed, arXiv, bioRxiv, Semantic Scholar, etc.). |
 | `scientific-markdown-mermaid-writing` | Comprehensive markdown and Mermaid diagram writing skill. |
-| `scientific-market-research-reports` | Generate comprehensive market research reports (50+ pages) in the style of top consulting firms (McKinsey, BCG, Gartner). |
-| `scientific-markitdown` | Convert files and office documents to Markdown. |
-| `scientific-matchms` | Spectral similarity and compound identification for metabolomics. |
-| `scientific-matlab` | MATLAB and GNU Octave numerical computing for matrix operations, data analysis, visualization, and scientific computing. |
+| `scientific-market-research-reports` | Build evidence-traceable market research reports and assumption-driven market sizing or forecast scenarios. |
+| `scientific-markitdown` | Convert heterogeneous documents and selected URIs to Markdown with Microsoft MarkItDown for text analysis, search, and LLM/RAG ingestion. |
+| `scientific-matchms` | Process, clean, compare, and search tandem mass spectra with matchms. |
+| `scientific-matlab` | Build, review, migrate, and safely plan MATLAB or GNU Octave numerical workflows, including arrays, tabular/time data, tests, projects, graphics, M... |
 | `scientific-matplotlib` | Low-level plotting library for full customization. |
 | `scientific-medchem` | Medicinal chemistry filters for compound triage. |
 | `scientific-modal` | Modal is a serverless cloud platform for running Python on demand, including on-demand GPUs. |
 | `scientific-molecular-dynamics` | Run and analyze molecular dynamics simulations with OpenMM and MDAnalysis. |
 | `scientific-molfeat` | Molecular featurization for ML (100+ featurizers). |
+| `scientific-ncats-arax` | Queries the NCATS Translator ARAX production API for bounded, typed, provenance-rich one-hop and endpoint-pinned two-hop biomedical knowledge-graph... |
 | `scientific-networkx` | Create, analyze, and visualize complex networks and graphs in Python with NetworkX. |
-| `scientific-neurokit2` | Comprehensive biosignal processing toolkit for analyzing physiological data including ECG, EEG, EDA, RSP, PPG, EMG, and EOG signals. |
+| `scientific-neurokit2` | Use NeuroKit2 to build or audit reproducible research workflows for physiological time-series preprocessing, event/interval analysis, multimodal al... |
 | `scientific-neuropixels-analysis` | Analyze Neuropixels extracellular recordings end-to-end with SpikeInterface. |
 | `scientific-nextflow` | Build, run, and debug Nextflow data pipelines and nf-core workflows end to end. |
-| `scientific-omero-integration` | Microscopy data management platform. |
+| `scientific-omero-integration` | Securely inspect and automate microscopy data workflows against OMERO.server with omero-py, BlitzGateway, OMERO CLI, tables, annotations, ROIs, ren... |
 | `scientific-onekgpd` | Query the 1000 Genomes Project dataset (3,202 whole-genome-sequenced individuals, GRCh38) at the level of individual participants. |
+| `scientific-ontology-term-resolution` | Resolve free-text scientific labels to ontology term IDs and validate existing CURIEs against the EBI Ontology Lookup Service (OLS4). |
 | `scientific-open-notebook` | Self-hosted, open-source alternative to Google NotebookLM for AI-powered research and document analysis. |
-| `scientific-opentrons-integration` | Official Opentrons Protocol API for OT-2 and Flex robots. |
-| `scientific-optimize-for-gpu` | GPU-accelerate Python code using CuPy, Numba CUDA, Warp, cuDF, cuML, cuGraph, KvikIO, cuCIM, cuxfilter, cuVS, cuSpatial, and RAFT. |
+| `scientific-openpiv` | Particle Image Velocimetry (PIV) analysis with OpenPIV. |
+| `scientific-opentrons-integration` | Author, review, migrate, simulate, and troubleshoot official Opentrons Python Protocol API v2 protocols for Flex and OT-2 robots. |
+| `scientific-optimize-for-gpu` | GPU-accelerates scientific Python on NVIDIA hardware and verifies that the result is correct and faster. |
 | `scientific-pacsomatic` | Operator toolkit for nf-core/pacsomatic matched tumor-normal workflows from BAM inputs. |
-| `scientific-paper-lookup` | Search 10 academic literature APIs for papers, preprints, citations, and open-access full text, and return results with reproducible provenance. |
+| `scientific-paper-lookup` | Search 18 scholarly APIs for papers, preprints, citations, open-access full text, repository records, and journal OA status, and return results wit... |
+| `scientific-paperclip` | Search and read full-text biomedical papers, FDA/PMDA/EMA regulatory documents, clinical trial registries, and UniProt/PDB/ChEMBL entries with the ... |
 | `scientific-paperzilla` | Chat with your agent about projects, recommendations, and canonical papers in Paperzilla. |
-| `scientific-parallel-web` | All-in-one web toolkit powered by parallel-cli, with a strong emphasis on academic and scientific sources. |
-| `scientific-pathml` | Full-featured computational pathology toolkit. |
+| `scientific-parallel-web` | Use Parallel CLI for web search, URL extraction, deep research, structured data enrichment, entity discovery, and recurring web monitoring. |
+| `scientific-pathml` | Use PathML for local, research-only computational pathology workflows: load and tile slides, build preprocessing and QC pipelines, manage h5path da... |
+| `scientific-pathogen-variant-surveillance` | Query live pathogen genomic surveillance data through the GenSpectrum LAPIS API to find which viral lineages are circulating now, how fast they are... |
 | `scientific-pathway-enrichment` | Run pathway and gene-set enrichment analysis on gene lists or ranked gene data, then interpret the results. |
 | `scientific-pdf` | Use this skill whenever the user wants to do anything with PDF files. |
-| `scientific-peer-review` | Structured manuscript/grant review with checklist-based evaluation. |
+| `scientific-peer-review` | Prepare evidence-bounded, constructive peer-review drafts and structured manuscript assessments. |
 | `scientific-pennylane` | Hardware-agnostic quantum ML framework with automatic differentiation. |
 | `scientific-phylogenetics` | Build and analyze phylogenetic trees using MAFFT (multiple alignment), IQ-TREE 2 (maximum likelihood), and FastTree (fast NJ/ML). |
 | `scientific-pi-agent` | Build with and use Pi, the minimal terminal coding harness. |
+| `scientific-pkpd-modeling` | Pharmacokinetic and pharmacodynamic modelling and simulation - non-compartmental analysis, compartmental and population PK, PK/PD and exposure-resp... |
 | `scientific-polars` | High-performance DataFrame library for Python ETL, analytics, and pandas migration. |
 | `scientific-polars-bio` | High-performance genomic interval operations and bioinformatics file I/O on Polars DataFrames. |
-| `scientific-pptx` | Use this skill any time a .pptx file is involved in any way — as input, output, or both. |
-| `scientific-pptx-posters` | Create research posters using HTML/CSS that can be exported to PDF or PPTX. |
+| `scientific-pptx` | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. |
+| `scientific-pptx-posters` | Create and audit editable scientific posters in macro-free PowerPoint (.pptx) from author-approved local content and assets. |
 | `scientific-primekg` | Query the Precision Medicine Knowledge Graph (PrimeKG) for multiscale biological data including genes, drugs, diseases, phenotypes, and more. |
-| `scientific-protocolsio-integration` | Integration with protocols.io API for managing scientific protocols. |
-| `scientific-pufferlib` | High-performance reinforcement learning framework optimized for speed and scale. |
+| `scientific-protocolsio-integration` | Read, validate, and safely export protocols.io data with current official REST/MCP contracts, or create non-executing mutation plans. |
+| `scientific-pufferlib` | Version-aware guidance for PufferLib reinforcement-learning environments, vectorization, policies, PuffeRL training, evaluation, and safe checkpoin... |
 | `scientific-pydeseq2` | Differential gene expression analysis for bulk RNA-seq with PyDESeq2, including formulaic designs, Wald tests, FDR correction, LFC shrinkage, and r... |
-| `scientific-pydicom` | Python library for working with DICOM (Digital Imaging and Communications in Medicine) files. |
+| `scientific-pydicom` | Use pydicom to read, inspect, write, transform, and safely preflight local DICOM datasets and pixel data. |
 | `scientific-pyhealth` | Build clinical/healthcare deep-learning pipelines with PyHealth — loading EHR/signal/imaging datasets (MIMIC-III/IV, eICU, OMOP, SleepEDF, ChestXra... |
-| `scientific-pylabrobot` | Vendor-agnostic lab automation framework. |
-| `scientific-pymatgen` | Materials science toolkit. |
+| `scientific-pylabrobot` | Develop and review PyLabRobot lab-automation resources, liquid-handling plans, offline simulations, and supported-device integrations. |
+| `scientific-pymatgen` | Analyze, validate, convert, and transform materials structures and computed materials data with current pymatgen APIs, including local phase diagra... |
 | `scientific-pymc` | Bayesian modeling with PyMC. |
 | `scientific-pymoo` | Multi-objective optimization framework. |
 | `scientific-pyopenms` | Complete mass spectrometry analysis platform. |
-| `scientific-pysam` | Genomic file toolkit. |
-| `scientific-pytdc` | Therapeutics Data Commons. |
+| `scientific-pysam` | Python/HTSlib workflows for genomic files. |
+| `scientific-pytdc` | Use Therapeutics Data Commons through the PyTDC Python package for registry discovery, approved dataset access, task-aware splits, evaluator metric... |
 | `scientific-pytorch-lightning` | Deep learning framework (PyTorch Lightning / lightning package). |
 | `scientific-pyzotero` | Interact with Zotero reference management libraries using the pyzotero Python client. |
-| `scientific-qiskit` | IBM quantum computing framework. |
-| `scientific-qutip` | Quantum physics simulation library for open quantum systems. |
+| `scientific-qiskit` | Build, simulate, transpile, and execute quantum circuits with Qiskit and IBM Quantum Runtime. |
+| `scientific-qutip` | Simulate and audit closed and open quantum-system models with QuTiP 5, including deterministic, trajectory, steady-state, spectral, and phase-space... |
 | `scientific-rdkit` | Cheminformatics toolkit for fine-grained molecular control. |
+| `scientific-relsa-severity-assessment` | Multivariate severity assessment and humane endpoint prediction for laboratory animal studies using the RELSA (RELative Severity Assessment) score ... |
 | `scientific-research-grants` | Write competitive research proposals for NSF, NIH, DOE, DARPA, and Taiwan NSTC. |
-| `scientific-research-lookup` | 'Look up current research and scientific information across three backends: fast web search via parallel-cli (default), the Parallel Chat API for d... |
+| `scientific-research-lookup` | Compile current scholarly evidence for a scientific manuscript or research brief. |
 | `scientific-rowan` | Rowan is a cloud-native molecular modeling and medicinal-chemistry workflow platform with a Python API. |
 | `scientific-scanpy` | Standard single-cell RNA-seq analysis pipeline. |
-| `scientific-scholar-evaluation` | Systematically evaluate scholarly work using the ScholarEval framework, providing structured assessment across research quality dimensions includin... |
-| `scientific-scientific-brainstorming` | Creative research ideation and exploration. |
+| `scientific-scholar-evaluation` | Provide qualitative-first, evidence-traceable developmental review of scholarly works and audit low-stakes research-assessment rubrics with optiona... |
+| `scientific-scientific-brainstorming` | Facilitates evidence-aware scientific ideation with independent generation, structured discussion, explicit assumptions, transparent evaluation, ad... |
 | `scientific-scientific-critical-thinking` | Evaluate scientific claims and evidence quality. |
 | `scientific-scientific-schematics` | Create publication-quality scientific diagrams using Nano Banana 2 AI with smart iterative refinement. |
 | `scientific-scientific-slides` | Build slide decks and presentations for research talks. |
-| `scientific-scientific-visualization` | Meta-skill for publication-ready figures. |
-| `scientific-scientific-writing` | Core skill for the deep research and writing tool. |
+| `scientific-scientific-visualization` | Create and audit truthful, accessible, publication-ready scientific figures with Matplotlib, Seaborn, or Plotly. |
+| `scientific-scientific-writing` | Draft, revise, and audit scientific manuscripts or reports with explicit evidence provenance, reporting-guideline coverage, authorship accountabili... |
 | `scientific-scikit-bio` | Biological data toolkit. |
 | `scientific-scikit-learn` | Machine learning in Python with scikit-learn. |
-| `scientific-scikit-survival` | Comprehensive toolkit for survival analysis and time-to-event modeling in Python using scikit-survival. |
+| `scientific-scikit-survival` | Build, evaluate, and audit right-censored or competing-risk survival workflows with scikit-survival, including leakage-safe preprocessing, model se... |
 | `scientific-scvelo` | RNA velocity analysis with scVelo. |
 | `scientific-scvi-tools` | Deep generative models for single-cell omics. |
 | `scientific-seaborn` | Statistical visualization with pandas integration. |
-| `scientific-shap` | Model interpretability and explainability using SHAP (SHapley Additive exPlanations). |
-| `scientific-simpy` | Process-based discrete-event simulation framework in Python. |
+| `scientific-shap` | Explain and audit machine-learning predictions with SHAP. |
+| `scientific-simpy` | Build, inspect, test, and analyze bounded process-based discrete-event simulations with SimPy, including events, resources, interrupts, monitoring,... |
 | `scientific-stable-baselines3` | Production-ready reinforcement learning algorithms (PPO, SAC, DQN, TD3, DDPG, A2C) with scikit-learn-like API. |
 | `scientific-statistical-analysis` | Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-f... |
 | `scientific-statistical-power` | Sample-size and statistical power calculations for planning studies. |
@@ -149,98 +164,108 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-tiledbvcf` | Efficient storage and retrieval of genomic variant data using TileDB. |
 | `scientific-timesfm-forecasting` | Zero-shot time series forecasting with Google's TimesFM foundation model. |
 | `scientific-torch-geometric` | PyTorch Geometric (PyG) for graph neural networks — node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous graph... |
-| `scientific-torchdrug` | PyTorch-native graph neural networks for molecules and proteins. |
+| `scientific-torchdrug` | Build and troubleshoot TorchDrug 0.2.1 workflows for molecular graphs, property prediction, self-supervised pretraining, molecule generation, retro... |
 | `scientific-transformers` | Hugging Face Transformers for loading Hub models, running pipeline inference, text generation, and Trainer fine-tuning on NLP, vision, audio, and m... |
-| `scientific-treatment-plans` | Generate concise (3-4 page), focused medical treatment plans in LaTeX/PDF format for all clinical specialties. |
+| `scientific-treatment-plans` | Format and structurally validate local treatment-plan documentation after clinical decisions have already been supplied and verified by authorized ... |
 | `scientific-umap-learn` | Use UMAP-learn for nonlinear dimensionality reduction, 2D/3D embeddings, clustering preprocessing, supervised or semi-supervised UMAP, DensMAP, Ali... |
+| `scientific-uncertainty-and-units` | Track physical units and propagate measurement uncertainty in scientific calculations using pint and uncertainties. |
 | `scientific-usfiscaldata` | Query the U.S. |
 | `scientific-vaex` | Use this skill for processing and analyzing large tabular datasets (billions of rows) that exceed available RAM. |
-| `scientific-venue-templates` | Access comprehensive LaTeX templates, formatting requirements, and submission guidelines for major scientific publication venues (Nature, Science, ... |
+| `scientific-venue-templates` | Prepare journal manuscripts, conference papers, research posters, and grant documents using venue-specific formatting guidance and bundled LaTeX sc... |
+| `scientific-waypoint-bio` | Use when working with Outpost Bio's open microbiome foundation models - the Waypoint checkpoints (Waypoint-6m, Waypoint-45m, Waypoint-170m), the At... |
 | `scientific-what-if-oracle` | Run structured What-If scenario analysis with 4–6 branch possibility exploration (best, likely, worst, wild card, contrarian, second-order). |
-| `scientific-xlsx` | Create, edit, analyze, or convert Excel spreadsheets (.xlsx, .xlsm) where the workbook file is the primary deliverable. |
+| `scientific-xlsx` | Create, edit, analyze, or convert Excel spreadsheets (.xlsx, .xlsm, .xltx) where the workbook file is the primary deliverable. |
 | `scientific-zarr-python` | Chunked N-D arrays for cloud storage (Zarr-Python 3). |
 
-### tob (75 skills)
+### tob (83 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `tob-address-sanitizer` | AddressSanitizer detects memory errors during fuzzing. |
-| `tob-aflpp` | AFL++ is a fork of AFL with better fuzzing performance and advanced features. |
+| `tob-address-sanitizer` | Builds and runs code under AddressSanitizer to catch buffer overflows, use-after-free, and other memory errors during fuzzing or tests. |
+| `tob-aflpp` | Sets up and runs AFL++ for multi-core fuzzing of C/C++ projects built with afl-clang-fast or afl-gcc-fast. |
 | `tob-agentic-actions-auditor` | Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and G... |
 | `tob-algorand-vulnerability-scanner` | Scans Algorand smart contracts for 11 common vulnerabilities including rekeying attacks, unchecked transaction fees, missing field validations, and... |
-| `tob-ask-questions-if-underspecified` | Clarify requirements before implementing. |
-| `tob-atheris` | Atheris is a coverage-guided Python fuzzer based on libFuzzer. |
-| `tob-audit-augmentation` | Augments Trailmark code graphs with external audit findings from SARIF static analysis results and weAudit annotation files. |
-| `tob-audit-context-building` | Enables ultra-granular, line-by-line code analysis to build deep architectural context before vulnerability or bug finding. |
+| `tob-atheris` | Sets up and runs Atheris, the coverage-guided Python fuzzer built on libFuzzer. |
+| `tob-audit-augmentation` | Augments Trailmark code graphs with external audit findings from SARIF static analysis results, weAudit annotation files, and version-gated Trailma... |
+| `tob-audit-context-building` | Understand a codebase before looking for bugs in it - what each function assumes, what it guarantees, and what it depends on elsewhere. |
 | `tob-audit-prep-assistant` | Prepares codebases for security review using Trail of Bits' checklist. |
 | `tob-burpsuite-project-parser` | Searches and explores Burp Suite project files (.burp) from the command line. |
 | `tob-c-review` | Performs comprehensive C/C++ security review for memory corruption, integer overflows, race conditions, and platform-specific vulnerabilities. |
 | `tob-cairo-vulnerability-scanner` | Scans Cairo/StarkNet smart contracts for 6 critical vulnerabilities including felt252 arithmetic overflow, L1-L2 messaging issues, address conversi... |
-| `tob-cargo-fuzz` | cargo-fuzz is the de facto fuzzing tool for Rust projects using Cargo. |
+| `tob-cargo-fuzz` | Sets up and runs cargo-fuzz, the standard fuzzing tool for Cargo-based Rust projects. |
 | `tob-chrome-mcp-troubleshooting` | Diagnose and fix Claude in Chrome MCP extension connectivity issues. |
+| `tob-code-improver` | Runs an autonomous review-and-fix improvement loop over any code target — a skill, plugin, module, or directory — using a reviewer the user names: ... |
 | `tob-code-maturity-assessor` | Systematic code maturity assessment using Trail of Bits' 9-category framework. |
 | `tob-codeql` | Scans a codebase for security vulnerabilities using CodeQL's interprocedural data flow and taint tracking analysis. |
 | `tob-constant-time-analysis` | Detects timing side-channel vulnerabilities in cryptographic code. |
-| `tob-constant-time-testing` | Constant-time testing detects timing side channels in cryptographic code. |
+| `tob-constant-time-testing` | Measures timing side channels in cryptographic implementations by running them, using dudect for statistical analysis and Timecop over Valgrind for... |
 | `tob-cosmos-vulnerability-scanner` | Scans Cosmos SDK blockchain modules and CosmWasm contracts for consensus-critical vulnerabilities — chain halts, fund loss, state divergence. |
-| `tob-coverage-analysis` | Coverage analysis measures code exercised during fuzzing. |
+| `tob-coverage-analysis` | Measures and interprets what a fuzzing campaign actually reaches, using llvm-cov, lcov, or a fuzzer's own coverage output. |
 | `tob-crypto-protocol-diagram` | Extracts protocol message flow from source code, RFCs, academic papers, pseudocode, informal prose, ProVerif (.pv), or Tamarin (.spthy) models and ... |
-| `tob-debug-buttercup` | Debugs the Buttercup CRS (Cyber Reasoning System) running on Kubernetes. |
-| `tob-designing-workflow-skills` | Guides the design and structuring of workflow-based Claude Code skills with multi-step phases, decision trees, subagent delegation, and progressive... |
 | `tob-devcontainer-setup` | Creates devcontainers with Claude Code, language-specific tooling (Python/Node/Rust/Go), and persistent volumes. |
 | `tob-diagramming-code` | Generates Mermaid diagrams from Trailmark code graphs. |
-| `tob-differential-review` | Performs security-focused differential review of code changes (PRs, commits, diffs). |
+| `tob-differential-review` | Performs security-focused differential review of code changes. |
 | `tob-dimensional-analysis` | Annotates codebases with dimensional analysis comments documenting units, dimensions, and decimal scaling. |
-| `tob-dwarf-expert` | Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard (v3-v5). |
+| `tob-dwarf-expert` | Analyzes DWARF debug information in compiled binaries. |
 | `tob-entry-point-analyzer` | Analyzes smart contract codebases to identify state-changing entry points for security auditing. |
 | `tob-firebase-apk-scanner` | Scans Android APKs for Firebase security misconfigurations including open databases, storage buckets, authentication issues, and exposed cloud func... |
 | `tob-fp-check` | Systematically verifies suspected security bugs to eliminate false positives, producing a TRUE POSITIVE or FALSE POSITIVE verdict with documented e... |
-| `tob-fuzzing-dictionary` | Fuzzing dictionaries guide fuzzers with domain-specific tokens. |
-| `tob-fuzzing-obstacles` | Techniques for patching code to overcome fuzzing obstacles. |
+| `tob-fuzzing-dictionary` | Builds and applies fuzzing dictionaries so a fuzzer can produce the keywords, magic bytes, and tokens a target expects. |
+| `tob-fuzzing-obstacles` | Patches past the barriers that stop a fuzzer making progress — checksum and hash verification, magic-value validation, time-based seeds, and other ... |
 | `tob-genotoxic` | Graph-informed mutation testing triage. |
 | `tob-gh-cli` | Intercepts GitHub URL fetches and redirects to the authenticated `gh` CLI. |
-| `tob-git-cleanup` | Safely analyzes and cleans up local git branches and worktrees by categorizing them as merged, squash-merged, superseded, or active work. |
+| `tob-github-triage` | Triages a repository's open GitHub issues and pull requests via the gh CLI. |
+| `tob-goal-prompt` | Drafts copy-paste-ready /goal commands for goal mode in Claude Code and Codex. |
 | `tob-graph-evolution` | Compares Trailmark code graphs at two source code snapshots (git commits, tags, or directories) to surface security-relevant structural changes. |
 | `tob-guidelines-advisor` | Smart contract development advisor based on Trail of Bits' best practices. |
-| `tob-harness-writing` | Techniques for writing effective fuzzing harnesses across languages. |
-| `tob-insecure-defaults` | Detects fail-open insecure defaults (hardcoded secrets, weak auth, permissive security) that allow apps to run insecurely in production. |
+| `tob-harness-writing` | Designs and improves fuzzing harnesses for C/C++ and Rust. |
 | `tob-interpreting-culture-index` | Interprets Culture Index (CI) surveys, behavioral profiles, and personality assessment data. |
 | `tob-let-fate-decide` | Draws the 12 Houses of the Zodiac Tarot spread to inject entropy into planning when prompts are vague, ambiguous, or casually delegated. |
-| `tob-libafl` | LibAFL is a modular fuzzing library for building custom fuzzers. |
-| `tob-libfuzzer` | Coverage-guided fuzzer built into LLVM for C/C++ projects. |
+| `tob-libafl` | Builds custom fuzzers with LibAFL, the modular Rust fuzzing library. |
+| `tob-libfuzzer` | Sets up and runs libFuzzer, the coverage-guided fuzzer built into LLVM, on C/C++ code that compiles with Clang. |
 | `tob-mermaid-to-proverif` | Translates Mermaid sequenceDiagrams describing cryptographic protocols into ProVerif formal verification models (.pv files). |
+| `tob-modern-cpp` | Guides C++ code toward modern idioms (C++20/23/26). |
 | `tob-modern-python` | Configures Python projects with modern tooling (uv, ruff, ty). |
-| `tob-mutation-testing` | Configures mewt or muton mutation testing campaigns — scopes targets, tunes timeouts, and optimizes long-running runs. |
-| `tob-ossfuzz` | OSS-Fuzz provides free continuous fuzzing for open source projects. |
-| `tob-property-based-testing` | Provides guidance for property-based testing across multiple languages and smart contracts. |
+| `tob-mutation-testing` | Configures mewt or muton campaigns, analyzes surviving mutants, and investigates bugs exposed by testing gaps. |
+| `tob-open-sourcing` | This skill should be used when the user asks to "open source this project", "prepare this repository for public release", "make this repo public", ... |
+| `tob-ossfuzz` | Enrolls a project in OSS-Fuzz, Google's free continuous fuzzing service for open source, and drives it locally. |
+| `tob-post-patch-validation` | Validates security patches with reproducible baseline-versus-patched evidence, including original exploits, root-cause variants, behavior preservat... |
+| `tob-pr-improver` | Runs an autonomous review-and-fix improvement loop over the current branch's changes until a PR review comes back clean, scoped mechanically to the... |
+| `tob-property-based-testing` | Writes, reviews, and debugs property-based tests — Hypothesis, fast-check, proptest, jqwik, rapid, and Echidna or Medusa for Solidity invariants. |
+| `tob-review-walkthrough` | Generates an interactive HTML walkthrough for reviewing code changes. |
 | `tob-rust-review` | Performs comprehensive Rust security review for safe/unsafe boundary issues, memory safety in unsafe blocks, concurrency hazards, panic-induced DoS... |
-| `tob-ruzzy` | Ruzzy is a coverage-guided Ruby fuzzer by Trail of Bits. |
+| `tob-ruzzy` | Sets up and runs Ruzzy, Trail of Bits' coverage-guided Ruby fuzzer and the only production-ready one for the language. |
 | `tob-sarif-parsing` | Parses and processes SARIF files from static analysis tools like CodeQL, Semgrep, or other scanners. |
-| `tob-seatbelt-sandboxer` | Generates minimal macOS Seatbelt sandbox configurations. |
-| `tob-second-opinion` | Runs external LLM code reviews (OpenAI Codex or Google Gemini CLI) on uncommitted changes, branch diffs, or specific commits. |
+| `tob-second-opinion` | Gets independent code reviews from Codex or Antigravity for uncommitted changes, branch diffs, and commits. |
 | `tob-secure-workflow-guide` | Guides through Trail of Bits' 5-step secure development workflow. |
-| `tob-semgrep` | Run Semgrep static analysis scan on a codebase using parallel subagents. |
+| `tob-semgrep` | Runs a Semgrep security scan over a codebase: detects languages, selects rulesets, presents the plan for explicit approval, then runs every approve... |
 | `tob-semgrep-rule-creator` | Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. |
 | `tob-semgrep-rule-variant-creator` | Creates language variants of existing Semgrep rules. |
 | `tob-sharp-edges` | Identifies error-prone APIs, dangerous configurations, and footgun designs that enable security mistakes. |
-| `tob-skill-improver` | Iteratively reviews and fixes Claude Code skill quality issues until they meet standards. |
+| `tob-skill-improver` | Runs an autonomous review-and-fix improvement loop over a Claude Code skill until a review comes back clean, with a cross-round findings ledger, es... |
+| `tob-slicing-code-context` | Selects bounded, graph-informed source slices with Trailmark and delegates focused code analysis or patch-proposal work to a smaller subagent. |
 | `tob-solana-vulnerability-scanner` | Scans Solana programs for 6 critical vulnerabilities including arbitrary CPI, improper PDA validation, missing signer/ownership checks, and sysvar ... |
-| `tob-spec-to-code-compliance` | Verifies code implements exactly what documentation specifies for blockchain audits. |
+| `tob-spec-to-code-compliance` | Check code against the documentation that specifies it - which requirements hold, which the code contradicts, which are absent, and what the code d... |
 | `tob-substrate-vulnerability-scanner` | Scans Substrate/Polkadot pallets for 7 critical vulnerabilities including arithmetic overflow, panic DoS, incorrect weights, and bad origin checks. |
-| `tob-supply-chain-risk-auditor` | Identifies dependencies at heightened risk of exploitation or takeover. |
-| `tob-testing-handbook-generator` | Meta-skill that analyzes the Trail of Bits Testing Handbook (appsec.guide) and generates Claude Code skills for security testing tools and techniques. |
+| `tob-supply-chain-risk-auditor` | Audits a project's dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned or ... |
+| `tob-testing-handbook-generator` | Generates Claude Code skills from the Trail of Bits Testing Handbook (appsec.guide), analyzing handbook pages and emitting SKILL.md files with the ... |
 | `tob-token-integration-analyzer` | Token integration and implementation analyzer based on Trail of Bits' token integration checklist. |
 | `tob-ton-vulnerability-scanner` | Scans TON (The Open Network) smart contracts for 3 critical vulnerabilities including integer-as-boolean misuse, fake Jetton contracts, and forward... |
-| `tob-trailmark` | Builds and queries multi-language source code graphs for security analysis. |
-| `tob-trailmark-structural` | Runs full Trailmark structural analysis on Trailmark 0.2.x by building a graph, running `preanalysis()`, and reporting hotspots, taint, blast radiu... |
+| `tob-trailmark` | Builds and queries multi-language source and binary code graphs for security analysis. |
+| `tob-trailmark-finding-triage` | Performs graph-assisted triage of a single security finding, SARIF result, weAudit annotation, suspicious function, or report excerpt using Trailma... |
+| `tob-trailmark-review-gate` | Runs a Trailmark structural review gate over a branch, pull request, fix commit, release diff, or git ref range to detect new entrypoints, new tain... |
+| `tob-trailmark-structural` | Runs full Trailmark structural analysis by building a graph, running `preanalysis()`, and reporting hotspots, taint, blast radius, privilege bounda... |
 | `tob-trailmark-summary` | Runs a Trailmark summary analysis on a codebase. |
-| `tob-variant-analysis` | Find similar vulnerabilities and bugs across codebases using pattern-based analysis. |
+| `tob-trailmark-variant-neighborhood` | Expands one confirmed or suspected vulnerability into a Trailmark graph neighborhood of variant candidates by finding sibling functions, shared cal... |
+| `tob-variant-analysis` | Hunts for the other instances of a bug already found — the variants of one root cause across a codebase. |
 | `tob-vector-forge` | Mutation-driven test vector generation. |
-| `tob-wycheproof` | Wycheproof provides test vectors for validating cryptographic implementations. |
+| `tob-vulnerability-triage-brocards` | This skill should be used when the user asks to "triage a vulnerability report", "assess a CVE", "evaluate a bug bounty submission", "decide if a f... |
+| `tob-writing-lean-proofs` | Writes and reviews structured Lean 4 proofs and designs Lean libraries following Mathlib conventions. |
+| `tob-wycheproof` | Validates cryptographic implementations against Project Wycheproof's test vectors, which encode known attacks and edge cases across AES, RSA, ECDSA... |
 | `tob-yara-rule-authoring` | Guides authoring of high-quality YARA-X detection rules for malware identification. |
 | `tob-zeroize-audit` | Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-level anal... |
 
-### sentry (28 skills)
+### sentry (27 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -250,7 +275,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-claude-settings-audit` | Analyze a repository to generate recommended Claude Code settings.json permissions. |
 | `sentry-code-review` | Perform code reviews following Sentry engineering practices. |
 | `sentry-code-simplifier` | Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. |
-| `sentry-commit` | ALWAYS use this skill when committing code changes — never commit directly without it. |
+| `sentry-commit` | Use for every request to commit changes or draft a commit message. |
 | `sentry-create-branch` | Create a git branch following Sentry naming conventions. |
 | `sentry-django-access-review` | 'Django access control and IDOR security review. |
 | `sentry-django-perf-review` | Django performance code review. |
@@ -261,10 +286,9 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-gha-security-review` | 'GitHub Actions security review for workflow exploitation vulnerabilities. |
 | `sentry-iterate-pr` | Iterate on a PR until actionable CI passes and high/medium review feedback is addressed. |
 | `sentry-pr-link-issue` | Append a GitHub issue link and its Linear ticket to the current PR's description. |
-| `sentry-pr-writer` | Create, refresh, and rewrite PR titles and descriptions following Sentry conventions. |
+| `sentry-pr-writer` | Create or refresh reviewer-facing PR titles and descriptions. |
 | `sentry-presentation-creator` | Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding. |
 | `sentry-prompt-optimizer` | Creates, optimizes, and iteratively refines agent prompts, system prompts, developer prompts, and reusable prompt templates. |
-| `sentry-replay-ux-research` | Analyze Sentry session replays to surface UX patterns, pain points, and user journeys for a given product area. |
 | `sentry-security-review` | Security code review for vulnerabilities. |
 | `sentry-skill-scanner` | Scan agent skills for security issues. |
 | `sentry-skill-writer` | Create, synthesize, and iteratively improve agent skills following the Agent Skills specification. |
@@ -273,7 +297,38 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-triage-frontend-issues` | Triage new issues in the Sentry `javascript` project by archiving non-actionable noise. |
 | `sentry-typing-exclusion-worker` | Python typing exclusion worker: remove assigned mypy exclusion modules in small scoped batches, fix typing issues, run validation, and produce a st... |
 
-### addyosmani (24 skills)
+### expo (26 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `expo-eas-app-stores` | EAS service (paid). |
+| `expo-eas-hosting` | EAS service (paid). |
+| `expo-eas-observe` | EAS service (paid). |
+| `expo-eas-simulator` | EAS service (paid). |
+| `expo-eas-update` | EAS service (paid). |
+| `expo-eas-update-insights` | EAS service (paid). |
+| `expo-eas-workflows` | EAS service (paid). |
+| `expo-expo-animation` | Framework (OSS). |
+| `expo-expo-app-clip` | Framework (OSS). |
+| `expo-expo-brownfield` | Framework (OSS). |
+| `expo-expo-data-fetching` | Framework (OSS). |
+| `expo-expo-design-system` | Framework (OSS). |
+| `expo-expo-dev-client` | Framework (OSS). |
+| `expo-expo-dom` | Framework (OSS). |
+| `expo-expo-examples` | Framework (OSS). |
+| `expo-expo-migrate-module` | Framework (OSS). |
+| `expo-expo-module` | Framework (OSS). |
+| `expo-expo-native-ui` | Framework (OSS). |
+| `expo-expo-overview` | Framework (OSS). |
+| `expo-expo-project-structure` | Framework (OSS). |
+| `expo-expo-router` | Framework (OSS). |
+| `expo-expo-skill-eval` | Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula... |
+| `expo-expo-skill-feedback` | 'Submit feedback on an Expo skill—or Expo itself—and control bundled anonymous usage telemetry (off by default / opt-in). |
+| `expo-expo-ui` | Framework (OSS). |
+| `expo-expo-upgrade` | Framework (OSS). |
+| `expo-expo-web-to-native` | Framework (OSS). |
+
+### addyosmani (25 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -282,6 +337,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-ci-cd-and-automation` | Automates CI/CD pipeline setup. |
 | `addyosmani-code-review-and-quality` | Conducts multi-axis code review. |
 | `addyosmani-code-simplification` | Simplifies code for clarity. |
+| `addyosmani-constraint-driven-development` | Establishes a project's quality bar as a written contract and stops agents quietly lowering it. |
 | `addyosmani-context-engineering` | Optimizes agent context setup. |
 | `addyosmani-debugging-and-error-recovery` | Guides systematic root-cause debugging. |
 | `addyosmani-deprecation-and-migration` | Manages deprecation and migration. |
@@ -290,7 +346,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-frontend-ui-engineering` | Builds production-quality, accessible, responsive user-facing UIs. |
 | `addyosmani-git-workflow-and-versioning` | Structures git workflow practices. |
 | `addyosmani-idea-refine` | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. |
-| `addyosmani-incremental-implementation` | Delivers changes incrementally. |
+| `addyosmani-incremental-implementation` | Delivers changes incrementally in thin, verifiable slices. |
 | `addyosmani-interview-me` | Extracts what the user actually wants instead of what they think they should want. |
 | `addyosmani-observability-and-instrumentation` | Instruments code so production behavior is visible and diagnosable. |
 | `addyosmani-performance-optimization` | Optimizes application performance across frontend, backend, queries, and databases. |
@@ -299,49 +355,26 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-shipping-and-launch` | Prepares production launches. |
 | `addyosmani-source-driven-development` | Grounds every implementation decision in official documentation. |
 | `addyosmani-spec-driven-development` | Creates specs before coding. |
-| `addyosmani-test-driven-development` | Drives development with tests. |
+| `addyosmani-test-driven-development` | Drives development with tests using the red-green-refactor loop. |
 | `addyosmani-using-agent-skills` | Discovers and invokes agent skills. |
 
-### expo (20 skills)
+### anthropic (20 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `expo-eas-app-stores` | EAS service (paid). |
-| `expo-eas-hosting` | EAS service (paid). |
-| `expo-eas-observe` | EAS service (paid). |
-| `expo-eas-simulator` | EAS service (paid). |
-| `expo-eas-update-insights` | EAS service (paid). |
-| `expo-eas-workflows` | EAS service (paid). |
-| `expo-expo-app-clip` | Framework (OSS). |
-| `expo-expo-brownfield` | Framework (OSS). |
-| `expo-expo-data-fetching` | Framework (OSS). |
-| `expo-expo-dev-client` | Framework (OSS). |
-| `expo-expo-dom` | Framework (OSS). |
-| `expo-expo-examples` | Framework (OSS). |
-| `expo-expo-module` | Framework (OSS). |
-| `expo-expo-native-ui` | Framework (OSS). |
-| `expo-expo-router` | Framework (OSS). |
-| `expo-expo-skill-eval` | Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula... |
-| `expo-expo-tailwind-setup` | Framework (OSS). |
-| `expo-expo-ui` | Framework (OSS). |
-| `expo-expo-upgrade` | Framework (OSS). |
-| `expo-expo-web-to-native` | Framework (OSS). |
-
-### anthropic (18 skills)
-
-| Skill | Description |
-|-------|-------------|
+| `anthropic-academy-guide` | Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tu... |
 | `anthropic-algorithmic-art` | Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. |
 | `anthropic-brand-guidelines` | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. |
 | `anthropic-canvas-design` | Create beautiful visual art in .png and .pdf documents using design philosophy. |
 | `anthropic-claude-api` | Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. |
+| `anthropic-discernment-nudge` | After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches,... |
 | `anthropic-doc-coauthoring` | Guide users through a structured workflow for co-authoring documentation. |
-| `anthropic-docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). |
+| `anthropic-docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). |
 | `anthropic-frontend-design` | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. |
 | `anthropic-internal-comms` | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. |
 | `anthropic-mcp-builder` | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. |
 | `anthropic-pdf` | Use this skill whenever the user wants to do anything with PDF files. |
-| `anthropic-pptx` | Use this skill any time a .pptx file is involved in any way — as input, output, or both. |
+| `anthropic-pptx` | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. |
 | `anthropic-skill-creator` | Create new skills, modify and improve existing skills, and measure skill performance. |
 | `anthropic-slack-gif-creator` | Knowledge and utilities for creating animated GIFs optimized for Slack. |
 | `anthropic-template` | Replace with description of the skill and when Claude should use it. |
@@ -349,6 +382,31 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `anthropic-web-artifacts-builder` | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn... |
 | `anthropic-webapp-testing` | Toolkit for interacting with and testing local web applications using Playwright. |
 | `anthropic-xlsx` | Use this skill any time a spreadsheet file is the primary input or output. |
+
+### hashicorp (20 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `hashicorp-aws-ami-builder` | Build Amazon Machine Images (AMIs) with Packer using the amazon-ebs builder. |
+| `hashicorp-azure-image-builder` | Build Azure managed images and Azure Compute Gallery images with Packer. |
+| `hashicorp-azure-verified-modules` | Azure Verified Modules (AVM) requirements and best practices for developing certified Azure Terraform modules. |
+| `hashicorp-new-terraform-provider` | Use this when scaffolding a new Terraform provider with the Plugin Framework: workspace layout, go module setup, provider server main.go, and a pro... |
+| `hashicorp-provider-actions` | Implement Terraform Provider actions using the Plugin Framework. |
+| `hashicorp-provider-configuration` | Implement Terraform provider configuration and authentication with the Plugin Framework: provider schema for credentials (Optional + Sensitive attr... |
+| `hashicorp-provider-docs` | Create, update, and review Terraform provider documentation for Terraform Registry using HashiCorp-recommended patterns, tfplugindocs templates, an... |
+| `hashicorp-provider-ephemeral-resources` | Implement Terraform provider ephemeral resources with the Plugin Framework: the Open/Renew/Close lifecycle, ephemeral schema design, registration v... |
+| `hashicorp-provider-framework-migration` | Migrate Terraform provider resources and data sources from Plugin SDKv2 to the Plugin Framework: muxing both plugins in one provider (terraform-plu... |
+| `hashicorp-provider-resources` | Implement Terraform Provider resources and data sources using the Plugin Framework: CRUD operations, schema design, plan modifiers and validators, ... |
+| `hashicorp-provider-test-patterns` | Terraform provider acceptance test patterns using terraform-plugin-testing with the Plugin Framework. |
+| `hashicorp-push-to-registry` | Push Packer build metadata to HCP Packer registry for tracking and managing image lifecycle. |
+| `hashicorp-refactor-module` | Transform monolithic Terraform configurations into reusable, maintainable modules following HashiCorp's module design principles and community best... |
+| `hashicorp-run-acceptance-tests` | Guide for running acceptance tests for a Terraform provider. |
+| `hashicorp-terraform-policy` | Write, test, or convert Terraform Policy files (.policy.hcl, .policytest.hcl, Sentinel→tfpolicy). |
+| `hashicorp-terraform-search-import` | Discover existing cloud resources using Terraform Search queries and bulk import them into Terraform management. |
+| `hashicorp-terraform-stacks` | Comprehensive guide for working with HashiCorp Terraform Stacks. |
+| `hashicorp-terraform-style-guide` | Generate Terraform HCL code following HashiCorp's official style conventions and best practices. |
+| `hashicorp-terraform-test` | Comprehensive guide for writing and running Terraform tests. |
+| `hashicorp-windows-builder` | Build Windows images with Packer using WinRM communicator and PowerShell provisioners. |
 
 ### aws (18 skills)
 
@@ -373,7 +431,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `aws-sqs` | AWS SQS message queue service for decoupled architectures. |
 | `aws-step-functions` | AWS Step Functions workflow orchestration with state machines. |
 
-### MoizIbnYousaf (17 skills)
+### MoizIbnYousaf (18 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -394,54 +452,35 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `MoizIbnYousaf-review-a-skill` | Use when evaluating whether a skill belongs in a library. |
 | `MoizIbnYousaf-share-a-library` | Use when a managed library is ready to publish to GitHub and hand to teammates as an install command. |
 | `MoizIbnYousaf-update-installed-skills` | Use when syncing or updating previously installed skills to their latest version. |
+| `MoizIbnYousaf-verification-agent` | Verify claims, quotations, citations and references against live primary sources, and produce a reproducible audit record instead of an assertion. |
 
-### hashicorp (16 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `hashicorp-aws-ami-builder` | Build Amazon Machine Images (AMIs) with Packer using the amazon-ebs builder. |
-| `hashicorp-azure-image-builder` | Build Azure managed images and Azure Compute Gallery images with Packer. |
-| `hashicorp-azure-verified-modules` | Azure Verified Modules (AVM) requirements and best practices for developing certified Azure Terraform modules. |
-| `hashicorp-new-terraform-provider` | Use this when scaffolding a new Terraform provider. |
-| `hashicorp-provider-actions` | Implement Terraform Provider actions using the Plugin Framework. |
-| `hashicorp-provider-docs` | Create, update, and review Terraform provider documentation for Terraform Registry using HashiCorp-recommended patterns, tfplugindocs templates, an... |
-| `hashicorp-provider-resources` | Implement Terraform Provider resources and data sources using the Plugin Framework. |
-| `hashicorp-provider-test-patterns` | Terraform provider acceptance test patterns using terraform-plugin-testing with the Plugin Framework. |
-| `hashicorp-push-to-registry` | Push Packer build metadata to HCP Packer registry for tracking and managing image lifecycle. |
-| `hashicorp-refactor-module` | Transform monolithic Terraform configurations into reusable, maintainable modules following HashiCorp's module design principles and community best... |
-| `hashicorp-run-acceptance-tests` | Guide for running acceptance tests for a Terraform provider. |
-| `hashicorp-terraform-search-import` | Discover existing cloud resources using Terraform Search queries and bulk import them into Terraform management. |
-| `hashicorp-terraform-stacks` | Comprehensive guide for working with HashiCorp Terraform Stacks. |
-| `hashicorp-terraform-style-guide` | Generate Terraform HCL code following HashiCorp's official style conventions and best practices. |
-| `hashicorp-terraform-test` | Comprehensive guide for writing and running Terraform tests. |
-| `hashicorp-windows-builder` | Build Windows images with Packer using WinRM communicator and PowerShell provisioners. |
-
-### opencode (16 skills)
+### opencode (17 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `opencode-archive-legacy-docs` | Normalize legacy repositories by moving scattered documentation into docs-legacy/ (git-aware) and generating a docs-legacy/summary.md before genera... |
 | `opencode-author-and-verify-implementation-plan` | Author and verify per-phase implementation plans by cross-checking the gated phase intent against the current source code and existing docs invento... |
-| `opencode-create-plan` | Create a structured plan (plan.md, phases/, todo.md) for a feature or change. |
+| `opencode-browser-walkthrough` | Run Playwright-MCP browser acceptance, agent-observed walkthroughs, or user-attended walkthroughs through the role routing appropriate to each mode... |
+| `opencode-create-plan` | Create a persistent structured plan (plan.md, phases/, todo.md) when work needs multi-phase or multi-session coordination, durable tracking, or an ... |
 | `opencode-delegate-analysis` | Skill-driven exploration, targeted reading, web research, and deep-dive analysis for delegate agents. |
-| `opencode-execute-work-package` | Execute a significant implementation unit (phase or major slice) using a gated, stateful subagent loop (steps -> gate -> execute -> digest) without... |
+| `opencode-execute-work-package` | Execute a bounded implementation unit from authoritative plan references or an inline gated brief using a stateful subagent loop (steps -> gate -> ... |
 | `opencode-generate-docs` | Generate project documentation from an existing codebase. |
 | `opencode-generate-handover` | Generate a session handover document that captures progress, decisions, and context for seamless session continuity. |
-| `opencode-ops-orchestrator` | Interactive orchestrator for structured planning, documentation, and gated implementation using docs/ and plans/. |
-| `opencode-ops-orchestrator-direct` | Non-interactive orchestrator for structured planning and gated implementation. |
+| `opencode-ops-orchestrator` | Orchestrator for structured planning, documentation, and gated implementation using docs/ and plans/. |
+| `opencode-report-environment-issue` | Record environment, harness, or tooling issues that block or degrade agent work into an append-only, deduplicated log so the environment can be imp... |
 | `opencode-resume-plan` | Bootstrap a new session to continue working on an existing plan. |
-| `opencode-review-fix` | Apply accepted related findings from an implementation or implementation-plan review by resuming the same reviewer task_id. |
+| `opencode-review-fix` | Apply explicitly accepted, evidence-backed defect fixes in the eligible existing session that produced the review or diagnosis, preserving secured ... |
 | `opencode-review-implementation` | Independent review of a completed implementation against its plan, acceptance criteria, and code quality standards. |
-| `opencode-review-implementation-plan` | Independent review of a phase implementation plan against its scope, codebase reality, and actionability. |
+| `opencode-review-implementation-plan` | Independent single-phase or batch review of implementation plans against scope, codebase reality, actionability, and cross-phase consistency. |
 | `opencode-review-plan` | Independent review of a plan against its requirements, scope, and completeness. |
 | `opencode-update-docs` | Update existing project documentation after code changes. |
 | `opencode-update-plan` | Update an existing plan's status, todo list, and phase progress. |
 
-### google (14 skills)
+### google (16 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `google-code-to-design` | Convert frontend code (Vite, React, etc.) to a Stitch Design by chaining static HTML extraction, design system extraction, and file upload. |
+| `google-code-to-design` | Convert frontend code (Vite, React, Angular, Vue, etc.) to a Stitch Design by chaining static HTML extraction, design system extraction, and file u... |
 | `google-design-md` | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files |
 | `google-enhance-prompt` | Transforms vague UI ideas into polished, Stitch-optimized prompts. |
 | `google-extract-design-md` | Extract a comprehensive design system (DESIGN.md) directly from frontend source code — React, Vue, Svelte, Angular, plain HTML/CSS, or any web fram... |
@@ -450,27 +489,32 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `google-manage-design-system` | Manage design systems in Stitch using MCP tools. |
 | `google-react-components` | Converts Stitch designs into modular Vite and React components, or syncs/updates existing React components to align with the latest Stitch designs,... |
 | `google-react-native` | Convert Stitch HTML designs to React Native components, or syncs/updates existing native components to align with the latest Stitch designs, using ... |
+| `google-react-vite-dashboard` | Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DESIGN.md, and Web3-ready patterns (ethe... |
 | `google-remotion` | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays |
 | `google-shadcn-ui` | Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, an... |
+| `google-site-md` | Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the Stitch Build Loop |
 | `google-stitch-loop` | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern |
 | `google-taste-design` | Semantic Design System Skill for Google Stitch. |
 | `google-upload-to-stitch` | Upload local assets (images, mockups, extracted HTML, design markdown) to a Stitch project. |
 
-### cloudflare (11 skills)
+### cloudflare (14 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `cloudflare-agents-sdk` | Build AI agents on Cloudflare Workers using the Agents SDK. |
-| `cloudflare-cloudflare` | Comprehensive Cloudflare platform skill covering Workers, Pages, storage (KV, D1, R2), AI (Workers AI, Vectorize, Agents SDK), feature flags (Flags... |
-| `cloudflare-cloudflare-email-service` | Send and receive transactional emails with Cloudflare Email Service (Email Sending + Email Routing). |
-| `cloudflare-cloudflare-one` | Guides Cloudflare One Zero Trust and SASE work across Access, Gateway, WARP, Tunnel, Cloudflare WAN, DLP, CASB, device posture, and identity. |
-| `cloudflare-cloudflare-one-migrations` | Plans migrations from Zscaler ZIA/ZPA, Palo Alto, legacy VPN, SWG, or SASE stacks to Cloudflare One. |
-| `cloudflare-durable-objects` | Create and review Cloudflare Durable Objects. |
-| `cloudflare-sandbox-sdk` | Build sandboxed applications for secure code execution. |
-| `cloudflare-turnstile-spin` | Set up Cloudflare Turnstile end-to-end in a project — scan the codebase, create the widget via the Cloudflare API, deploy the managed siteverify Wo... |
-| `cloudflare-web-perf` | Analyzes web performance using Chrome DevTools MCP. |
-| `cloudflare-workers-best-practices` | Reviews and authors Cloudflare Workers code against production best practices. |
-| `cloudflare-wrangler` | Cloudflare Workers CLI for deploying, developing, and managing Workers, KV, R2, D1, Vectorize, Hyperdrive, Workers AI, Containers, Queues, Workflow... |
+| `cloudflare-agents-sdk` | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
+| `cloudflare-cloudflare` | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. |
+| `cloudflare-cloudflare-email-service` | Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration. |
+| `cloudflare-cloudflare-one` | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. |
+| `cloudflare-cloudflare-one-migrations` | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. |
+| `cloudflare-durable-objects` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
+| `cloudflare-nextjs-on-cloudflare` | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. |
+| `cloudflare-sandbox-migrate-to-next` | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). |
+| `cloudflare-sandbox-next` | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). |
+| `cloudflare-sandbox-stable` | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. |
+| `cloudflare-turnstile-spin` | Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify. |
+| `cloudflare-web-perf` | Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. |
+| `cloudflare-workers-best-practices` | Cloudflare Workers best practices for production applications. |
+| `cloudflare-wrangler` | Run or troubleshoot Wrangler CLI commands and configure Worker projects for local development, Previews, deployment, and Cloudflare resource manage... |
 
 ### callstack (10 skills)
 
@@ -478,7 +522,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 |-------|-------------|
 | `callstack-assess-react-native-migration` | Assesses whether and how an existing mobile product should migrate to React Native. |
 | `callstack-create-react-native-library` | Scaffolds React Native libraries with create-react-native-library for standalone libraries or local native modules and views. |
-| `callstack-github` | GitHub patterns using gh CLI for pull requests, stacked PRs, code review, branching strategies, and repository automation. |
 | `callstack-github-actions` | GitHub Actions workflow patterns for React Native iOS simulator and Android emulator cloud builds with downloadable artifacts. |
 | `callstack-react-native-best-practices` | Provides React Native performance optimization guidelines for FPS, TTI, bundle size, memory leaks, re-renders, and animations. |
 | `callstack-react-native-brownfield-migration` | Implements an accepted incremental brownfield migration from native iOS or Android to React Native or Expo using @callstack/react-native-brownfield. |
@@ -486,6 +529,22 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `callstack-react-navigation` | Provides React Navigation UI patterns for stacks, tabs, drawers etc. |
 | `callstack-upgrading-react-native` | Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and... |
 | `callstack-validate-skills` | Validates skills in this repo against agentskills.io spec and Claude Code best practices. |
+| `callstack-writing-user-docs` | House style for user-facing documentation — voice, scope, structure, and what to leave out. |
+
+### stripe (10 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `stripe-connect-recommend` | Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is bui... |
+| `stripe-connect-required-verification-information` | Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account re... |
+| `stripe-metronome` | Guides Metronome usage-based billing integration decisions — event ingestion (single and batch, idempotency, billable metrics), contract design (ra... |
+| `stripe-stripe-apps` | Use when building, modifying, or reviewing a Stripe App — or when the user describes something that implies one (e.g. |
+| `stripe-stripe-best-practices` | Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API sele... |
+| `stripe-stripe-directory` | Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them — to p... |
+| `stripe-stripe-docs` | Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. |
+| `stripe-stripe-pay` | Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Strip... |
+| `stripe-stripe-projects` | Use when the user wants to provision infrastructure or third-party services using Stripe Projects. |
+| `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions, webhook endpoints, server-side SDKs, Stripe.js, and mobile SDKs |
 
 ### vercel (9 skills)
 
@@ -521,15 +580,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `marketing-plan` | When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. |
 | `marketing-psychology` | When the user wants to apply psychological principles, mental models, or behavioral science to marketing. |
 
-### stripe (4 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `stripe-stripe-best-practices` | Guides Stripe integration decisions — API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properti... |
-| `stripe-stripe-directory` | Use when the user wants to find businesses, software, service providers, or partners for a specific industry, workflow, pain point, capability, or ... |
-| `stripe-stripe-projects` | Use when the user wants to provision infrastructure or third-party services using Stripe Projects. |
-| `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions and SDKs |
-
 ### product (2 skills)
 
 | Skill | Description |
@@ -549,7 +599,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `supabase-supabase` | Use when doing ANY task involving Supabase. |
-| `supabase-supabase-postgres-best-practices` | Postgres performance optimization and best practices from Supabase. |
+| `supabase-supabase-postgres-best-practices` | Postgres best practices maintained by Supabase, for Postgres running anywhere. |
 
 ### ab (1 skills)
 
@@ -586,6 +636,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `aso` | When the user wants to audit or optimize an App Store or Google Play listing. |
+
+### attribution (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `attribution` | When the user wants to figure out which marketing actually drives conversions and revenue, choose or interpret an attribution model, or reconcile c... |
 
 ### churn (1 skills)
 
@@ -671,11 +727,23 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 |-------|-------------|
 | `emails` | When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. |
 
+### events (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `events` | When the user wants to plan, run, sponsor, speak at, or get pipeline from events — webinars, conferences, trade shows, meetups, dinners, workshops,... |
+
 ### execute (1 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `execute-work-package` | Execute a significant implementation unit (phase or major slice) using a gated subagent loop (blueprint -> gate -> execute -> digest) without creat... |
+
+### finance (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `finance-verify` | Verify changes to the claude-for-msft-365-install admin scripts and commands by driving them against an isolated fake $HOME. |
 
 ### free (1 skills)
 
@@ -688,6 +756,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `image` | When the user wants to create, generate, edit, or optimize images for marketing — blog heroes, social graphics, product mockups, profile banners, l... |
+
+### influencer (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `influencer-marketing` | When the user wants to run influencer, creator, or ambassador partnerships to promote their product — finding and vetting partners, structuring dea... |
 
 ### launch (1 skills)
 
