@@ -1,181 +1,192 @@
 # Skills Catalog
 
-> Last updated: 2026-09-28 | **542 skills** across **67 sources**
+> Last updated: 2026-10-05 | **556 skills** across **67 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
 ## Skills by Source
 
-### scientific (166 skills)
+### scientific (177 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `scientific-adaptyv` | How to use the Adaptyv Bio Foundry API and Python SDK for protein experiment design, submission, and results retrieval. |
+| `scientific-13c-metabolic-flux` | Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements using validated atom maps, mfapy isotope simulati... |
+| `scientific-adaptyv` | Uses the Adaptyv Bio Foundry API and Python SDK to design protein characterization experiments, estimate costs, submit sequences, monitor laborator... |
 | `scientific-aeon` | This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, ... |
-| `scientific-alphagenome` | Look up precomputed AlphaGenome Atlas effects for any GRCh38 single-nucleotide variant (AVI score with Phred and 18 SHAP feature attributions, plus... |
-| `scientific-analytical-method-validation` | Plan, execute, and document validation, verification, and transfer of analytical procedures under the governing framework - ICH Q2(R2) and Q14, USP... |
-| `scientific-anndata` | Data structure for annotated matrices in single-cell analysis. |
-| `scientific-arbor` | Autonomously improve a real artifact (code, training recipe, agent harness, data pipeline, prompt) against an objective and an evaluator, using Hyp... |
-| `scientific-arboreto` | Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). |
+| `scientific-alphagenome` | Looks up precomputed AlphaGenome Atlas effects for any GRCh38 single-nucleotide variant (AVI score with Phred and 18 SHAP feature attributions, plu... |
+| `scientific-analytical-method-validation` | Plans, executes, and documents validation, verification, and transfer of analytical procedures under the governing framework - ICH Q2(R2) and Q14, ... |
+| `scientific-anndata` | Handles annotated matrices in single-cell analysis, .h5ad and Zarr files, and integration with the scverse ecosystem. |
+| `scientific-arbor` | Applies Arbor Hypothesis Tree Refinement to research artifacts with repeatable evaluators, including model training, agent harnesses, data synthesi... |
+| `scientific-arboreto` | Infers candidate gene regulatory networks from bulk or single-cell expression data using AertsLab Arboreto GRNBoost2 and GENIE3. |
 | `scientific-astropy` | Core Python library for astronomy and astrophysics workflows that need Astropy APIs, including units/quantities, coordinates, FITS I/O, tables, tim... |
-| `scientific-autoskill` | Observe the user's screen via screenpipe, detect repeated research workflows, match them against existing scientific-agent-skills, and draft new sk... |
+| `scientific-autoskill` | Analyzes user-requested Screenpipe history windows to detect repeated research workflows, match existing scientific skills, and stage new skill dra... |
 | `scientific-benchling-integration` | Benchling Python SDK and REST API integration for registry entities, inventory, ELN entries, workflows, Benchling Apps, and Data Warehouse queries. |
-| `scientific-bgpt-paper-search` | Search scientific papers and retrieve structured experimental data extracted from full-text studies via the BGPT MCP server. |
-| `scientific-bids` | Use this skill when working with Brain Imaging Data Structure (BIDS) datasets: organizing neuroscience and biomedical data (MRI, EEG, MEG, iEEG, PE... |
-| `scientific-biopython` | Comprehensive molecular biology toolkit. |
-| `scientific-bioservices` | Unified Python interface to 40+ bioinformatics services. |
-| `scientific-bulk-rnaseq` | End-to-end bulk RNA-seq orchestrator — takes raw FASTQ reads through QC and trimming (FastQC, fastp/Trim Galore), alignment and quantification (STA... |
-| `scientific-cellxgene-census` | Query the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data. |
+| `scientific-bgpt-paper-search` | Searches BGPT scientific papers by topic or DOI and retrieves claim-level evidence extracted from full text, including experiments, reported statis... |
+| `scientific-bids` | Organizes, queries, validates, and converts Brain Imaging Data Structure (BIDS) datasets. |
+| `scientific-biopython` | Provides Biopython workflows for sequence manipulation, file parsing (FASTA/GenBank/PDB), phylogenetics, and programmatic NCBI/PubMed access (Bio.E... |
+| `scientific-bioservices` | Provides a Python interface to bioinformatics services including UniProt, KEGG, ChEMBL, Reactome, QuickGO, and UniChem. |
+| `scientific-bulk-rnaseq` | Prepares bulk RNA-seq FASTQ, Salmon, STAR or featureCounts output for gene-level differential expression. |
+| `scientific-cantera` | Runs Cantera homogeneous chemical reactors and evaluates ignition delay with mechanism provenance, conservation checks, and numerical refinement. |
+| `scientific-cellprofiler` | Runs reproducible CellProfiler microscopy pipelines for nuclear segmentation, cell counts, and per-object fluorescence measurements. |
+| `scientific-cellxgene-census` | Queries the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data. |
 | `scientific-cirq` | Google quantum computing framework. |
 | `scientific-citation-management` | Comprehensive citation management for academic research. |
-| `scientific-clinical-decision-support` | Prepare and validate research-only clinical decision-support evaluation, evidence-profile, cohort, survival, biomarker/model, privacy, and governan... |
-| `scientific-clinical-reports` | Create safety-bounded draft structures and run local deterministic checks for clinical case, diagnostic, trial, safety, and aggregate research repo... |
-| `scientific-cobrapy` | Constraint-based metabolic modeling (COBRA). |
-| `scientific-consciousness-council` | Run a multi-perspective Mind Council deliberation on any question, decision, or creative challenge. |
-| `scientific-dask` | Distributed computing for larger-than-RAM pandas/NumPy workflows. |
-| `scientific-database-lookup` | Query documented public database APIs with explicit endpoints, filters, pagination, and provenance. |
-| `scientific-datalad` | Retrieve, version, and publish scientific datasets with DataLad and git-annex, and capture computational provenance with datalad run, rerun, and co... |
+| `scientific-clinical-decision-support` | Prepares and validates research-only clinical decision-support evaluation, evidence-profile, cohort, survival, biomarker/model, privacy, and govern... |
+| `scientific-clinical-reports` | Creates safety-bounded draft structures and runs local deterministic checks for clinical case, diagnostic, trial, safety, and aggregate research re... |
+| `scientific-cobrapy` | Performs constraint-based metabolic modeling with COBRApy, including FBA, pFBA, FVA, gene knockouts, flux sampling, growth media, production envelo... |
+| `scientific-consciousness-council` | Structures a multi-perspective council exercise for decisions, research trade-offs, and creative challenges. |
+| `scientific-dask` | Scales pandas, NumPy, and custom Python research workflows beyond memory or across clusters with Dask. |
+| `scientific-database-lookup` | Queries documented public database APIs with explicit endpoints, filters, pagination, and provenance. |
+| `scientific-datalad` | Retrieves, versions, and publishes scientific datasets with DataLad and git-annex, and captures computational provenance with datalad run, rerun, a... |
 | `scientific-datamol` | Pythonic wrapper around RDKit with simplified interface and sensible defaults. |
-| `scientific-deepchem` | Molecular ML with diverse featurizers and pre-built datasets. |
-| `scientific-deepspot-m` | Generate transcriptome-wide virtual spatial transcriptomics from H&E histology with DeepSpot-M. |
+| `scientific-deepchem` | Builds molecular property prediction and MoleculeNet workflows with DeepChem, including SMILES featurization, scaffold or grouped holdouts, masked ... |
+| `scientific-deepspot-m` | Generates transcriptome-wide virtual spatial transcriptomics from H&E histology with DeepSpot-M. |
 | `scientific-deeptools` | NGS analysis toolkit. |
-| `scientific-depmap` | Query the Cancer Dependency Map (DepMap) for cancer cell line gene dependency scores (CRISPR Chronos), drug sensitivity data, and gene effect profi... |
-| `scientific-dhdna-profiler` | Extract cognitive patterns and thinking fingerprints from any text. |
-| `scientific-diffdock` | DiffDock and DiffDock-L molecular docking. |
-| `scientific-dnanexus-integration` | Build and operate reproducible genomics workloads on DNAnexus with the dx CLI, dxpy, apps/applets, native workflows, dxCompiler, and Nextflow. |
-| `scientific-docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). |
-| `scientific-esm` | Use when working directly with the `esm` Python SDK, ESM3 or ESMC model IDs, Forge/Biohub inference clients, or ESMFold2 folding workflows. |
-| `scientific-etetoolkit` | Analyze, manipulate, compare, annotate, and visualize phylogenetic or other hierarchical trees with ETE 4. |
-| `scientific-exa-search` | Web toolkit powered by Exa, tuned for scientific and technical content. |
-| `scientific-experimental-design` | Design experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so result... |
-| `scientific-exploratory-data-analysis` | Perform bounded, local exploratory analysis of explicitly supported scientific files. |
-| `scientific-flowio` | Read, inspect, and write Flow Cytometry Standard (FCS) 2.0, 3.0, and 3.1 files with FlowIO. |
-| `scientific-fluidsim` | Plan, configure, inspect, restart, and analyze bounded FluidSim computational-fluid-dynamics simulations with explicit numerical-validity and HPC s... |
-| `scientific-folklore-variant-evidence` | Retrieve ClinGen gene-disease validity assertions for a public gene or disease, and review source-linked public evidence and literature for one sup... |
-| `scientific-generate-image` | Generate or edit images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow). |
-| `scientific-geniml` | Use Geniml for audited local genomic-interval workflows: validate BED and universe contracts, plan Region2Vec or scEmbed runs, inspect model/tokeni... |
-| `scientific-genomic-coordinates` | Convert genomic intervals between coordinate conventions, normalise and compare variant representations, and detect assembly or contig-naming misma... |
-| `scientific-genomic-intelligence` | Predict regulatory features, gene structure, and expression directly from DNA sequence using Genomic Intelligence's hosted transformer DNA language... |
-| `scientific-geomaster` | Comprehensive geospatial science skill covering remote sensing, GIS, spatial analysis, machine learning for earth observation, and 30+ scientific d... |
+| `scientific-depmap` | Retrieves and analyzes Cancer Dependency Map (DepMap) release data, including CRISPR Chronos gene effects, cancer model annotations, omics biomarke... |
+| `scientific-dhdna-profiler` | Applies the DHDNA framework as an exploratory rubric for reasoning and writing patterns in supplied text. |
+| `scientific-diffdock` | Predicts protein-small-molecule binding poses with DiffDock and DiffDock-L from PDB or sequence plus SMILES/SDF/MOL2. |
+| `scientific-dnanexus-integration` | Builds and operates reproducible genomics workloads on DNAnexus with the dx CLI, dxpy, apps/applets, native workflows, dxCompiler, and Nextflow. |
+| `scientific-esm` | Uses the Biohub esm Python SDK for ESM3 protein generation, ESMC embeddings, and ESMFold2 all-atom folding. |
+| `scientific-etetoolkit` | Analyzes, manipulates, compares, annotates, and visualizes phylogenetic or other hierarchical trees with ETE 4. |
+| `scientific-exa-search` | Searches scientific and technical web content with Exa and extracts page or PDF text from URLs in batches. |
+| `scientific-experimental-design` | Designs experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so resul... |
+| `scientific-exploratory-data-analysis` | Performs bounded, local exploratory analysis of explicitly supported scientific files. |
+| `scientific-fictiv` | Operates Fictiv (app.fictiv.com), the on-demand manufacturing platform, end to end in the user's browser. |
+| `scientific-flowio` | Reads, inspects, and writes Flow Cytometry Standard (FCS) 2.0, 3.0, and 3.1 files with FlowIO. |
+| `scientific-flowkit` | Analyzes flow cytometry data with FlowKit, including spillover compensation, logicle and biexponential transforms, hierarchical gating, GatingML st... |
+| `scientific-fluidsim` | Plans, configures, inspects, restarts, and analyzes bounded FluidSim computational-fluid-dynamics simulations with explicit numerical-validity and ... |
+| `scientific-folklore-variant-evidence` | Retrieves ClinGen gene-disease validity assertions for a public gene or disease, and reviews source-linked public evidence and literature for one s... |
+| `scientific-generate-image` | Generates or edits images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow). |
+| `scientific-geniml` | Supports audited local Geniml genomic-interval workflows: validate BED and universe contracts, plan Region2Vec or scEmbed runs, inspect model/token... |
+| `scientific-genomic-coordinates` | Converts genomic intervals between coordinate conventions, normalises and compares variant representations, and detects assembly or contig-naming m... |
+| `scientific-genomic-intelligence` | Predicts regulatory features, gene structure, and expression directly from DNA sequence using Genomic Intelligence's hosted transformer DNA languag... |
+| `scientific-geomaster` | Supports geospatial research workflows for remote sensing, vector and raster GIS, spatial statistics, terrain and network analysis, and machine lea... |
 | `scientific-geopandas` | Guidance and local audit tools for Python workflows that directly use GeoPandas GeoSeries, GeoDataFrame, spatial operations, or vector-data I/O. |
-| `scientific-get-available-resources` | Detect host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning or... |
-| `scientific-gget` | Fast CLI/Python queries to 20+ bioinformatics databases. |
-| `scientific-ginkgo-cloud-lab` | Submit and manage protocols on Ginkgo Bioworks Cloud Lab (cloud.ginkgo.bio), a web-based interface for autonomous lab execution on Reconfigurable A... |
-| `scientific-glycoengineering` | Analyze and engineer protein glycosylation. |
-| `scientific-gtars` | Use Gtars for local genomic interval models and set algebra, overlaps and counts, consensus and coverage, tokenization, fragment processing, and re... |
-| `scientific-histolab` | Lightweight WSI tile extraction and preprocessing. |
-| `scientific-hugging-science` | Use when the user is doing AI/ML work in a scientific domain such as biology, chemistry, physics, astronomy, climate, genomics, materials, medicine... |
+| `scientific-get-available-resources` | Detects host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning o... |
+| `scientific-gget` | Queries 20+ bioinformatics resources through CLI/Python. |
+| `scientific-ginkgo-cloud-lab` | Guides protocol selection, input preparation, pricing checks, and browser ordering on Ginkgo Bioworks Cloud Lab (cloud.ginkgo.bio). |
+| `scientific-glycoengineering` | Analyzes and engineers protein glycosylation by scanning canonical N-glycosylation sequons, describing S/T-rich regions, checking curated glycan ev... |
+| `scientific-gtars` | Supports Gtars for local genomic interval models and set algebra, overlaps and counts, consensus and coverage, tokenization, fragment processing, a... |
+| `scientific-histolab` | Extracts and preprocesses whole-slide histology image tiles with Histolab. |
+| `scientific-hugging-science` | Discovers and evaluates scientific datasets, models, methodology posts, and Spaces through the Hugging Science catalog. |
 | `scientific-hypogenic` | Plans and audits use of ChicagoHAI HypoGeniC/HypoRefine for LLM-assisted hypothesis generation from labeled text datasets. |
-| `scientific-hypothesis-generation` | Formulate evidence-bounded scientific questions, candidate hypotheses, rival explanations, causal or associational claims, discriminating predictio... |
-| `scientific-imaging-data-commons` | Query and download public cancer imaging data from NCI Imaging Data Commons. |
-| `scientific-infographics` | Create professional infographics using Nano Banana Pro AI with smart iterative refinement. |
+| `scientific-hypothesis-generation` | Formulates evidence-bounded scientific questions, candidate hypotheses, rival explanations, causal or associational claims, discriminating predicti... |
+| `scientific-imaging-data-commons` | Queries and downloads public cancer imaging data from NCI Imaging Data Commons. |
+| `scientific-infographics` | Creates and reviews infographics with Nano Banana 2 via OpenRouter. |
 | `scientific-iso-standards-readiness` | Prepares and structurally reviews readiness evidence for ISO management-system and laboratory-competence standards - ISO 13485 medical device QMS, ... |
-| `scientific-lab-hardware-cad` | Design custom laboratory hardware as parametric build123d models and export fabrication-ready STEP, STL, and DXF files - microfluidic chips and mol... |
-| `scientific-labarchive-integration` | Securely integrate with the official LabArchives ELN REST-like API and Inventory API v1. |
-| `scientific-lamindb` | Use when working with LaminDB, the open-source lineage-native lakehouse for biological datasets and models. |
-| `scientific-latchbio-integration` | Build, register, debug, and operate bioinformatics workflows on Latch using the Python SDK, CLI, Latch Data and Registry, Nextflow, Snakemake, prog... |
-| `scientific-latex-posters` | Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. |
+| `scientific-lab-hardware-cad` | Designs custom laboratory hardware as parametric build123d models and exports fabrication artifacts as STEP, STL, and DXF files - microfluidic chip... |
+| `scientific-labarchive-integration` | Integrates with the official LabArchives ELN REST-like API and Inventory API v1. |
+| `scientific-lamindb` | Manages biological datasets and models with LaminDB, including artifact registration, lineage tracking, schema validation, Bionty ontology annotati... |
+| `scientific-latchbio-integration` | Builds, registers, debugs, and operates bioinformatics workflows on Latch using the Python SDK, CLI, Latch Data and Registry, Nextflow, Snakemake, ... |
+| `scientific-latex-posters` | Creates research posters in LaTeX using beamerposter, tikzposter, or baposter. |
 | `scientific-liteparse` | Local document and PDF parsing that returns spatial text with bounding boxes. |
-| `scientific-literature-review` | Conduct comprehensive, systematic literature reviews using multiple academic databases (PubMed, arXiv, bioRxiv, Semantic Scholar, etc.). |
-| `scientific-markdown-mermaid-writing` | Comprehensive markdown and Mermaid diagram writing skill. |
-| `scientific-market-research-reports` | Build evidence-traceable market research reports and assumption-driven market sizing or forecast scenarios. |
-| `scientific-markitdown` | Convert heterogeneous documents and selected URIs to Markdown with Microsoft MarkItDown for text analysis, search, and LLM/RAG ingestion. |
-| `scientific-matchms` | Process, clean, compare, and search tandem mass spectra with matchms. |
-| `scientific-matlab` | Build, review, migrate, and safely plan MATLAB or GNU Octave numerical workflows, including arrays, tabular/time data, tests, projects, graphics, M... |
-| `scientific-matplotlib` | Low-level plotting library for full customization. |
-| `scientific-medchem` | Medicinal chemistry filters for compound triage. |
+| `scientific-literature-review` | Conducts systematic, scoping, and narrative literature reviews using PubMed, arXiv, bioRxiv, Semantic Scholar, and other appropriate sources. |
+| `scientific-mageck` | Analyzes pooled CRISPR screen FASTQ reads and guide-count matrices with MAGeCK, validates guide libraries and contrasts, measures replicate and lib... |
+| `scientific-marine-carbonate-chemistry` | Solves seawater carbonate chemistry with PyCO2SYS for chemical oceanography, ocean acidification, and marine carbon-cycle research. |
+| `scientific-markdown-mermaid-writing` | Writes scientific Markdown documentation and Mermaid diagrams for workflows, relationships, timelines, and schemas. |
+| `scientific-market-research-reports` | Builds evidence-traceable market research reports and assumption-driven market sizing or forecast scenarios. |
+| `scientific-markitdown` | Converts heterogeneous documents and selected URIs to Markdown with Microsoft MarkItDown for text analysis, search, and LLM/RAG ingestion. |
+| `scientific-matchms` | Processes, cleans, compares, and searches tandem mass spectra with matchms. |
+| `scientific-matlab` | Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows. |
+| `scientific-matplotlib` | Creates and customizes scientific plots with Matplotlib. |
+| `scientific-medchem` | Applies medicinal chemistry filters for compound triage, using drug-likeness rules (Lipinski, Veber, CNS), structural alert catalogs (PAINS, NIBR, ... |
 | `scientific-modal` | Modal is a serverless cloud platform for running Python on demand, including on-demand GPUs. |
-| `scientific-molecular-dynamics` | Run and analyze molecular dynamics simulations with OpenMM and MDAnalysis. |
-| `scientific-molfeat` | Molecular featurization for ML (100+ featurizers). |
+| `scientific-molecular-dynamics` | Runs and analyzes molecular dynamics simulations with OpenMM and MDAnalysis. |
+| `scientific-molfeat` | Featurizes small molecules with Molfeat for QSAR/QSPR, chemical similarity, virtual screening, and molecular ML. |
 | `scientific-ncats-arax` | Queries the NCATS Translator ARAX production API for bounded, typed, provenance-rich one-hop and endpoint-pinned two-hop biomedical knowledge-graph... |
-| `scientific-networkx` | Create, analyze, and visualize complex networks and graphs in Python with NetworkX. |
-| `scientific-neurokit2` | Use NeuroKit2 to build or audit reproducible research workflows for physiological time-series preprocessing, event/interval analysis, multimodal al... |
-| `scientific-neuropixels-analysis` | Analyze Neuropixels extracellular recordings end-to-end with SpikeInterface. |
-| `scientific-nextflow` | Build, run, and debug Nextflow data pipelines and nf-core workflows end to end. |
-| `scientific-omero-integration` | Securely inspect and automate microscopy data workflows against OMERO.server with omero-py, BlitzGateway, OMERO CLI, tables, annotations, ROIs, ren... |
-| `scientific-onekgpd` | Query the 1000 Genomes Project dataset (3,202 whole-genome-sequenced individuals, GRCh38) at the level of individual participants. |
-| `scientific-ontology-term-resolution` | Resolve free-text scientific labels to ontology term IDs and validate existing CURIEs against the EBI Ontology Lookup Service (OLS4). |
-| `scientific-open-notebook` | Self-hosted, open-source alternative to Google NotebookLM for AI-powered research and document analysis. |
-| `scientific-openpiv` | Particle Image Velocimetry (PIV) analysis with OpenPIV. |
-| `scientific-opentrons-integration` | Author, review, migrate, simulate, and troubleshoot official Opentrons Python Protocol API v2 protocols for Flex and OT-2 robots. |
+| `scientific-networkx` | Creates, analyzes, and visualizes complex networks and graphs in Python with NetworkX. |
+| `scientific-neurokit2` | Builds and audits reproducible NeuroKit2 research workflows for physiological time-series preprocessing, event/interval analysis, multimodal alignm... |
+| `scientific-neuropixels-analysis` | Analyzes Neuropixels extracellular recordings end-to-end with SpikeInterface. |
+| `scientific-nextflow` | Builds, runs, and debugs Nextflow DSL2 pipelines and nf-core workflows. |
+| `scientific-nmrglue` | Processes calibrated one-dimensional complex NMR free-induction decays with nmrglue into phased spectra, peak candidates, and signed integration re... |
+| `scientific-nwb-conversion` | Converts neuroscience acquisition data to Neurodata Without Borders files with NeuroConv and PyNWB, preserves metadata and timebases, checks eviden... |
+| `scientific-omero-integration` | Inspects and automates microscopy data workflows against OMERO.server with omero-py, BlitzGateway, OMERO CLI, tables, annotations, ROIs, rendering,... |
+| `scientific-onekgpd` | Queries the 1000 Genomes Project dataset (3,202 whole-genome-sequenced individuals, GRCh38) at the level of individual participants. |
+| `scientific-ontology-term-resolution` | Resolves free-text scientific labels to ontology term IDs and validates existing CURIEs against the EBI Ontology Lookup Service (OLS4). |
+| `scientific-open-notebook` | Organizes research with the self-hosted Open Notebook alternative to NotebookLM. |
+| `scientific-openpiv` | Performs Particle Image Velocimetry (PIV) analysis with OpenPIV. |
+| `scientific-opentrons-integration` | Authors, reviews, migrates, simulates, and troubleshoots official Opentrons Python Protocol API v2 protocols for Flex and OT-2 robots. |
 | `scientific-optimize-for-gpu` | GPU-accelerates scientific Python on NVIDIA hardware and verifies that the result is correct and faster. |
-| `scientific-pacsomatic` | Operator toolkit for nf-core/pacsomatic matched tumor-normal workflows from BAM inputs. |
-| `scientific-paper-lookup` | Search 18 scholarly APIs for papers, preprints, citations, open-access full text, repository records, and journal OA status, and return results wit... |
-| `scientific-paperclip` | Search and read full-text biomedical papers, FDA/PMDA/EMA regulatory documents, clinical trial registries, and UniProt/PDB/ChEMBL entries with the ... |
-| `scientific-paperzilla` | Chat with your agent about projects, recommendations, and canonical papers in Paperzilla. |
-| `scientific-parallel-web` | Use Parallel CLI for web search, URL extraction, deep research, structured data enrichment, entity discovery, and recurring web monitoring. |
-| `scientific-pathml` | Use PathML for local, research-only computational pathology workflows: load and tile slides, build preprocessing and QC pipelines, manage h5path da... |
-| `scientific-pathogen-variant-surveillance` | Query live pathogen genomic surveillance data through the GenSpectrum LAPIS API to find which viral lineages are circulating now, how fast they are... |
-| `scientific-pathway-enrichment` | Run pathway and gene-set enrichment analysis on gene lists or ranked gene data, then interpret the results. |
-| `scientific-pdf` | Use this skill whenever the user wants to do anything with PDF files. |
-| `scientific-peer-review` | Prepare evidence-bounded, constructive peer-review drafts and structured manuscript assessments. |
-| `scientific-pennylane` | Hardware-agnostic quantum ML framework with automatic differentiation. |
-| `scientific-phylogenetics` | Build and analyze phylogenetic trees using MAFFT (multiple alignment), IQ-TREE 2 (maximum likelihood), and FastTree (fast NJ/ML). |
-| `scientific-pi-agent` | Build with and use Pi, the minimal terminal coding harness. |
+| `scientific-pacsomatic` | Prepares and launches nf-core/pacsomatic matched tumor-normal PacBio HiFi genomics workflows from unaligned BAM inputs. |
+| `scientific-paper-lookup` | Searches 18 scholarly APIs for papers, preprints, citations, open-access full text, repository records, and journal OA status, and returns results ... |
+| `scientific-paperclip` | Searches and reads biomedical papers, FDA/PMDA/EMA documents, clinical trials, and protein records with the GXL Paperclip CLI and Python SDK. |
+| `scientific-paperzilla` | Reads projects, searches project feeds, and retrieves recommendations and canonical papers in Paperzilla through the pz CLI. |
+| `scientific-parallel-web` | Uses Parallel CLI for web search, URL extraction, deep research, structured data enrichment, entity discovery, and recurring web monitoring. |
+| `scientific-pathml` | Supports local computational pathology research with PathML: slide loading and tiling, preprocessing and QC, h5path storage, multiplex quantificati... |
+| `scientific-pathogen-variant-surveillance` | Queries public GenSpectrum LAPIS data for pathogen genomic surveillance, current lineage nomenclature, weekly sequence proportions, reporting delay... |
+| `scientific-pathway-enrichment` | Performs pathway and gene-set enrichment analysis on gene lists or ranked gene data and interprets the results. |
+| `scientific-peer-review` | Prepares evidence-bounded, constructive peer-review drafts and structured manuscript assessments. |
+| `scientific-pennylane` | Builds and differentiates PennyLane quantum circuits, hybrid PyTorch or JAX models, molecular VQE and QAOA workflows. |
+| `scientific-phylogenetics` | Builds and analyzes phylogenetic trees using MAFFT multiple sequence alignment, IQ-TREE maximum likelihood with ModelFinder and branch support, and... |
+| `scientific-pi-agent` | Builds with and operates Pi, the minimal terminal coding harness. |
 | `scientific-pkpd-modeling` | Pharmacokinetic and pharmacodynamic modelling and simulation - non-compartmental analysis, compartmental and population PK, PK/PD and exposure-resp... |
 | `scientific-polars` | High-performance DataFrame library for Python ETL, analytics, and pandas migration. |
-| `scientific-polars-bio` | High-performance genomic interval operations and bioinformatics file I/O on Polars DataFrames. |
-| `scientific-pptx` | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. |
-| `scientific-pptx-posters` | Create and audit editable scientific posters in macro-free PowerPoint (.pptx) from author-approved local content and assets. |
-| `scientific-primekg` | Query the Precision Medicine Knowledge Graph (PrimeKG) for multiscale biological data including genes, drugs, diseases, phenotypes, and more. |
-| `scientific-protocolsio-integration` | Read, validate, and safely export protocols.io data with current official REST/MCP contracts, or create non-executing mutation plans. |
+| `scientific-polars-bio` | Performs genomic interval overlap, nearest, merge, coverage, complement and subtraction on Polars DataFrames, and reads or writes BED, VCF, BCF, BA... |
+| `scientific-pptx-posters` | Creates and audits editable scientific posters in macro-free PowerPoint (.pptx) from author-approved local content and assets. |
+| `scientific-primekg` | Queries a pinned Precision Medicine Knowledge Graph (PrimeKG) CSV for typed gene, drug, disease, and phenotype nodes, direct associations, disease ... |
+| `scientific-primer-design` | Designs and audits PCR and RT-qPCR primers with Primer3, explicit thermodynamic conditions, reference-based off-target amplification searches, and ... |
+| `scientific-protocolsio-integration` | Reads, validates, and safely exports protocols.io data with current official REST/MCP contracts, or creates non-executing mutation plans. |
 | `scientific-pufferlib` | Version-aware guidance for PufferLib reinforcement-learning environments, vectorization, policies, PuffeRL training, evaluation, and safe checkpoin... |
-| `scientific-pydeseq2` | Differential gene expression analysis for bulk RNA-seq with PyDESeq2, including formulaic designs, Wald tests, FDR correction, LFC shrinkage, and r... |
-| `scientific-pydicom` | Use pydicom to read, inspect, write, transform, and safely preflight local DICOM datasets and pixel data. |
-| `scientific-pyhealth` | Build clinical/healthcare deep-learning pipelines with PyHealth — loading EHR/signal/imaging datasets (MIMIC-III/IV, eICU, OMOP, SleepEDF, ChestXra... |
-| `scientific-pylabrobot` | Develop and review PyLabRobot lab-automation resources, liquid-handling plans, offline simulations, and supported-device integrations. |
-| `scientific-pymatgen` | Analyze, validate, convert, and transform materials structures and computed materials data with current pymatgen APIs, including local phase diagra... |
-| `scientific-pymc` | Bayesian modeling with PyMC. |
-| `scientific-pymoo` | Multi-objective optimization framework. |
-| `scientific-pyopenms` | Complete mass spectrometry analysis platform. |
-| `scientific-pysam` | Python/HTSlib workflows for genomic files. |
-| `scientific-pytdc` | Use Therapeutics Data Commons through the PyTDC Python package for registry discovery, approved dataset access, task-aware splits, evaluator metric... |
+| `scientific-pybamm` | Simulates lithium-ion battery charge, discharge and rest experiments with PyBaMM, records parameter-set provenance, checks mesh and solver sensitiv... |
+| `scientific-pycalphad` | Computes finite-temperature CALPHAD equilibria, phase fractions, and phase compositions from thermodynamic TDB databases using pycalphad. |
+| `scientific-pydeseq2` | Performs bulk RNA-seq differential expression analysis with PyDESeq2, including count validation, formula designs, explicit contrasts, Wald tests, ... |
+| `scientific-pydicom` | Reads, inspects, writes, transforms, and preflights local DICOM datasets and pixel data. |
+| `scientific-pyhealth` | Builds and validates PyHealth clinical machine-learning pipelines for EHR, signals, imaging, and medical codes. |
+| `scientific-pylabrobot` | Develops and reviews PyLabRobot lab-automation resources, liquid-handling plans, offline simulations, and supported-device integrations. |
+| `scientific-pymatgen` | Analyzes, validates, converts, and transforms materials structures and computed materials data with pymatgen. |
+| `scientific-pymc` | Builds and checks Bayesian models with PyMC, including hierarchical models, NUTS MCMC, variational inference, mutable-data predictions, posterior p... |
+| `scientific-pymoo` | Solves and validates single-, multi-, and many-objective optimization with pymoo, including NSGA-II, NSGA-III, MOEA/D, constraints, Pareto approxim... |
+| `scientific-pyopenms` | Processes mass spectrometry data with pyOpenMS. |
+| `scientific-pysam` | Provides Python/HTSlib workflows for genomic files. |
+| `scientific-pytdc` | Provides Therapeutics Data Commons workflows through PyTDC for registry discovery, dataset access, task-aware splits, evaluator metrics, benchmark ... |
 | `scientific-pytorch-lightning` | Deep learning framework (PyTorch Lightning / lightning package). |
-| `scientific-pyzotero` | Interact with Zotero reference management libraries using the pyzotero Python client. |
-| `scientific-qiskit` | Build, simulate, transpile, and execute quantum circuits with Qiskit and IBM Quantum Runtime. |
+| `scientific-pyzotero` | Manages Zotero reference libraries using the pyzotero Python client: retrieves, creates, updates, and deletes items, collections, tags, and attachm... |
+| `scientific-qiime2-amplicon` | Processes paired-end 16S amplicon reads into QIIME 2 ASVs and taxonomy with retained artifact provenance. |
+| `scientific-qiskit` | Builds, simulates, transpiles, and executes quantum circuits with Qiskit and IBM Quantum Runtime. |
 | `scientific-qutip` | Simulate and audit closed and open quantum-system models with QuTiP 5, including deterministic, trajectory, steady-state, spectral, and phase-space... |
 | `scientific-rdkit` | Cheminformatics toolkit for fine-grained molecular control. |
-| `scientific-relsa-severity-assessment` | Multivariate severity assessment and humane endpoint prediction for laboratory animal studies using the RELSA (RELative Severity Assessment) score ... |
-| `scientific-research-grants` | Write competitive research proposals for NSF, NIH, DOE, DARPA, and Taiwan NSTC. |
-| `scientific-research-lookup` | Compile current scholarly evidence for a scientific manuscript or research brief. |
+| `scientific-relion` | Validates and executes RELION single-particle cryo-EM refinement and half-map postprocessing. |
+| `scientific-relsa-severity-assessment` | Supports multivariate severity assessment and exploratory endpoint-time score forecasting for laboratory animal studies using the RELSA (RELative S... |
+| `scientific-research-grants` | Supports research proposal preparation and review for NSF, NIH, DOE, DARPA, and Taiwan NSTC, including opportunity-specific requirements, aims, rev... |
+| `scientific-research-lookup` | Compiles current scholarly evidence for a scientific manuscript or research brief when the user explicitly asks to gather literature, references, b... |
 | `scientific-rowan` | Rowan is a cloud-native molecular modeling and medicinal-chemistry workflow platform with a Python API. |
-| `scientific-scanpy` | Standard single-cell RNA-seq analysis pipeline. |
-| `scientific-scholar-evaluation` | Provide qualitative-first, evidence-traceable developmental review of scholarly works and audit low-stakes research-assessment rubrics with optiona... |
+| `scientific-scanpy` | Performs Scanpy single-cell RNA-seq QC, normalization, HVG selection, PCA/UMAP/t-SNE, clustering, exploratory marker ranking, pseudobulk preparatio... |
+| `scientific-scholar-evaluation` | Provides qualitative-first, evidence-traceable developmental review of scholarly works and audit low-stakes research-assessment rubrics with option... |
 | `scientific-scientific-brainstorming` | Facilitates evidence-aware scientific ideation with independent generation, structured discussion, explicit assumptions, transparent evaluation, ad... |
-| `scientific-scientific-critical-thinking` | Evaluate scientific claims and evidence quality. |
-| `scientific-scientific-schematics` | Create publication-quality scientific diagrams using Nano Banana 2 AI with smart iterative refinement. |
-| `scientific-scientific-slides` | Build slide decks and presentations for research talks. |
-| `scientific-scientific-visualization` | Create and audit truthful, accessible, publication-ready scientific figures with Matplotlib, Seaborn, or Plotly. |
-| `scientific-scientific-writing` | Draft, revise, and audit scientific manuscripts or reports with explicit evidence provenance, reporting-guideline coverage, authorship accountabili... |
+| `scientific-scientific-critical-thinking` | Evaluates scientific claims and evidence quality. |
+| `scientific-scientific-schematics` | Generates scientific diagram drafts using Nano Banana 2 AI with smart iterative refinement. |
+| `scientific-scientific-slides` | Builds slide decks and presentations for research talks. |
+| `scientific-scientific-visualization` | Creates and audits truthful, accessible, publication-ready scientific figures with Matplotlib, Seaborn, or Plotly. |
+| `scientific-scientific-writing` | Drafts, revises, and audits scientific manuscripts or reports with explicit evidence provenance, reporting-guideline coverage, authorship accountab... |
 | `scientific-scikit-bio` | Biological data toolkit. |
-| `scientific-scikit-learn` | Machine learning in Python with scikit-learn. |
-| `scientific-scikit-survival` | Build, evaluate, and audit right-censored or competing-risk survival workflows with scikit-survival, including leakage-safe preprocessing, model se... |
-| `scientific-scvelo` | RNA velocity analysis with scVelo. |
-| `scientific-scvi-tools` | Deep generative models for single-cell omics. |
-| `scientific-seaborn` | Statistical visualization with pandas integration. |
+| `scientific-scikit-learn` | Supports machine learning in Python with scikit-learn. |
+| `scientific-scikit-survival` | Builds, evaluates, and audits right-censored or competing-risk survival workflows with scikit-survival, including leakage-safe preprocessing, model... |
+| `scientific-scvelo` | Performs RNA velocity analysis with scVelo from spliced and unspliced single-cell RNA counts. |
+| `scientific-scvi-tools` | Fits probabilistic models for single-cell omics, including scVI batch integration, scANVI annotation, totalVI CITE-seq, MultiVI RNA/ATAC integratio... |
+| `scientific-seaborn` | Creates Seaborn statistical visualizations with pandas integration for distributions, relationships, categorical comparisons, regression displays, ... |
 | `scientific-shap` | Explain and audit machine-learning predictions with SHAP. |
-| `scientific-simpy` | Build, inspect, test, and analyze bounded process-based discrete-event simulations with SimPy, including events, resources, interrupts, monitoring,... |
-| `scientific-stable-baselines3` | Production-ready reinforcement learning algorithms (PPO, SAC, DQN, TD3, DDPG, A2C) with scikit-learn-like API. |
+| `scientific-simpy` | Builds, inspects, tests, and analyzes bounded process-based discrete-event simulations with SimPy. |
+| `scientific-stable-baselines3` | Trains and evaluates single-agent reinforcement learning with Stable Baselines3 (PPO, SAC, DQN, TD3, DDPG, A2C), Gymnasium custom environments, vec... |
 | `scientific-statistical-analysis` | Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-f... |
-| `scientific-statistical-power` | Sample-size and statistical power calculations for planning studies. |
-| `scientific-statsmodels` | Statistical models library for Python. |
-| `scientific-sympy` | Use when you need exact symbolic math in Python — algebra, calculus, equation solving, symbolic linear algebra, or code generation via lambdify/LaTeX. |
-| `scientific-tamarind` | Access a collection of open-source molecular design and structural biology tools on the Tamarind Bio platform, via its REST API or MCP server — no ... |
-| `scientific-tiledbvcf` | Efficient storage and retrieval of genomic variant data using TileDB. |
-| `scientific-timesfm-forecasting` | Zero-shot time series forecasting with Google's TimesFM foundation model. |
-| `scientific-torch-geometric` | PyTorch Geometric (PyG) for graph neural networks — node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous graph... |
-| `scientific-torchdrug` | Build and troubleshoot TorchDrug 0.2.1 workflows for molecular graphs, property prediction, self-supervised pretraining, molecule generation, retro... |
+| `scientific-statistical-power` | Calculates sample sizes and statistical power for study planning. |
+| `scientific-statsmodels` | Fits and diagnoses Python statistical models including OLS, GLM, discrete and mixed models, ARIMA and SARIMAX. |
+| `scientific-sympy` | Performs exact symbolic mathematics with SymPy for algebra, calculus, equation solving, symbolic linear algebra, physics, and lambdify or LaTeX cod... |
+| `scientific-tamarind` | Provides access to a collection of open-source molecular design and structural biology tools on the Tamarind Bio platform, via its REST API or MCP ... |
+| `scientific-tellurium` | Simulates biochemical kinetic models from SBML or Antimony with Tellurium and libRoadRunner, checks model units, compares deterministic parameter p... |
+| `scientific-tiledbvcf` | Stores and retrieves genomic variant calls with TileDB-VCF. |
+| `scientific-timesfm-forecasting` | Performs zero-shot time-series forecasting with Google's TimesFM, including regular-grid CSV preparation, quantile forecasts, XReg covariates, and ... |
+| `scientific-torch-geometric` | Supports PyTorch Geometric (PyG) graph neural networks — node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous ... |
+| `scientific-torchdrug` | Builds and troubleshoots TorchDrug 0.2.1 workflows for molecular graphs, property prediction, self-supervised pretraining, molecule generation, ret... |
 | `scientific-transformers` | Hugging Face Transformers for loading Hub models, running pipeline inference, text generation, and Trainer fine-tuning on NLP, vision, audio, and m... |
-| `scientific-treatment-plans` | Format and structurally validate local treatment-plan documentation after clinical decisions have already been supplied and verified by authorized ... |
-| `scientific-umap-learn` | Use UMAP-learn for nonlinear dimensionality reduction, 2D/3D embeddings, clustering preprocessing, supervised or semi-supervised UMAP, DensMAP, Ali... |
-| `scientific-uncertainty-and-units` | Track physical units and propagate measurement uncertainty in scientific calculations using pint and uncertainties. |
-| `scientific-usfiscaldata` | Query the U.S. |
-| `scientific-vaex` | Use this skill for processing and analyzing large tabular datasets (billions of rows) that exceed available RAM. |
-| `scientific-venue-templates` | Prepare journal manuscripts, conference papers, research posters, and grant documents using venue-specific formatting guidance and bundled LaTeX sc... |
-| `scientific-waypoint-bio` | Use when working with Outpost Bio's open microbiome foundation models - the Waypoint checkpoints (Waypoint-6m, Waypoint-45m, Waypoint-170m), the At... |
-| `scientific-what-if-oracle` | Run structured What-If scenario analysis with 4–6 branch possibility exploration (best, likely, worst, wild card, contrarian, second-order). |
-| `scientific-xlsx` | Create, edit, analyze, or convert Excel spreadsheets (.xlsx, .xlsm, .xltx) where the workbook file is the primary deliverable. |
-| `scientific-zarr-python` | Chunked N-D arrays for cloud storage (Zarr-Python 3). |
+| `scientific-treatment-plans` | Formats and structurally validates local treatment-plan documentation after clinical decisions have already been supplied and verified by authorize... |
+| `scientific-umap-learn` | Applies UMAP-learn to nonlinear dimensionality reduction, 2D/3D embeddings, clustering preprocessing, supervised or semi-supervised UMAP, DensMAP, ... |
+| `scientific-uncertainty-and-units` | Tracks physical units and propagates measurement uncertainty in scientific calculations using pint and uncertainties. |
+| `scientific-usfiscaldata` | Queries the U.S. |
+| `scientific-vaex` | Processes large tabular scientific datasets with Vaex expressions, filtered views, streamed statistics, binned visualizations, and file conversion. |
+| `scientific-venue-templates` | Prepares journal manuscripts, conference papers, research posters, and grant documents using venue-specific formatting guidance and bundled LaTeX s... |
+| `scientific-waypoint-bio` | Supports work with Outpost Bio's open microbiome foundation models - the Waypoint checkpoints (Waypoint-6m, Waypoint-45m, Waypoint-170m), the Atlas... |
+| `scientific-what-if-oracle` | Supports structured what-if scenario analysis for research planning, experimental contingencies, and scientific project decisions. |
+| `scientific-zarr-python` | Stores and queries chunked N-D scientific arrays with Zarr-Python 3, including codecs, sharding, S3/GCS storage, and NumPy/Dask/Xarray integration. |
 
 ### tob (83 skills)
 
@@ -265,7 +276,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-yara-rule-authoring` | Guides authoring of high-quality YARA-X detection rules for malware identification. |
 | `tob-zeroize-audit` | Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-level anal... |
 
-### sentry (27 skills)
+### sentry (28 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -289,6 +300,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-pr-writer` | Create or refresh reviewer-facing PR titles and descriptions. |
 | `sentry-presentation-creator` | Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding. |
 | `sentry-prompt-optimizer` | Creates, optimizes, and iteratively refines agent prompts, system prompts, developer prompts, and reusable prompt templates. |
+| `sentry-secret-serialization` | 'Finds secrets, tokens, passwords, and API keys that can leak through generated serialization: Python dataclass repr and asdict, attrs, pydantic mo... |
 | `sentry-security-review` | Security code review for vulnerabilities. |
 | `sentry-skill-scanner` | Scan agent skills for security issues. |
 | `sentry-skill-writer` | Create, synthesize, and iteratively improve agent skills following the Agent Skills specification. |
@@ -301,32 +313,32 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `expo-eas-app-stores` | EAS service (paid). |
-| `expo-eas-hosting` | EAS service (paid). |
-| `expo-eas-observe` | EAS service (paid). |
-| `expo-eas-simulator` | EAS service (paid). |
-| `expo-eas-update` | EAS service (paid). |
-| `expo-eas-update-insights` | EAS service (paid). |
-| `expo-eas-workflows` | EAS service (paid). |
-| `expo-expo-animation` | Framework (OSS). |
-| `expo-expo-app-clip` | Framework (OSS). |
-| `expo-expo-brownfield` | Framework (OSS). |
-| `expo-expo-data-fetching` | Framework (OSS). |
-| `expo-expo-design-system` | Framework (OSS). |
-| `expo-expo-dev-client` | Framework (OSS). |
-| `expo-expo-dom` | Framework (OSS). |
-| `expo-expo-examples` | Framework (OSS). |
-| `expo-expo-migrate-module` | Framework (OSS). |
-| `expo-expo-module` | Framework (OSS). |
-| `expo-expo-native-ui` | Framework (OSS). |
-| `expo-expo-overview` | Framework (OSS). |
-| `expo-expo-project-structure` | Framework (OSS). |
-| `expo-expo-router` | Framework (OSS). |
+| `expo-eas-app-stores` | Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. |
+| `expo-eas-hosting` | Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, run eas deploy for production and PR preview URLs, manage e... |
+| `expo-eas-observe` | Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInte... |
+| `expo-eas-simulator` | Run and control a user's app on a remote iOS/Android simulator hosted on EAS cloud. |
+| `expo-eas-update` | Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. |
+| `expo-eas-update-insights` | Check the health of published EAS Update: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA us... |
+| `expo-eas-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
+| `expo-expo-animation` | Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thr... |
+| `expo-expo-app-clip` | Add an iOS App Clip target to an Expo app. |
+| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
+| `expo-expo-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
+| `expo-expo-design-system` | Build and maintain a design system inside an Expo app - a reusable theme of design tokens (color, spacing, typography, radius, shadow, motion), reu... |
+| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight for internal testing. |
+| `expo-expo-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
+| `expo-expo-examples` | Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ... |
+| `expo-expo-migrate-module` | Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while pr... |
+| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
+| `expo-expo-native-ui` | Build beautiful, native-feeling Expo screens. |
+| `expo-expo-overview` | Entry point and router for every Expo or EAS task. |
+| `expo-expo-project-structure` | Folder structure for a new Expo app. |
+| `expo-expo-router` | Navigation and routing for Expo Router. |
 | `expo-expo-skill-eval` | Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula... |
 | `expo-expo-skill-feedback` | 'Submit feedback on an Expo skill—or Expo itself—and control bundled anonymous usage telemetry (off by default / opt-in). |
-| `expo-expo-ui` | Framework (OSS). |
-| `expo-expo-upgrade` | Framework (OSS). |
-| `expo-expo-web-to-native` | Framework (OSS). |
+| `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android. |
+| `expo-expo-upgrade` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
+| `expo-expo-web-to-native` | Migrate an existing web React app to a native iOS/Android app with Expo. |
 
 ### addyosmani (25 skills)
 
@@ -476,6 +488,27 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `opencode-update-docs` | Update existing project documentation after code changes. |
 | `opencode-update-plan` | Update an existing plan's status, todo list, and phase progress. |
 
+### cloudflare (16 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `cloudflare-agents-sdk` | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
+| `cloudflare-basin` | Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. |
+| `cloudflare-cloudflare` | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. |
+| `cloudflare-cloudflare-email-service` | Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration. |
+| `cloudflare-cloudflare-one` | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. |
+| `cloudflare-cloudflare-one-migrations` | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. |
+| `cloudflare-durable-objects` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
+| `cloudflare-k2` | Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. |
+| `cloudflare-nextjs-on-cloudflare` | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. |
+| `cloudflare-sandbox-migrate-to-next` | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). |
+| `cloudflare-sandbox-next` | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). |
+| `cloudflare-sandbox-stable` | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. |
+| `cloudflare-turnstile-spin` | Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify. |
+| `cloudflare-web-perf` | Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. |
+| `cloudflare-workers-best-practices` | Cloudflare Workers best practices for production applications. |
+| `cloudflare-wrangler` | Run or troubleshoot Wrangler CLI commands and configure Worker projects for local development, Previews, deployment, and Cloudflare resource manage... |
+
 ### google (16 skills)
 
 | Skill | Description |
@@ -496,25 +529,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `google-stitch-loop` | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern |
 | `google-taste-design` | Semantic Design System Skill for Google Stitch. |
 | `google-upload-to-stitch` | Upload local assets (images, mockups, extracted HTML, design markdown) to a Stitch project. |
-
-### cloudflare (14 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `cloudflare-agents-sdk` | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
-| `cloudflare-cloudflare` | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. |
-| `cloudflare-cloudflare-email-service` | Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration. |
-| `cloudflare-cloudflare-one` | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. |
-| `cloudflare-cloudflare-one-migrations` | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. |
-| `cloudflare-durable-objects` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
-| `cloudflare-nextjs-on-cloudflare` | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. |
-| `cloudflare-sandbox-migrate-to-next` | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). |
-| `cloudflare-sandbox-next` | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). |
-| `cloudflare-sandbox-stable` | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. |
-| `cloudflare-turnstile-spin` | Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify. |
-| `cloudflare-web-perf` | Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. |
-| `cloudflare-workers-best-practices` | Cloudflare Workers best practices for production applications. |
-| `cloudflare-wrangler` | Run or troubleshoot Wrangler CLI commands and configure Worker projects for local development, Previews, deployment, and Cloudflare resource manage... |
 
 ### callstack (10 skills)
 
@@ -538,7 +552,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `stripe-connect-recommend` | Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is bui... |
 | `stripe-connect-required-verification-information` | Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account re... |
 | `stripe-metronome` | Guides Metronome usage-based billing integration decisions — event ingestion (single and batch, idempotency, billable metrics), contract design (ra... |
-| `stripe-stripe-apps` | Use when building, modifying, or reviewing a Stripe App — or when the user describes something that implies one (e.g. |
+| `stripe-stripe-apps` | Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. |
 | `stripe-stripe-best-practices` | Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API sele... |
 | `stripe-stripe-directory` | Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them — to p... |
 | `stripe-stripe-docs` | Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. |
@@ -677,7 +691,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `competitors` | When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. |
+| `competitors` | When the user wants to create competitor comparison or alternative pages for SEO and buyer-facing use. |
 
 ### content (1 skills)
 
@@ -695,7 +709,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `copywriting` | When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, ab... |
+| `copywriting` | When the user wants to write, rewrite, or improve marketing copy for any page, including homepage, landing pages, pricing pages, feature pages, abo... |
 
 ### cro (1 skills)
 
@@ -863,13 +877,13 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `sms` | When the user wants to plan, build, or optimize SMS or MMS marketing — including welcome flows, abandoned cart texts, post-purchase, win-back, prom... |
+| `sms` | When the user wants to plan, build, or optimize SMS, MMS, or WhatsApp marketing — including welcome flows, abandoned cart texts, post-purchase, win... |
 
 ### social (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `social` | When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other pl... |
+| `social` | When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, or Facebook, or wants... |
 
 ### systematic (1 skills)
 
