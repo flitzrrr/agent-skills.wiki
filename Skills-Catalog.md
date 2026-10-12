@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-10-05 | **556 skills** across **67 sources**
+> Last updated: 2026-10-12 | **637 skills** across **68 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -276,6 +276,90 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-yara-rule-authoring` | Guides authoring of high-quality YARA-X detection rules for malware identification. |
 | `tob-zeroize-audit` | Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-level anal... |
 
+### SnailSploit (79 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `SnailSploit-offensive-active-directory` | Active Directory attack methodology for internal network red team engagements. |
+| `SnailSploit-offensive-advanced-redteam` | Comprehensive red team operations methodology covering full engagement lifecycle from planning through reporting. |
+| `SnailSploit-offensive-ai-security` | AI/LLM security offensive checklist: prompt injection, jailbreaking, model extraction, training data poisoning, adversarial inputs, LLM-assisted at... |
+| `SnailSploit-offensive-anti-forensics` | Anti-forensics and evidence destruction techniques for red team operators conducting authorized engagements. |
+| `SnailSploit-offensive-api-abuse` | Advanced API exploitation methodology focused on business logic abuse and sophisticated attack patterns that bypass traditional security controls. |
+| `SnailSploit-offensive-api-security` | Comprehensive API security testing methodology covering REST, gRPC, and WebSocket attack surfaces. |
+| `SnailSploit-offensive-basic-exploitation` | Week 5 exploit development curriculum. |
+| `SnailSploit-offensive-bluetooth-ble` | Bluetooth Low Energy (BLE) attack methodology — GATT enumeration, characteristic read/write without auth, pairing downgrade (Just Works forced), LE... |
+| `SnailSploit-offensive-bluetooth-classic` | Bluetooth Classic (BR/EDR) attack methodology — device discovery, service enumeration via SDP, LMP/L2CAP layer attacks, legacy PIN cracking (BlueBo... |
+| `SnailSploit-offensive-bug-identification` | Systematic bug identification methodology: source code review patterns, black-box testing strategies, taint analysis, dangerous function hunting, d... |
+| `SnailSploit-offensive-business-logic` | Business logic vulnerability testing for web/mobile/API engagements. |
+| `SnailSploit-offensive-c2-frameworks` | Command and Control framework deployment, configuration, and operational tradecraft for red team engagements. |
+| `SnailSploit-offensive-cicd-pipeline` | Comprehensive CI/CD pipeline exploitation methodology covering GitHub Actions injection vectors (expression injection via PR titles and issue bodie... |
+| `SnailSploit-offensive-cicd-secrets` | Comprehensive secrets extraction methodology targeting CI/CD environments across all major platforms. |
+| `SnailSploit-offensive-cloud` | Cloud security attack methodology covering AWS, Azure, and GCP. |
+| `SnailSploit-offensive-container-escape` | Container escape and breakout techniques targeting Docker, containerd, and Podman runtimes. |
+| `SnailSploit-offensive-crash-analysis` | Week 4 exploit development curriculum. |
+| `SnailSploit-offensive-crypto-attacks` | Systematic methodology for identifying and exploiting cryptographic implementation weaknesses in real-world applications. |
+| `SnailSploit-offensive-data-exfiltration` | Dense methodology covering DNS exfiltration (dnscat2, iodine, dns2tcp), HTTPS tunneling (domain fronting, CDN abuse, legitimate service channels), ... |
+| `SnailSploit-offensive-deauth-disassoc` | Deauthentication and disassociation attacks against 802.11 networks — targeted single-client deauth for handshake capture, broadcast deauth for DoS... |
+| `SnailSploit-offensive-dependency-confusion` | Deep-dive offensive methodology for dependency confusion and namespace attacks across all major package ecosystems. |
+| `SnailSploit-offensive-deserialization` | Insecure deserialization exploitation across Java, PHP, .NET, Python, Node.js, and Ruby. |
+| `SnailSploit-offensive-edr-evasion` | EDR evasion offensive checklist: hook unhooking (user/kernel), direct syscalls, PPID spoofing, process injection variants, AMSI bypass, ETW patchin... |
+| `SnailSploit-offensive-evil-twin` | Evil Twin / KARMA / Mana access point methodology — rogue AP construction with hostapd-mana / wifiphisher / airgeddon, KARMA universal probe respon... |
+| `SnailSploit-offensive-exploit-dev-course` | Full exploit development course roadmap and syllabus: weekly topics, recommended reading, lab setup, and learning path from vulnerability classes t... |
+| `SnailSploit-offensive-exploit-development` | Exploit development operational guide: environment setup, debugging workflow, PoC development lifecycle, writing reliable exploits, using pwntools/... |
+| `SnailSploit-offensive-fast-checking` | Speed-optimized offensive checklist for rapid assessment: quick-win vulnerability patterns, fast recon shortcuts, automated scanner configurations,... |
+| `SnailSploit-offensive-file-upload` | File upload vulnerability checklist: MIME type bypass, extension bypass, magic byte manipulation, path traversal in filenames, stored XSS via SVG/H... |
+| `SnailSploit-offensive-fuzzing` | Practical offensive fuzzing methodology covering target identification, fuzzer selection (AFL++, libFuzzer, Honggfuzz, Boofuzz, syzkaller), harness... |
+| `SnailSploit-offensive-fuzzing-course` | Week 2 of the exploit development curriculum. |
+| `SnailSploit-offensive-graphql` | Offensive methodology for attacking GraphQL APIs during penetration tests and bug bounty engagements. |
+| `SnailSploit-offensive-idor` | IDOR (Insecure Direct Object Reference) testing checklist: object ID enumeration, horizontal/vertical privilege escalation, GUID predictability, in... |
+| `SnailSploit-offensive-initial-access` | Initial access techniques checklist: phishing (spear/smishing), credential stuffing, exposed service exploitation, supply chain attacks, watering h... |
+| `SnailSploit-offensive-iot` | IoT and embedded device security testing methodology. |
+| `SnailSploit-offensive-jwt` | JWT attack methodology for penetration testers. |
+| `SnailSploit-offensive-k8s-attacks` | Kubernetes cluster attack techniques covering the full attack lifecycle from initial foothold in a pod to cluster-wide compromise. |
+| `SnailSploit-offensive-keylogger-arch` | Low-level keylogger architecture design: kernel driver hooks (WH_KEYBOARD_LL, SetWindowsHookEx), ETW-based input capture, user-mode vs kernel-mode ... |
+| `SnailSploit-offensive-krack-fragattacks` | KRACK (CVE-2017-13077..082) and FragAttacks (CVE-2020-24586..588 + 26139-26147) — key reinstallation, fragmentation, and aggregation attacks agains... |
+| `SnailSploit-offensive-lateral-movement` | Comprehensive lateral movement tradecraft for authorized red team engagements covering credential-based movement (pass-the-hash, pass-the-ticket, o... |
+| `SnailSploit-offensive-linux-privesc` | Comprehensive Linux privilege escalation methodology for offensive security engagements. |
+| `SnailSploit-offensive-lorawan-sub-ghz` | LoRaWAN and sub-GHz (433 / 868 / 915 MHz) attack methodology — LoRaWAN ABP/OTAA join attack, network/session key reuse, frame counter replay, downl... |
+| `SnailSploit-offensive-mitigations` | Security mitigation reference and bypass catalog: ASLR, DEP/NX, RELRO, stack canaries, CFI, sandboxing, seccomp. |
+| `SnailSploit-offensive-mobile` | Mobile (Android + iOS) application penetration testing methodology. |
+| `SnailSploit-offensive-netexec` | Use this skill whenever the user asks about NetExec (nxc) — a network exploitation and post-exploitation tool for Active Directory environments. |
+| `SnailSploit-offensive-network-attacks` | Dense description covering ARP spoofing, LLMNR/NBT-NS/mDNS poisoning, DNS poisoning, MITM attacks, VLAN hopping, DHCP attacks, 802.1X/NAC bypass, I... |
+| `SnailSploit-offensive-oauth` | OAuth 2.0 attack checklist: authorization code interception, redirect_uri bypass, CSRF on OAuth flow, state parameter abuse, open redirector chaini... |
+| `SnailSploit-offensive-open-redirect` | Open redirect vulnerability checklist: parameter identification, bypass techniques (URL encoding, double slashes, CRLF injection, protocol handlers... |
+| `SnailSploit-offensive-osint` | Comprehensive OSINT methodology skill for offensive security, red team intelligence gathering, and bug bounty reconnaissance. |
+| `SnailSploit-offensive-osint-methodology` | Structured OSINT methodology framework: target definition, source selection, collection workflows, data correlation, timeline reconstruction, and r... |
+| `SnailSploit-offensive-parameter-pollution` | HTTP parameter pollution (HPP) checklist: duplicate parameter injection, backend vs frontend parsing differences, WAF bypass via HPP, server-side v... |
+| `SnailSploit-offensive-persistence` | Comprehensive persistence tradecraft for authorized red team engagements covering Windows and Linux mechanisms. |
+| `SnailSploit-offensive-phishing` | Phishing campaign execution methodology for authorized red team engagements. |
+| `SnailSploit-offensive-race-condition` | Race condition (TOCTOU) testing checklist: identifying timing windows, Burp Suite Turbo Intruder, Last-Byte sync technique, rate limit bypass, doub... |
+| `SnailSploit-offensive-rce` | Remote Code Execution testing checklist: OS command injection, SSTI-to-RCE, deserialization RCE, file upload RCE, XXE with SSRF to RCE, RCE via dep... |
+| `SnailSploit-offensive-reporting` | Penetration test and red team report writing methodology. |
+| `SnailSploit-offensive-request-smuggling` | HTTP request smuggling checklist: CL.TE, TE.CL, TE.TE variants, detection with timing and differential responses, WAF bypass, cache poisoning, cred... |
+| `SnailSploit-offensive-shellcode` | Shellcode development reference for offensive security engagements. |
+| `SnailSploit-offensive-social-engineering` | Social engineering attack techniques beyond email phishing for authorized red team and physical penetration testing engagements. |
+| `SnailSploit-offensive-sqli` | SQL injection testing skill for offensive security assessments and bug bounty hunting. |
+| `SnailSploit-offensive-ssrf` | Server-Side Request Forgery testing checklist: SSRF discovery, blind SSRF with out-of-band, cloud metadata endpoints (AWS/GCP/Azure), SSRF filter b... |
+| `SnailSploit-offensive-ssti` | Dense description covering Server-Side Template Injection across Jinja2, Twig, Freemarker, Velocity, Pebble, Smarty, Mako, Handlebars, ERB, Thymele... |
+| `SnailSploit-offensive-supply-chain` | Comprehensive offensive methodology for software supply chain attacks covering the full kill chain from reconnaissance through exploitation. |
+| `SnailSploit-offensive-tls-attacks` | Comprehensive methodology for auditing and exploiting TLS/SSL implementations and misconfigurations across network services and mobile applications. |
+| `SnailSploit-offensive-toctou` | Time-of-Check / Time-of-Use (TOCTOU) race condition exploitation methodology across binary, kernel, filesystem, web, and container layers. |
+| `SnailSploit-offensive-vuln-classes` | Exploit development curriculum covering core vulnerability classes with real-world CVE case studies: stack/heap buffer overflows, use-after-free, i... |
+| `SnailSploit-offensive-waf-bypass` | WAF bypass techniques checklist: encoding bypass (URL/HTML/Unicode/double encoding), case variation, comment injection, HTTP header manipulation, c... |
+| `SnailSploit-offensive-wifi` | Wireless / 802.11 attack methodology for red team engagements and wireless security assessments. |
+| `SnailSploit-offensive-wifi-recon` | Wi-Fi reconnaissance methodology — adapter selection, monitor mode and packet injection setup, regulatory domain handling, multi-band airspace mapp... |
+| `SnailSploit-offensive-windows-boundaries` | Windows security boundary taxonomy and attack surface enumeration: kernel/user boundary, sandbox boundaries (LPAC, AppContainer), COM/RPC boundarie... |
+| `SnailSploit-offensive-windows-mitigations` | Deep-dive on Windows exploit mitigations: ASLR, DEP/NX, CFG, CET/Shadow Stack, SEHOP, Heap Guard, ACG, Arbitrary Code Guard. |
+| `SnailSploit-offensive-windows-privesc` | Comprehensive Windows privilege escalation methodology for offensive security engagements. |
+| `SnailSploit-offensive-wpa-enterprise` | WPA/WPA2/WPA3-Enterprise (802.1X / EAP) attack methodology — EAP method identification (PEAP-MSCHAPv2, EAP-TTLS, EAP-TLS, EAP-GTC, EAP-PWD, EAP-FAS... |
+| `SnailSploit-offensive-wpa2-psk` | WPA/WPA2-PSK attack methodology — four-way handshake capture via targeted deauthentication, PMKID attacks (no client required), hcxdumptool / hcxpc... |
+| `SnailSploit-offensive-wpa3-sae` | WPA3 / SAE (Simultaneous Authentication of Equals) attack methodology — transition-mode (mixed WPA2/WPA3) downgrade, Dragonblood side-channel attac... |
+| `SnailSploit-offensive-wps` | WPS (Wi-Fi Protected Setup) PIN attack methodology — Pixie Dust offline attack against vulnerable chipsets (Ralink, Realtek, Broadcom, MediaTek), o... |
+| `SnailSploit-offensive-xss` | Cross-Site Scripting testing checklist: stored/reflected/DOM/blind XSS discovery, polyglot payloads, CSP bypass, XSS filter bypass, event handler i... |
+| `SnailSploit-offensive-xxe` | XML External Entity injection testing checklist: classic XXE, blind XXE (out-of-band), XXE via file upload (SVG/docx), XXE in SOAP/REST, error-base... |
+| `SnailSploit-offensive-z-wave` | Z-Wave attack methodology — sniffing with Z-Force / EZ-Wave / RTL-SDR + ZniffMobile, S0 (legacy) network-key derivation flaw and key reuse, S2 (mod... |
+| `SnailSploit-offensive-zigbee-thread-matter` | Zigbee, Thread, and Matter mesh-protocol attack methodology — IEEE 802.15.4 sniffing with TI CC2531 / CC2540 / Sonoff Zigbee Dongle E, KillerBee to... |
+
 ### sentry (28 skills)
 
 | Skill | Description |
@@ -443,6 +527,29 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `aws-sqs` | AWS SQS message queue service for decoupled architectures. |
 | `aws-step-functions` | AWS Step Functions workflow orchestration with state machines. |
 
+### cloudflare (18 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `cloudflare-agents-sdk` | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
+| `cloudflare-basin` | Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. |
+| `cloudflare-cf-cli` | Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. |
+| `cloudflare-cloudflare` | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. |
+| `cloudflare-cloudflare-email-service` | Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration. |
+| `cloudflare-cloudflare-one` | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. |
+| `cloudflare-cloudflare-one-migrations` | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. |
+| `cloudflare-durable-objects` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
+| `cloudflare-k2` | Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. |
+| `cloudflare-nextjs-on-cloudflare` | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. |
+| `cloudflare-sandbox-migrate-to-next` | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). |
+| `cloudflare-sandbox-next` | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). |
+| `cloudflare-sandbox-stable` | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. |
+| `cloudflare-turnstile-spin` | Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify. |
+| `cloudflare-web-perf` | Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. |
+| `cloudflare-workers-best-practices` | Cloudflare Workers best practices for production applications. |
+| `cloudflare-workers-profiling` | Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. |
+| `cloudflare-wrangler` | Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development... |
+
 ### MoizIbnYousaf (18 skills)
 
 | Skill | Description |
@@ -487,27 +594,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `opencode-review-plan` | Independent review of a plan against its requirements, scope, and completeness. |
 | `opencode-update-docs` | Update existing project documentation after code changes. |
 | `opencode-update-plan` | Update an existing plan's status, todo list, and phase progress. |
-
-### cloudflare (16 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `cloudflare-agents-sdk` | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
-| `cloudflare-basin` | Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. |
-| `cloudflare-cloudflare` | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. |
-| `cloudflare-cloudflare-email-service` | Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration. |
-| `cloudflare-cloudflare-one` | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. |
-| `cloudflare-cloudflare-one-migrations` | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. |
-| `cloudflare-durable-objects` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
-| `cloudflare-k2` | Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. |
-| `cloudflare-nextjs-on-cloudflare` | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. |
-| `cloudflare-sandbox-migrate-to-next` | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). |
-| `cloudflare-sandbox-next` | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). |
-| `cloudflare-sandbox-stable` | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. |
-| `cloudflare-turnstile-spin` | Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify. |
-| `cloudflare-web-perf` | Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. |
-| `cloudflare-workers-best-practices` | Cloudflare Workers best practices for production applications. |
-| `cloudflare-wrangler` | Run or troubleshoot Wrangler CLI commands and configure Worker projects for local development, Previews, deployment, and Cloudflare resource manage... |
 
 ### google (16 skills)
 
@@ -673,7 +759,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `cold-email` | Write B2B cold emails and follow-up sequences that get replies. |
+| `cold-email` | Write and run B2B cold outbound that gets replies, from cold emails and follow-ups to sending setup, LinkedIn, multichannel cadences, and reply han... |
 
 ### community (1 skills)
 
@@ -829,7 +915,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `prospecting` | When the user wants to find, qualify, and build a list of prospects to reach out to — across B2B SaaS, general B2B, or local small businesses. |
+| `prospecting` | When the user wants to find, qualify, and build a list of prospects to reach out to, across B2B SaaS, general B2B, or local small businesses. |
 
 ### public (1 skills)
 
