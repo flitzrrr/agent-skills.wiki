@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-10-19 | **639 skills** across **68 sources**
+> Last updated: 2026-10-26 | **653 skills** across **70 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -188,11 +188,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-what-if-oracle` | Supports structured what-if scenario analysis for research planning, experimental contingencies, and scientific project decisions. |
 | `scientific-zarr-python` | Stores and queries chunked N-D scientific arrays with Zarr-Python 3, including codecs, sharding, S3/GCS storage, and NumPy/Dask/Xarray integration. |
 
-### tob (83 skills)
+### tob (95 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `tob-address-sanitizer` | Builds and runs code under AddressSanitizer to catch buffer overflows, use-after-free, and other memory errors during fuzzing or tests. |
+| `tob-adjudicate-regression` | Use when deciding whether source and live reproduction evidence establish a new regression or an exclusion. |
 | `tob-aflpp` | Sets up and runs AFL++ for multi-core fuzzing of C/C++ projects built with afl-clang-fast or afl-gcc-fast. |
 | `tob-agentic-actions-auditor` | Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and G... |
 | `tob-algorand-vulnerability-scanner` | Scans Algorand smart contracts for 11 common vulnerabilities including rekeying attacks, unchecked transaction fees, missing field validations, and... |
@@ -230,6 +231,8 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-graph-evolution` | Compares Trailmark code graphs at two source code snapshots (git commits, tags, or directories) to surface security-relevant structural changes. |
 | `tob-guidelines-advisor` | Smart contract development advisor based on Trail of Bits' best practices. |
 | `tob-harness-writing` | Designs and improves fuzzing harnesses for C/C++ and Rust. |
+| `tob-hunt-regressions` | Use when discovering possible regressions from a pinned change and its callers before reproduction. |
+| `tob-implement-patch` | Use when a confirmed local bug needs an invariant-level fix, variant search, tests, and one local commit. |
 | `tob-interpreting-culture-index` | Interprets Culture Index (CI) surveys, behavioral profiles, and personality assessment data. |
 | `tob-let-fate-decide` | Draws the 12 Houses of the Zodiac Tarot spread to inject entropy into planning when prompts are vague, ambiguous, or casually delegated. |
 | `tob-libafl` | Builds custom fuzzers with LibAFL, the modular Rust fuzzing library. |
@@ -240,9 +243,17 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-mutation-testing` | Configures mewt or muton campaigns, analyzes surviving mutants, and investigates bugs exposed by testing gaps. |
 | `tob-open-sourcing` | This skill should be used when the user asks to "open source this project", "prepare this repository for public release", "make this repo public", ... |
 | `tob-ossfuzz` | Enrolls a project in OSS-Fuzz, Google's free continuous fuzzing service for open source, and drives it locally. |
+| `tob-patching-bugs` | Use when a known bug or falsifiable bug hypothesis in a local codebase needs a patch commit and reviewable proof report. |
 | `tob-post-patch-validation` | Validates security patches with reproducible baseline-versus-patched evidence, including original exploits, root-cause variants, behavior preservat... |
 | `tob-pr-improver` | Runs an autonomous review-and-fix improvement loop over the current branch's changes until a PR review comes back clean, scoped mechanically to the... |
+| `tob-prepare-regression` | Use when pinning before/after sources and collecting PR or commit context for a regression investigation. |
 | `tob-property-based-testing` | Writes, reviews, and debugs property-based tests — Hypothesis, fast-check, proptest, jqwik, rapid, and Echidna or Medusa for Solidity invariants. |
+| `tob-prove-patch` | Use when a local security patch commit needs independent scoped and three-arm proof. |
+| `tob-regression-hunt` | Use when investigating regressions in PRs or commits, coordinating a regression campaign, or resuming saved progress. |
+| `tob-replay-regression` | Use when independently verifying a supplied PoC against fresh live before/after deployments. |
+| `tob-report-regressions` | Use when assembling or refreshing an evidence-linked regression report from saved campaign decisions. |
+| `tob-reproduce-bug` | Use when a named runtime or compiler bug in a local repository needs independent reproduction. |
+| `tob-reproduce-regression` | Use when deploying before/after systems and building a live-system PoC for a regression candidate. |
 | `tob-review-walkthrough` | Generates an interactive HTML walkthrough for reviewing code changes. |
 | `tob-rust-review` | Performs comprehensive Rust security review for safe/unsafe boundary issues, memory safety in unsafe blocks, concurrency hazards, panic-induced DoS... |
 | `tob-ruzzy` | Sets up and runs Ruzzy, Trail of Bits' coverage-guided Ruby fuzzer and the only production-ready one for the language. |
@@ -268,6 +279,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-trailmark-structural` | Runs full Trailmark structural analysis by building a graph, running `preanalysis()`, and reporting hotspots, taint, blast radius, privilege bounda... |
 | `tob-trailmark-summary` | Runs a Trailmark summary analysis on a codebase. |
 | `tob-trailmark-variant-neighborhood` | Expands one confirmed or suspected vulnerability into a Trailmark graph neighborhood of variant candidates by finding sibling functions, shared cal... |
+| `tob-validate-bug` | Use when a bug PoC package needs an independent rerun and judgment before patching. |
 | `tob-variant-analysis` | Hunts for the other instances of a bug already found — the variants of one root cause across a codebase. |
 | `tob-vector-forge` | Mutation-driven test vector generation. |
 | `tob-vulnerability-triage-brocards` | This skill should be used when the user asks to "triage a vulnerability report", "assess a CVE", "evaluate a bug bounty submission", "decide if a f... |
@@ -360,7 +372,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `SnailSploit-offensive-z-wave` | Z-Wave attack methodology — sniffing with Z-Force / EZ-Wave / RTL-SDR + ZniffMobile, S0 (legacy) network-key derivation flaw and key reuse, S2 (mod... |
 | `SnailSploit-offensive-zigbee-thread-matter` | Zigbee, Thread, and Matter mesh-protocol attack methodology — IEEE 802.15.4 sniffing with TI CC2531 / CC2540 / Sonoff Zigbee Dongle E, KillerBee to... |
 
-### sentry (29 skills)
+### sentry (30 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -386,6 +398,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-presentation-creator` | Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding. |
 | `sentry-prompt-optimizer` | Creates, optimizes, and iteratively refines agent prompts, system prompts, developer prompts, and reusable prompt templates. |
 | `sentry-secret-serialization` | 'Finds secrets, tokens, passwords, and API keys that can leak through generated serialization: Python dataclass repr and asdict, attrs, pydantic mo... |
+| `sentry-security-model` | Define, review, or update SECURITY_MODEL.md files that tell security review tools a repository's threat model, trust boundaries, invariants, report... |
 | `sentry-security-review` | Security code review for vulnerabilities. |
 | `sentry-skill-scanner` | Scan agent skills for security issues. |
 | `sentry-skill-writer` | Create, synthesize, and iteratively improve agent skills following the Agent Skills specification. |
@@ -393,37 +406,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-sred-work-summary` | Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED proj... |
 | `sentry-triage-frontend-issues` | Triage new issues in the Sentry `javascript` project by archiving non-actionable noise. |
 | `sentry-typing-exclusion-worker` | Python typing exclusion worker: remove assigned mypy exclusion modules in small scoped batches, fix typing issues, run validation, and produce a st... |
-
-### expo (26 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `expo-eas-app-stores` | Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. |
-| `expo-eas-hosting` | Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, run eas deploy for production and PR preview URLs, manage e... |
-| `expo-eas-observe` | Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInte... |
-| `expo-eas-simulator` | Run and control a user's app on a remote iOS/Android simulator hosted on EAS cloud. |
-| `expo-eas-update` | Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. |
-| `expo-eas-update-insights` | Check the health of published EAS Update: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA us... |
-| `expo-eas-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
-| `expo-expo-animation` | Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thr... |
-| `expo-expo-app-clip` | Add an iOS App Clip target to an Expo app. |
-| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
-| `expo-expo-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
-| `expo-expo-design-system` | Build and maintain a design system inside an Expo app - a reusable theme of design tokens (color, spacing, typography, radius, shadow, motion), reu... |
-| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight for internal testing. |
-| `expo-expo-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
-| `expo-expo-examples` | Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ... |
-| `expo-expo-migrate-module` | Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while pr... |
-| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
-| `expo-expo-native-ui` | Build beautiful, native-feeling Expo screens. |
-| `expo-expo-overview` | Entry point and router for every Expo or EAS task. |
-| `expo-expo-project-structure` | Folder structure for a new Expo app. |
-| `expo-expo-router` | Navigation and routing for Expo Router. |
-| `expo-expo-skill-eval` | Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula... |
-| `expo-expo-skill-feedback` | 'Submit feedback on an Expo skill—or Expo itself—and control bundled anonymous usage telemetry (off by default / opt-in). |
-| `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android. |
-| `expo-expo-upgrade` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
-| `expo-expo-web-to-native` | Migrate an existing web React app to a native iOS/Android app with Expo. |
 
 ### addyosmani (25 skills)
 
@@ -454,6 +436,36 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-spec-driven-development` | Creates specs before coding. |
 | `addyosmani-test-driven-development` | Drives development with tests using the red-green-refactor loop. |
 | `addyosmani-using-agent-skills` | Discovers and invokes agent skills. |
+
+### expo (25 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `expo-eas-app-stores` | Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. |
+| `expo-eas-hosting` | Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, run eas deploy for production and PR preview URLs, manage e... |
+| `expo-eas-observe` | Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInte... |
+| `expo-eas-simulator` | Run and control a user's app on a remote iOS/Android simulator hosted on EAS cloud. |
+| `expo-eas-update` | Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. |
+| `expo-eas-update-insights` | Check the health of published EAS Update: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA us... |
+| `expo-eas-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
+| `expo-expo-animation` | Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thr... |
+| `expo-expo-app-clip` | Add an iOS App Clip target to an Expo app. |
+| `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
+| `expo-expo-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
+| `expo-expo-design-system` | Build and maintain a design system inside an Expo app - a reusable theme of design tokens (color, spacing, typography, radius, shadow, motion), reu... |
+| `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight for internal testing. |
+| `expo-expo-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
+| `expo-expo-examples` | Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ... |
+| `expo-expo-migrate-module` | Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while pr... |
+| `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
+| `expo-expo-native-ui` | Build beautiful, native-feeling Expo screens. |
+| `expo-expo-overview` | Entry point and router for every Expo or EAS task. |
+| `expo-expo-project-structure` | Folder structure for a new Expo app. |
+| `expo-expo-router` | Navigation and routing for Expo Router. |
+| `expo-expo-skill-eval` | Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula... |
+| `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android. |
+| `expo-expo-upgrade` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
+| `expo-expo-web-to-native` | Migrate an existing web React app to a native iOS/Android app with Expo. |
 
 ### anthropic (20 skills)
 
@@ -787,6 +799,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 |-------|-------------|
 | `content-strategy` | When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. |
 
+### conversion (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `conversion-tracking` | Set up, audit, verify, or fix website conversion tracking. |
+
 ### copy (1 skills)
 
 | Skill | Description |
@@ -876,6 +894,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `lead-magnets` | When the user wants to create, plan, or optimize a lead magnet for email capture or lead generation. |
+
+### link (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `link-building` | When the user wants to earn backlinks or third-party mentions that lift rankings and AI citations. |
 
 ### offers (1 skills)
 
