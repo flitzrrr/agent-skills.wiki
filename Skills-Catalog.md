@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-10-26 | **653 skills** across **70 sources**
+> Last updated: 2026-11-02 | **654 skills** across **71 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -954,6 +954,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `referrals` | When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy. |
+
+### reverse (1 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `reverse-engineer-marketing` | When the user wants to reverse engineer how another company grew and copy what worked. |
 
 ### revops (1 skills)
 
