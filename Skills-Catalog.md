@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-11-02 | **654 skills** across **71 sources**
+> Last updated: 2026-11-09 | **659 skills** across **71 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -188,7 +188,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-what-if-oracle` | Supports structured what-if scenario analysis for research planning, experimental contingencies, and scientific project decisions. |
 | `scientific-zarr-python` | Stores and queries chunked N-D scientific arrays with Zarr-Python 3, including codecs, sharding, S3/GCS storage, and NumPy/Dask/Xarray integration. |
 
-### tob (95 skills)
+### tob (96 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -214,6 +214,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-cosmos-vulnerability-scanner` | Scans Cosmos SDK blockchain modules and CosmWasm contracts for consensus-critical vulnerabilities — chain halts, fund loss, state divergence. |
 | `tob-coverage-analysis` | Measures and interprets what a fuzzing campaign actually reaches, using llvm-cov, lcov, or a fuzzer's own coverage output. |
 | `tob-crypto-protocol-diagram` | Extracts protocol message flow from source code, RFCs, academic papers, pseudocode, informal prose, ProVerif (.pv), or Tamarin (.spthy) models and ... |
+| `tob-cvss-scoring` | Produces CVSS v4.0 vector strings from plain-text vulnerability descriptions by systematically evaluating base metrics. |
 | `tob-devcontainer-setup` | Creates devcontainers with Claude Code, language-specific tooling (Python/Node/Rust/Go), and persistent volumes. |
 | `tob-diagramming-code` | Generates Mermaid diagrams from Trailmark code graphs. |
 | `tob-differential-review` | Performs security-focused differential review of code changes. |
@@ -372,13 +373,14 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `SnailSploit-offensive-z-wave` | Z-Wave attack methodology — sniffing with Z-Force / EZ-Wave / RTL-SDR + ZniffMobile, S0 (legacy) network-key derivation flaw and key reuse, S2 (mod... |
 | `SnailSploit-offensive-zigbee-thread-matter` | Zigbee, Thread, and Matter mesh-protocol attack methodology — IEEE 802.15.4 sniffing with TI CC2531 / CC2540 / Sonoff Zigbee Dongle E, KillerBee to... |
 
-### sentry (30 skills)
+### sentry (31 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `sentry-agents-md` | Creates and maintains concise AGENTS.md and CLAUDE.md project instruction files. |
 | `sentry-blog-writing-guide` | Write, review, and improve blog posts for the Sentry engineering blog following Sentry's specific writing standards, voice, and quality bar. |
 | `sentry-brand-guidelines` | Write copy following Sentry brand guidelines. |
+| `sentry-browse-local-sentry` | Connects an agent's browser to a local Sentry dev server (dev-ui on *.dev.getsentry.net or the full devserver). |
 | `sentry-claude-settings-audit` | Analyze a repository to generate recommended Claude Code settings.json permissions. |
 | `sentry-code-review` | Perform code reviews following Sentry engineering practices. |
 | `sentry-code-simplifier` | Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. |
@@ -467,6 +469,33 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `expo-expo-upgrade` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
 | `expo-expo-web-to-native` | Migrate an existing web React app to a native iOS/Android app with Expo. |
 
+### cloudflare (22 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `cloudflare-agents-sdk` | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
+| `cloudflare-basin` | Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. |
+| `cloudflare-cf-cli` | Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. |
+| `cloudflare-cloudflare` | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. |
+| `cloudflare-cloudflare-app-bootstrap` | Get a Cloudflare Workers app to a working local request by connecting its bindings, secrets, and initial data, then verifying real application beha... |
+| `cloudflare-cloudflare-email-service` | Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration. |
+| `cloudflare-cloudflare-one` | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. |
+| `cloudflare-cloudflare-one-migrations` | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. |
+| `cloudflare-durable-objects` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
+| `cloudflare-frameworks-on-cloudflare` | Build, migrate, and deploy web-framework applications on Cloudflare Workers. |
+| `cloudflare-gateway-workers` | Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gate... |
+| `cloudflare-k2` | Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. |
+| `cloudflare-nextjs-on-cloudflare` | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. |
+| `cloudflare-sandbox-migrate-to-next` | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). |
+| `cloudflare-sandbox-next` | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). |
+| `cloudflare-sandbox-stable` | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. |
+| `cloudflare-turnstile-spin` | Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify. |
+| `cloudflare-web-perf` | Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. |
+| `cloudflare-workers-best-practices` | Cloudflare Workers best practices for production applications. |
+| `cloudflare-workers-development` | Run, inspect, and debug Cloudflare Workers during local development with cf dev, wrangler dev, or the Cloudflare Vite plugin, using Local Explorer ... |
+| `cloudflare-workers-profiling` | Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. |
+| `cloudflare-wrangler` | Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development... |
+
 ### anthropic (20 skills)
 
 | Skill | Description |
@@ -516,30 +545,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `hashicorp-terraform-style-guide` | Generate Terraform HCL code following HashiCorp's official style conventions and best practices. |
 | `hashicorp-terraform-test` | Comprehensive guide for writing and running Terraform tests. |
 | `hashicorp-windows-builder` | Build Windows images with Packer using WinRM communicator and PowerShell provisioners. |
-
-### cloudflare (19 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `cloudflare-agents-sdk` | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
-| `cloudflare-basin` | Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. |
-| `cloudflare-cf-cli` | Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. |
-| `cloudflare-cloudflare` | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. |
-| `cloudflare-cloudflare-email-service` | Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration. |
-| `cloudflare-cloudflare-one` | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. |
-| `cloudflare-cloudflare-one-migrations` | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. |
-| `cloudflare-durable-objects` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
-| `cloudflare-gateway-workers` | Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gate... |
-| `cloudflare-k2` | Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. |
-| `cloudflare-nextjs-on-cloudflare` | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. |
-| `cloudflare-sandbox-migrate-to-next` | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). |
-| `cloudflare-sandbox-next` | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). |
-| `cloudflare-sandbox-stable` | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. |
-| `cloudflare-turnstile-spin` | Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify. |
-| `cloudflare-web-perf` | Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. |
-| `cloudflare-workers-best-practices` | Cloudflare Workers best practices for production applications. |
-| `cloudflare-workers-profiling` | Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. |
-| `cloudflare-wrangler` | Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development... |
 
 ### aws (18 skills)
 
