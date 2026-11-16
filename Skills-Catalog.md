@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-11-09 | **659 skills** across **71 sources**
+> Last updated: 2026-11-16 | **661 skills** across **71 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -188,7 +188,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-what-if-oracle` | Supports structured what-if scenario analysis for research planning, experimental contingencies, and scientific project decisions. |
 | `scientific-zarr-python` | Stores and queries chunked N-D scientific arrays with Zarr-Python 3, including codecs, sharding, S3/GCS storage, and NumPy/Dask/Xarray integration. |
 
-### tob (96 skills)
+### tob (97 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -271,6 +271,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-spec-to-code-compliance` | Check code against the documentation that specifies it - which requirements hold, which the code contradicts, which are absent, and what the code d... |
 | `tob-substrate-vulnerability-scanner` | Scans Substrate/Polkadot pallets for 7 critical vulnerabilities including arithmetic overflow, panic DoS, incorrect weights, and bad origin checks. |
 | `tob-supply-chain-risk-auditor` | Audits a project's dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned or ... |
+| `tob-taint-trace` | Improves taint-analysis coverage and precision by using Trailmark graphs to repair native source, sink, sanitizer, propagation, and type models, th... |
 | `tob-testing-handbook-generator` | Generates Claude Code skills from the Trail of Bits Testing Handbook (appsec.guide), analyzing handbook pages and emitting SKILL.md files with the ... |
 | `tob-token-integration-analyzer` | Token integration and implementation analyzer based on Trail of Bits' token integration checklist. |
 | `tob-ton-vulnerability-scanner` | Scans TON (The Open Network) smart contracts for 3 critical vulnerabilities including integer-as-boolean misuse, fake Jetton contracts, and forward... |
@@ -422,7 +423,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-context-engineering` | Optimizes agent context setup. |
 | `addyosmani-debugging-and-error-recovery` | Guides systematic root-cause debugging. |
 | `addyosmani-deprecation-and-migration` | Manages deprecation and migration. |
-| `addyosmani-documentation-and-adrs` | Records decisions and documentation. |
+| `addyosmani-documentation-and-adrs` | Records decisions and documentation, and detects when documentation has drifted from the code it describes. |
 | `addyosmani-doubt-driven-development` | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. |
 | `addyosmani-frontend-ui-engineering` | Builds production-quality, accessible, responsive user-facing UIs. |
 | `addyosmani-git-workflow-and-versioning` | Structures git workflow practices. |
@@ -446,7 +447,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `expo-eas-app-stores` | Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. |
 | `expo-eas-hosting` | Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, run eas deploy for production and PR preview URLs, manage e... |
 | `expo-eas-observe` | Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInte... |
-| `expo-eas-simulator` | Run and control a user's app on a remote iOS/Android simulator hosted on EAS cloud. |
+| `expo-eas-simulator` | Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). |
 | `expo-eas-update` | Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. |
 | `expo-eas-update-insights` | Check the health of published EAS Update: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA us... |
 | `expo-eas-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
@@ -635,6 +636,22 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `google-taste-design` | Semantic Design System Skill for Google Stitch. |
 | `google-upload-to-stitch` | Upload local assets (images, mockups, extracted HTML, design markdown) to a Stitch project. |
 
+### stripe (11 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `stripe-connect-recommend` | Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is bui... |
+| `stripe-connect-required-verification-information` | Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account re... |
+| `stripe-metronome` | Guides Metronome usage-based billing integration decisions — event ingestion (single and batch, idempotency, billable metrics), contract design (ra... |
+| `stripe-stripe-apps` | Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. |
+| `stripe-stripe-best-practices` | Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API sele... |
+| `stripe-stripe-directory` | Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them — to p... |
+| `stripe-stripe-docs` | Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. |
+| `stripe-stripe-implementation-planner` | Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. |
+| `stripe-stripe-pay` | Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Strip... |
+| `stripe-stripe-projects` | Use when the user wants to provision infrastructure or third-party services using Stripe Projects. |
+| `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions, webhook endpoints, server-side SDKs, Stripe.js, and mobile SDKs |
+
 ### callstack (10 skills)
 
 | Skill | Description |
@@ -649,21 +666,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `callstack-upgrading-react-native` | Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and... |
 | `callstack-validate-skills` | Validates skills in this repo against agentskills.io spec and Claude Code best practices. |
 | `callstack-writing-user-docs` | House style for user-facing documentation — voice, scope, structure, and what to leave out. |
-
-### stripe (10 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `stripe-connect-recommend` | Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is bui... |
-| `stripe-connect-required-verification-information` | Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account re... |
-| `stripe-metronome` | Guides Metronome usage-based billing integration decisions — event ingestion (single and batch, idempotency, billable metrics), contract design (ra... |
-| `stripe-stripe-apps` | Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. |
-| `stripe-stripe-best-practices` | Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API sele... |
-| `stripe-stripe-directory` | Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them — to p... |
-| `stripe-stripe-docs` | Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. |
-| `stripe-stripe-pay` | Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Strip... |
-| `stripe-stripe-projects` | Use when the user wants to provision infrastructure or third-party services using Stripe Projects. |
-| `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions, webhook endpoints, server-side SDKs, Stripe.js, and mobile SDKs |
 
 ### vercel (9 skills)
 
@@ -693,25 +695,25 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `marketing-council` | When the user wants multiple expert perspectives on a marketing question — a simulated board of advisors staffed by legendary marketers (Seth Godin... |
-| `marketing-ideas` | When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. |
-| `marketing-loops` | When the user wants to set up a recurring, self-running marketing workflow — a repeatable loop an AI agent runs on a cadence (weekly, daily, on a t... |
-| `marketing-plan` | When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. |
-| `marketing-psychology` | When the user wants to apply psychological principles, mental models, or behavioral science to marketing. |
+| `marketing-council` | When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it: a simulated board (Seth Godin,... |
+| `marketing-ideas` | When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or the next customers with littl... |
+| `marketing-loops` | When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, r... |
+| `marketing-plan` | When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or priori... |
+| `marketing-psychology` | When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is hones... |
 
 ### product (2 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `product-description-seo` | End-to-end skill for SEO-optimized product descriptions: inventory analysis, generation, quality assurance, catalog update, and deployment. |
-| `product-marketing` | When the user wants to create or update their product marketing context document. |
+| `product-marketing` | When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether pos... |
 
 ### seo (2 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `seo` | Deterministic LLM-first SEO audits for websites, blog posts, and GitHub repositories. |
-| `seo-audit` | When the user wants to audit, review, or diagnose SEO issues on their site. |
+| `seo-audit` | When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redi... |
 
 ### supabase (2 skills)
 
@@ -724,121 +726,121 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `ab-testing` | When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. |
+| `ab-testing` | When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this w... |
 
 ### ad (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `ad-creative` | When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advert... |
+| `ad-creative` | When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Goo... |
 
 ### ads (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `ads` | When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. |
+| `ads` | When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel ... |
 
 ### ai (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `ai-seo` | When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. |
+| `ai-seo` | When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which conten... |
 
 ### analytics (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `analytics` | When the user wants to set up, improve, or audit analytics tracking and measurement. |
+| `analytics` | When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tra... |
 
 ### aso (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `aso` | When the user wants to audit or optimize an App Store or Google Play listing. |
+| `aso` | When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why download... |
 
 ### attribution (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `attribution` | When the user wants to figure out which marketing actually drives conversions and revenue, choose or interpret an attribution model, or reconcile c... |
+| `attribution` | When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to cred... |
 
 ### churn (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `churn-prevention` | When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies. |
+| `churn-prevention` | When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save off... |
 
 ### co (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `co-marketing` | When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities. |
+| `co-marketing` | When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and lea... |
 
 ### cold (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `cold-email` | Write and run B2B cold outbound that gets replies, from cold emails and follow-ups to sending setup, LinkedIn, multichannel cadences, and reply han... |
+| `cold-email` | When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or why nobody replies: cold e... |
 
 ### community (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `community-marketing` | Build and leverage online communities to drive product growth and brand loyalty. |
+| `community-marketing` | When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Dis... |
 
 ### competitor (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `competitor-profiling` | When the user wants to research, profile, or analyze competitors from their URLs. |
+| `competitor-profiling` | When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about t... |
 
 ### competitors (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `competitors` | When the user wants to create competitor comparison or alternative pages for SEO and buyer-facing use. |
+| `competitors` | When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public p... |
 
 ### content (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `content-strategy` | When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. |
+| `content-strategy` | When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic cluste... |
 
 ### conversion (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `conversion-tracking` | Set up, audit, verify, or fix website conversion tracking. |
+| `conversion-tracking` | When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missin... |
 
 ### copy (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `copy-editing` | When the user wants to edit, review, or improve existing marketing copy, or refresh outdated content. |
+| `copy-editing` | When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting ... |
 
 ### copywriting (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `copywriting` | When the user wants to write, rewrite, or improve marketing copy for any page, including homepage, landing pages, pricing pages, feature pages, abo... |
+| `copywriting` | When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. |
 
 ### cro (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `cro` | When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing pages,... |
+| `cro` | When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a ... |
 
 ### customer (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `customer-research` | When the user wants to conduct, analyze, or synthesize customer research. |
+| `customer-research` | When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclud... |
 
 ### directory (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `directory-submissions` | When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no-code, or review directories for backlinks, domain rating, and disc... |
+| `directory-submissions` | When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings... |
 
 ### dispatch (1 skills)
 
@@ -850,13 +852,13 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `emails` | When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. |
+| `emails` | When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, on... |
 
 ### events (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `events` | When the user wants to plan, run, sponsor, speak at, or get pipeline from events — webinars, conferences, trade shows, meetups, dinners, workshops,... |
+| `events` | When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths,... |
 
 ### execute (1 skills)
 
@@ -874,139 +876,139 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `free-tools` | When the user wants to plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or brand awareness. |
+| `free-tools` | When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, gra... |
 
 ### image (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `image` | When the user wants to create, generate, edit, or optimize images for marketing — blog heroes, social graphics, product mockups, profile banners, l... |
+| `image` | When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog... |
 
 ### influencer (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `influencer-marketing` | When the user wants to run influencer, creator, or ambassador partnerships to promote their product — finding and vetting partners, structuring dea... |
+| `influencer-marketing` | When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which rights to buy, or whether a spo... |
 
 ### launch (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `launch` | When the user wants to plan a product launch, feature announcement, or release strategy. |
+| `launch` | When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta an... |
 
 ### lead (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `lead-magnets` | When the user wants to create, plan, or optimize a lead magnet for email capture or lead generation. |
+| `lead-magnets` | When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): chec... |
 
 ### link (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `link-building` | When the user wants to earn backlinks or third-party mentions that lift rankings and AI citations. |
+| `link-building` | When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link or whether a link tactic is safe: ... |
 
 ### offers (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `offers` | When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framing, bonus stacking, guarantee d... |
+| `offers` | When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, gu... |
 
 ### onboarding (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `onboarding` | When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. |
+| `onboarding` | When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, ... |
 
 ### paywalls (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `paywalls` | When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. |
+| `paywalls` | When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen... |
 
 ### popups (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `popups` | When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. |
+| `popups` | When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will help or annoy and when to sh... |
 
 ### pricing (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `pricing` | When the user wants help with pricing decisions, packaging, or monetization strategy. |
+| `pricing` | When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value ... |
 
 ### programmatic (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `programmatic-seo` | When the user wants to create SEO-driven pages at scale using templates and data. |
+| `programmatic-seo` | When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, compariso... |
 
 ### prospecting (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `prospecting` | When the user wants to find, qualify, and build a list of prospects to reach out to, across B2B SaaS, general B2B, or local small businesses. |
+| `prospecting` | When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers wi... |
 
 ### public (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `public-relations` | When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy (not pull requests). |
+| `public-relations` | When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches,... |
 
 ### referrals (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `referrals` | When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy. |
+| `referrals` | When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a... |
 
 ### reverse (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `reverse-engineer-marketing` | When the user wants to reverse engineer how another company grew and copy what worked. |
+| `reverse-engineer-marketing` | When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a dated log of their moves against t... |
 
 ### revops (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `revops` | When the user wants help with revenue operations, lead lifecycle management, or marketing-to-sales handoff processes. |
+| `revops` | When the user wants to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disagree on lead quality: lifec... |
 
 ### sales (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `sales-enablement` | When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. |
+| `sales-enablement` | When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, ob... |
 
 ### schema (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `schema` | When the user wants to add, fix, or optimize schema markup and structured data on their site. |
+| `schema` | When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, re... |
 
 ### signup (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `signup` | When the user wants to optimize signup, registration, account creation, or trial activation flows. |
+| `signup` | When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or whether to require a card: SSO and ... |
 
 ### site (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `site-architecture` | When the user wants to plan, map, or restructure their website's page hierarchy, navigation, URL structure, or internal linking. |
+| `site-architecture` | When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structur... |
 
 ### sms (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `sms` | When the user wants to plan, build, or optimize SMS, MMS, or WhatsApp marketing — including welcome flows, abandoned cart texts, post-purchase, win... |
+| `sms` | When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and pro... |
 
 ### social (1 skills)
 
 | Skill | Description |
 |-------|-------------|
-| `social` | When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, or Facebook, or wants... |
+| `social` | When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from wh... |
 
 ### systematic (1 skills)
 
@@ -1018,5 +1020,5 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `video` | When the user wants to create, generate, or produce video content using AI tools or programmatic frameworks. |
+| `video` | When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or ... |
 
