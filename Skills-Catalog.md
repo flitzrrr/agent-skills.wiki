@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-11-16 | **661 skills** across **71 sources**
+> Last updated: 2026-11-23 | **662 skills** across **71 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -410,10 +410,11 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-triage-frontend-issues` | Triage new issues in the Sentry `javascript` project by archiving non-actionable noise. |
 | `sentry-typing-exclusion-worker` | Python typing exclusion worker: remove assigned mypy exclusion modules in small scoped batches, fix typing issues, run validation, and produce a st... |
 
-### addyosmani (25 skills)
+### addyosmani (26 skills)
 
 | Skill | Description |
 |-------|-------------|
+| `addyosmani-accessibility-engineering` | Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. |
 | `addyosmani-api-and-interface-design` | Guides stable API and interface design. |
 | `addyosmani-browser-testing-with-devtools` | Tests in real browsers via Chrome DevTools MCP. |
 | `addyosmani-ci-cd-and-automation` | Automates CI/CD pipeline setup. |
@@ -445,7 +446,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | Skill | Description |
 |-------|-------------|
 | `expo-eas-app-stores` | Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. |
-| `expo-eas-hosting` | Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, run eas deploy for production and PR preview URLs, manage e... |
+| `expo-eas-hosting` | Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, deploy to production or PR preview URLs, manage environment... |
 | `expo-eas-observe` | Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInte... |
 | `expo-eas-simulator` | Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). |
 | `expo-eas-update` | Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. |
@@ -454,15 +455,15 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `expo-expo-animation` | Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thr... |
 | `expo-expo-app-clip` | Add an iOS App Clip target to an Expo app. |
 | `expo-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. |
-| `expo-expo-data-fetching` | Use when implementing or debugging ANY network request, API call, or data fetching. |
-| `expo-expo-design-system` | Build and maintain a design system inside an Expo app - a reusable theme of design tokens (color, spacing, typography, radius, shadow, motion), reu... |
+| `expo-expo-data-fetching` | Implement or debug data fetching in Expo apps. |
+| `expo-expo-design-system` | Create or extend an Expo app's theme, design tokens, and reusable component conventions. |
 | `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight for internal testing. |
 | `expo-expo-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
 | `expo-expo-examples` | Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ... |
 | `expo-expo-migrate-module` | Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while pr... |
 | `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
 | `expo-expo-native-ui` | Build beautiful, native-feeling Expo screens. |
-| `expo-expo-overview` | Entry point and router for every Expo or EAS task. |
+| `expo-expo-overview` | Entry point for Expo and EAS tasks. |
 | `expo-expo-project-structure` | Folder structure for a new Expo app. |
 | `expo-expo-router` | Navigation and routing for Expo Router. |
 | `expo-expo-skill-eval` | Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula... |
@@ -645,12 +646,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `stripe-metronome` | Guides Metronome usage-based billing integration decisions — event ingestion (single and batch, idempotency, billable metrics), contract design (ra... |
 | `stripe-stripe-apps` | Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. |
 | `stripe-stripe-best-practices` | Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API sele... |
+| `stripe-stripe-bfcm-dashboard` | Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account,... |
 | `stripe-stripe-directory` | Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them — to p... |
 | `stripe-stripe-docs` | Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. |
 | `stripe-stripe-implementation-planner` | Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. |
 | `stripe-stripe-pay` | Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Strip... |
 | `stripe-stripe-projects` | Use when the user wants to provision infrastructure or third-party services using Stripe Projects. |
-| `stripe-upgrade-stripe` | Guide for upgrading Stripe API versions, webhook endpoints, server-side SDKs, Stripe.js, and mobile SDKs |
 
 ### callstack (10 skills)
 
@@ -906,7 +907,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 
 | Skill | Description |
 |-------|-------------|
-| `link-building` | When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link or whether a link tactic is safe: ... |
+| `link-building` | When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whether a link tactic is safe, or... |
 
 ### offers (1 skills)
 
