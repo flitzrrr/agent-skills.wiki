@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-11-23 | **662 skills** across **71 sources**
+> Last updated: 2026-11-30 | **665 skills** across **71 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -441,13 +441,13 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-test-driven-development` | Drives development with tests using the red-green-refactor loop. |
 | `addyosmani-using-agent-skills` | Discovers and invokes agent skills. |
 
-### expo (25 skills)
+### expo (26 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `expo-eas-app-stores` | Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. |
 | `expo-eas-hosting` | Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, deploy to production or PR preview URLs, manage environment... |
-| `expo-eas-observe` | Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInte... |
+| `expo-eas-observe` | Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInteractive, useObserve, Observ... |
 | `expo-eas-simulator` | Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). |
 | `expo-eas-update` | Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. |
 | `expo-eas-update-insights` | Check the health of published EAS Update: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA us... |
@@ -460,6 +460,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `expo-expo-dev-client` | Build and distribute Expo development clients locally or via TestFlight for internal testing. |
 | `expo-expo-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
 | `expo-expo-examples` | Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ... |
+| `expo-expo-mascot` | Create a customizable 2D mascot for an Expo app. |
 | `expo-expo-migrate-module` | Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while pr... |
 | `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
 | `expo-expo-native-ui` | Build beautiful, native-feeling Expo screens. |
@@ -471,11 +472,12 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `expo-expo-upgrade` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
 | `expo-expo-web-to-native` | Migrate an existing web React app to a native iOS/Android app with Expo. |
 
-### cloudflare (22 skills)
+### cloudflare (24 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `cloudflare-agents-sdk` | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
+| `cloudflare-artifacts` | Build, debug, or review code that uses Cloudflare Artifacts, Git-compatible versioned storage, from Workers, the REST API, or Git clients. |
 | `cloudflare-basin` | Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. |
 | `cloudflare-cf-cli` | Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. |
 | `cloudflare-cloudflare` | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. |
@@ -484,6 +486,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `cloudflare-cloudflare-one` | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. |
 | `cloudflare-cloudflare-one-migrations` | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. |
 | `cloudflare-durable-objects` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
+| `cloudflare-flagship` | Build, debug, or review code that uses Cloudflare Flagship feature flags from Workers, OpenFeature SDKs, the evaluation API, or Wrangler. |
 | `cloudflare-frameworks-on-cloudflare` | Build, migrate, and deploy web-framework applications on Cloudflare Workers. |
 | `cloudflare-gateway-workers` | Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gate... |
 | `cloudflare-k2` | Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. |
