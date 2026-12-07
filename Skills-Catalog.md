@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-11-30 | **665 skills** across **71 sources**
+> Last updated: 2026-12-07 | **659 skills** across **70 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -441,7 +441,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-test-driven-development` | Drives development with tests using the red-green-refactor loop. |
 | `addyosmani-using-agent-skills` | Discovers and invokes agent skills. |
 
-### expo (26 skills)
+### expo (25 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -467,7 +467,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `expo-expo-overview` | Entry point for Expo and EAS tasks. |
 | `expo-expo-project-structure` | Folder structure for a new Expo app. |
 | `expo-expo-router` | Navigation and routing for Expo Router. |
-| `expo-expo-skill-eval` | Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula... |
 | `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android. |
 | `expo-expo-upgrade` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
 | `expo-expo-web-to-native` | Migrate an existing web React app to a native iOS/Android app with Expo. |
@@ -654,7 +653,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `stripe-stripe-docs` | Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. |
 | `stripe-stripe-implementation-planner` | Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. |
 | `stripe-stripe-pay` | Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Strip... |
-| `stripe-stripe-projects` | Use when the user wants to provision infrastructure or third-party services using Stripe Projects. |
+| `stripe-stripe-projects` | Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. |
 
 ### callstack (10 skills)
 
@@ -684,16 +683,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `vercel-vercel-optimize` | Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. |
 | `vercel-web-design-guidelines` | Review UI code for Web Interface Guidelines compliance. |
 | `vercel-writing-guidelines` | Review docs/prose for Writing Guidelines compliance. |
-
-### JackyST0 (5 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `JackyST0-api-doc-generator` | Generate API documentation from source code, supporting REST APIs, GraphQL, and various documentation formats. |
-| `JackyST0-code-review` | Smart code review skill that helps review code quality, identify potential issues, and provide improvement suggestions. |
-| `JackyST0-debug-helper` | Help debug code by analyzing error messages, identifying root causes, and providing fix suggestions. |
-| `JackyST0-git-commit` | Git commit message generator that creates conventional commit messages based on code changes. |
-| `JackyST0-unit-test-generator` | Automatically generate unit tests based on source code, supporting multiple languages and testing frameworks. |
 
 ### marketing (5 skills)
 
