@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-12-07 | **659 skills** across **70 sources**
+> Last updated: 2026-12-15 | **670 skills** across **71 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -188,7 +188,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `scientific-what-if-oracle` | Supports structured what-if scenario analysis for research planning, experimental contingencies, and scientific project decisions. |
 | `scientific-zarr-python` | Stores and queries chunked N-D scientific arrays with Zarr-Python 3, including codecs, sharding, S3/GCS storage, and NumPy/Dask/Xarray integration. |
 
-### tob (97 skills)
+### tob (98 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -239,6 +239,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `tob-libafl` | Builds custom fuzzers with LibAFL, the modular Rust fuzzing library. |
 | `tob-libfuzzer` | Sets up and runs libFuzzer, the coverage-guided fuzzer built into LLVM, on C/C++ code that compiles with Clang. |
 | `tob-mermaid-to-proverif` | Translates Mermaid sequenceDiagrams describing cryptographic protocols into ProVerif formal verification models (.pv files). |
+| `tob-migrate-orjson-to-meteorjson` | Migrates direct Python uses of orjson to meteorjson and identifies packages that still require orjson. |
 | `tob-modern-cpp` | Guides C++ code toward modern idioms (C++20/23/26). |
 | `tob-modern-python` | Configures Python projects with modern tooling (uv, ruff, ty). |
 | `tob-mutation-testing` | Configures mewt or muton campaigns, analyzes surviving mutants, and investigates bugs exposed by testing gaps. |
@@ -374,7 +375,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `SnailSploit-offensive-z-wave` | Z-Wave attack methodology — sniffing with Z-Force / EZ-Wave / RTL-SDR + ZniffMobile, S0 (legacy) network-key derivation flaw and key reuse, S2 (mod... |
 | `SnailSploit-offensive-zigbee-thread-matter` | Zigbee, Thread, and Matter mesh-protocol attack methodology — IEEE 802.15.4 sniffing with TI CC2531 / CC2540 / Sonoff Zigbee Dongle E, KillerBee to... |
 
-### sentry (31 skills)
+### sentry (32 skills)
 
 | Skill | Description |
 |-------|-------------|
@@ -400,6 +401,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `sentry-pr-writer` | Create or refresh reviewer-facing PR titles and descriptions. |
 | `sentry-presentation-creator` | Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding. |
 | `sentry-prompt-optimizer` | Creates, optimizes, and iteratively refines agent prompts, system prompts, developer prompts, and reusable prompt templates. |
+| `sentry-review-loop` | Use when asked to loop on adversarially reviewing something. |
 | `sentry-secret-serialization` | 'Finds secrets, tokens, passwords, and API keys that can leak through generated serialization: Python dataclass repr and asdict, attrs, pydantic mo... |
 | `sentry-security-model` | Define, review, or update SECURITY_MODEL.md files that tell security review tools a repository's threat model, trust boundaries, invariants, report... |
 | `sentry-security-review` | Security code review for vulnerabilities. |
@@ -441,6 +443,36 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `addyosmani-test-driven-development` | Drives development with tests using the red-green-refactor loop. |
 | `addyosmani-using-agent-skills` | Discovers and invokes agent skills. |
 
+### cloudflare (25 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `cloudflare-agents-sdk` | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
+| `cloudflare-artifacts` | Build, debug, or review code that uses Cloudflare Artifacts, Git-compatible versioned storage, from Workers, the REST API, or Git clients. |
+| `cloudflare-basin` | Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. |
+| `cloudflare-cf-cli` | Cloudflare's official cf CLI (1.0, generally available) — the recommended default CLI for all new and existing Cloudflare projects. |
+| `cloudflare-cloudflare` | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. |
+| `cloudflare-cloudflare-app-bootstrap` | Get a Cloudflare Workers app to a working local request by connecting its bindings, secrets, and initial data, then verifying real application beha... |
+| `cloudflare-cloudflare-email-service` | Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration. |
+| `cloudflare-cloudflare-one` | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. |
+| `cloudflare-cloudflare-one-migrations` | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. |
+| `cloudflare-durable-objects` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
+| `cloudflare-flagship` | Build, debug, or review code that uses Cloudflare Flagship feature flags from Workers, OpenFeature SDKs, the evaluation API, or Wrangler. |
+| `cloudflare-frameworks-on-cloudflare` | Build, migrate, and deploy web-framework applications on Cloudflare Workers. |
+| `cloudflare-gateway-workers` | Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gate... |
+| `cloudflare-k2` | Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. |
+| `cloudflare-nextjs-on-cloudflare` | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. |
+| `cloudflare-programmable-flow-protection` | Write, verify, test, debug, review, or deploy Cloudflare Programmable Flow Protection (PFP) programs, C compiled to eBPF that passes or drops UDP p... |
+| `cloudflare-sandbox-migrate-to-next` | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). |
+| `cloudflare-sandbox-next` | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). |
+| `cloudflare-sandbox-stable` | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. |
+| `cloudflare-turnstile-spin` | Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify. |
+| `cloudflare-web-perf` | Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. |
+| `cloudflare-workers-best-practices` | Cloudflare Workers best practices for production applications. |
+| `cloudflare-workers-development` | Run, inspect, and debug Cloudflare Workers during local development with cf dev, wrangler dev, or the Cloudflare Vite plugin, using Local Explorer ... |
+| `cloudflare-workers-profiling` | Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. |
+| `cloudflare-wrangler` | Run or troubleshoot Wrangler CLI commands in existing projects that still have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including lo... |
+
 ### expo (25 skills)
 
 | Skill | Description |
@@ -448,7 +480,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `expo-eas-app-stores` | Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. |
 | `expo-eas-hosting` | Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, deploy to production or PR preview URLs, manage environment... |
 | `expo-eas-observe` | Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInteractive, useObserve, Observ... |
-| `expo-eas-simulator` | Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). |
+| `expo-eas-simulator` | Run, control, and inspect apps on remote iOS simulators or Android emulators with Expo Simulators (EAS Simulator). |
 | `expo-eas-update` | Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. |
 | `expo-eas-update-insights` | Check the health of published EAS Update: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA us... |
 | `expo-eas-workflows` | Helps understand and write EAS workflow YAML files for Expo projects. |
@@ -470,35 +502,6 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `expo-expo-ui` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android. |
 | `expo-expo-upgrade` | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
 | `expo-expo-web-to-native` | Migrate an existing web React app to a native iOS/Android app with Expo. |
-
-### cloudflare (24 skills)
-
-| Skill | Description |
-|-------|-------------|
-| `cloudflare-agents-sdk` | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
-| `cloudflare-artifacts` | Build, debug, or review code that uses Cloudflare Artifacts, Git-compatible versioned storage, from Workers, the REST API, or Git clients. |
-| `cloudflare-basin` | Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. |
-| `cloudflare-cf-cli` | Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. |
-| `cloudflare-cloudflare` | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. |
-| `cloudflare-cloudflare-app-bootstrap` | Get a Cloudflare Workers app to a working local request by connecting its bindings, secrets, and initial data, then verifying real application beha... |
-| `cloudflare-cloudflare-email-service` | Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration. |
-| `cloudflare-cloudflare-one` | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. |
-| `cloudflare-cloudflare-one-migrations` | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. |
-| `cloudflare-durable-objects` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
-| `cloudflare-flagship` | Build, debug, or review code that uses Cloudflare Flagship feature flags from Workers, OpenFeature SDKs, the evaluation API, or Wrangler. |
-| `cloudflare-frameworks-on-cloudflare` | Build, migrate, and deploy web-framework applications on Cloudflare Workers. |
-| `cloudflare-gateway-workers` | Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gate... |
-| `cloudflare-k2` | Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. |
-| `cloudflare-nextjs-on-cloudflare` | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. |
-| `cloudflare-sandbox-migrate-to-next` | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). |
-| `cloudflare-sandbox-next` | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). |
-| `cloudflare-sandbox-stable` | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. |
-| `cloudflare-turnstile-spin` | Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify. |
-| `cloudflare-web-perf` | Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. |
-| `cloudflare-workers-best-practices` | Cloudflare Workers best practices for production applications. |
-| `cloudflare-workers-development` | Run, inspect, and debug Cloudflare Workers during local development with cf dev, wrangler dev, or the Cloudflare Vite plugin, using Local Explorer ... |
-| `cloudflare-workers-profiling` | Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. |
-| `cloudflare-wrangler` | Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development... |
 
 ### anthropic (20 skills)
 
@@ -683,6 +686,19 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `vercel-vercel-optimize` | Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. |
 | `vercel-web-design-guidelines` | Review UI code for Web Interface Guidelines compliance. |
 | `vercel-writing-guidelines` | Review docs/prose for Writing Guidelines compliance. |
+
+### apify (8 skills)
+
+| Skill | Description |
+|-------|-------------|
+| `apify-apify-actor-development` | Create, modify, debug, and deploy Apify Actors, and write their input and output schemas. |
+| `apify-apify-actor-runtime` | Test and develop Apify Actors on a local Actor runtime instead of the Apify platform - install it via the Apify CLI, then load its version-matched ... |
+| `apify-apify-actorization` | Convert existing projects into Apify Actors - serverless cloud programs. |
+| `apify-apify-api-to-server-actor` | Turn an existing HTTP API into an Apify Server Actor that works as a thin, pay-per-call wrapper around it, so a company can sell its API on Apify S... |
+| `apify-apify-fix-git-connection` | Repair an Apify Actor's broken Git connection - pushes to GitHub that no longer start a build, builds that fail to clone the repository, or a GitHu... |
+| `apify-apify-generate-output-schema` | Deprecated. |
+| `apify-apify-integration-development` | Design and build an official Apify integration for a company's product - workflow-automation apps (Zapier/n8n-style), AI agent plugins (coding-agen... |
+| `apify-apify-ultimate-scraper` | Universal AI-powered web scraper for any platform. |
 
 ### marketing (5 skills)
 
