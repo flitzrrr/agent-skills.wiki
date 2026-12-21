@@ -1,6 +1,6 @@
 # Skills Catalog
 
-> Last updated: 2026-12-15 | **670 skills** across **71 sources**
+> Last updated: 2026-12-21 | **670 skills** across **71 sources**
 
 The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).
 
@@ -493,7 +493,7 @@ The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site]
 | `expo-expo-dom` | Use Expo DOM components to run web code in a webview on native and as-is on web. |
 | `expo-expo-examples` | Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ... |
 | `expo-expo-mascot` | Create a customizable 2D mascot for an Expo app. |
-| `expo-expo-migrate-module` | Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while pr... |
+| `expo-expo-migrate-module` | Migrate an existing Expo native module from the Expo Modules API 1.0 definition DSL to 2.0 (v2) with Apple/Swift macros or Android/Kotlin annotations. |
 | `expo-expo-module` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). |
 | `expo-expo-native-ui` | Build beautiful, native-feeling Expo screens. |
 | `expo-expo-overview` | Entry point for Expo and EAS tasks. |
